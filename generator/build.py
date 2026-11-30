@@ -32,7 +32,7 @@ for a in ARCH:
     if os.path.exists(src):
         dst=f'{OUT}/img/{a}.webp'; shutil.copy(src,dst); IMG[f'{a}.webp']=Image.open(src).size
 # brand logos + favicon
-for logo in ('logo-color.png','logo-white.png','logo-square.jpg'):
+for logo in ('logo-color.png','logo-white.png','logo-square.jpg','logo-color-en.png','logo-color-ru.png','logo-white-en.png','logo-white-ru.png'):
     src=f'src_img/brand/{logo}'
     if os.path.exists(src): shutil.copy(src,f'{OUT}/img/{logo}')
 for root_asset in ('favicon.ico','favicon-32.png','apple-touch-icon.png','icon-512.png'):
@@ -89,7 +89,7 @@ def page(path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=F
     robots='noindex,follow' if noindex else 'index,follow,max-image-preview:large'
     body_cls='is-home' if home else ''
     lang_switch='''<div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="ka" aria-pressed="true">KA</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div>'''
-    brand=f'''<a class="brand" href="/" aria-label="{E(NAME)}"><img class="brand-logo brand-logo--color" src="/img/logo-color.png" width="150" height="58" alt="{E(NAME)}"><img class="brand-logo brand-logo--white" src="/img/logo-white.png" width="150" height="58" alt="" aria-hidden="true"></a>'''
+    brand=f'''<a class="brand" href="/" aria-label="{E(NAME)}"><img class="brand-logo brand-logo--color" data-logo="logo-color" src="/img/logo-color.png" width="150" height="58" alt="{E(NAME)}"><img class="brand-logo brand-logo--white" data-logo="logo-white" src="/img/logo-white.png" width="150" height="58" alt="" aria-hidden="true"></a>'''
     html_=f'''<!DOCTYPE html>
 <html lang="ka"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}">

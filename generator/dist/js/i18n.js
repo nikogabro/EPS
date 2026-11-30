@@ -743,6 +743,11 @@
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
 
+    document.querySelectorAll(".brand-logo[data-logo]").forEach(function (img) {
+      var src = "/img/" + img.getAttribute("data-logo") + (lang === "ka" ? "" : "-" + lang) + ".png";
+      if (img.getAttribute("src") !== src) img.setAttribute("src", src);
+    });
+
     try {
       translateDom(lang);
     } catch (e) {}
