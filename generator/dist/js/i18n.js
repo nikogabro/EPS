@@ -4,7 +4,7 @@
 
   var T = {
     ka: {
-      "brand.name": "EPS ქარხანა",
+      "brand.name": "თერმოპლასტი",
       "brand.factory": "ქარხანა",
       "nav.products": "პროდუქცია",
       "nav.blog": "ბლოგი",
@@ -98,7 +98,7 @@
       "lang.label": "ენა"
     },
     en: {
-      "brand.name": "EPS Factory",
+      "brand.name": "Thermoplast",
       "brand.factory": "Factory",
       "nav.products": "Products",
       "nav.blog": "Blog",
@@ -195,7 +195,7 @@
       "city.value": "Kutaisi, 4600"
     },
     ru: {
-      "brand.name": "Завод EPS",
+      "brand.name": "Термопласт",
       "brand.factory": "Завод",
       "nav.products": "Продукция",
       "nav.blog": "Блог",
@@ -299,21 +299,24 @@
       ["რით განსხვავდება EPS დეკორი ბეტონის ან თაბაშირის დეკორისგან?", "EPS ელემენტები გაცილებით მსუბუქია, ამიტომ ფასადზე დამატებით დატვირთვას ნაკლებად ქმნის, მისი მონტაჟი კი უფრო სწრაფია."],
       ["როგორ მაგრდება EPS დეკორი ფასადზე?", "ელემენტები ფასადზე მაგრდება სპეციალური წებოვანი ხსნარით, საჭიროების შემთხვევაში დუბელებით. შემდეგ ზედაპირი იფარება დამცავი ფენით და იღებება."],
       ["შესაძლებელია თუ არა სხვა ზომის ან ფორმის ელემენტის შეკვეთა?", "დაგვიკავშირდით და გამოგვიგზავნეთ ესკიზი ან ზომები. გეტყვით, რა შეიძლება დამზადდეს."],
-      ["როგორ გავიგო ფასი?", "ფასი დამოკიდებულია პროფილზე, ზომასა და რაოდენობაზე. გამოგვიგზავნეთ ფასადის ფოტო ან ნახაზი და გამოგიანგარიშებთ."]
+      ["როგორ გავიგო ფასი?", "ფასი დამოკიდებულია პროფილზე, ზომასა და რაოდენობაზე. გამოგვიგზავნეთ ფასადის ფოტო ან ნახაზი და გამოგიანგარიშებთ."],
+      ["სად მდებარეობს თქვენი ქარხანა?", "ჩვენი ქარხანა მდებარეობს ქუთაისში: ახალგაზრდობის გამზირი N19, 4600. სამუშაო საათები: ორშაბათი – შაბათი, 09:00 – 18:00. ვიზიტამდე გთხოვთ დაგვირეკოთ ან მოგვწერეთ."]
     ],
     en: [
       ["What is EPS facade decor?", "Lightweight decorative facade elements made from expanded polystyrene (EPS): cornices, columns, window surrounds, quoins and panels."],
       ["How does EPS decor differ from concrete or plaster?", "EPS elements are much lighter, so they add less load to the facade and install faster."],
       ["How is EPS decor fixed to the facade?", "Elements are fixed with adhesive mortar and, if needed, anchors. Then the surface is coated with a protective layer and painted."],
       ["Can I order a custom size or shape?", "Contact us with a sketch or dimensions. We will tell you what can be made."],
-      ["How do I get a price?", "Price depends on profile, size and quantity. Send a facade photo or drawing and we will calculate a quote."]
+      ["How do I get a price?", "Price depends on profile, size and quantity. Send a facade photo or drawing and we will calculate a quote."],
+      ["Where is your factory?", "Our factory is in Kutaisi, 19 Akhalgazrdobis Avenue, 4600, Georgia. Working hours: Monday – Saturday, 09:00 – 18:00. Please call or message us before visiting."]
     ],
     ru: [
       ["Что такое фасадный декор EPS?", "Лёгкие декоративные элементы для фасада из вспененного полистирола (EPS): карнизы, колонны, обрамления окон, угловые камни и панели."],
       ["Чем EPS отличается от бетона или гипса?", "Элементы EPS намного легче, меньше нагружают фасад и монтируются быстрее."],
       ["Как крепится декор EPS на фасад?", "Крепление специальным клеящим раствором и при необходимости дюбелями. Затем поверхность покрывается защитным слоем и окрашивается."],
       ["Можно ли заказать другой размер или форму?", "Свяжитесь с нами и пришлите эскиз или размеры. Скажем, что можно изготовить."],
-      ["Как узнать цену?", "Цена зависит от профиля, размера и количества. Пришлите фото или чертёж фасада — рассчитаем."]
+      ["Как узнать цену?", "Цена зависит от профиля, размера и количества. Пришлите фото или чертёж фасада — рассчитаем."],
+      ["Где находится ваш завод?", "Наш завод находится в Кутаиси: пр. Ахалгазрдобы, N19, 4600, Грузия. Часы работы: понедельник – суббота, 09:00 – 18:00. Перед визитом, пожалуйста, позвоните или напишите нам."]
     ]
   };
 
