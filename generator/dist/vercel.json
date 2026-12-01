@@ -1,6 +1,43 @@
 {
  "cleanUrls": true,
  "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/",
+   "destination": "/ka/",
+   "permanent": false
+  },
+  {
+   "source": "/products",
+   "destination": "/ka/products/",
+   "permanent": true
+  },
+  {
+   "source": "/products/:path*",
+   "destination": "/ka/products/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/blog",
+   "destination": "/ka/blog/",
+   "permanent": true
+  },
+  {
+   "source": "/blog/:path*",
+   "destination": "/ka/blog/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/contact",
+   "destination": "/ka/contact/",
+   "permanent": true
+  },
+  {
+   "source": "/contact/:path*",
+   "destination": "/ka/contact/:path*",
+   "permanent": true
+  }
+ ],
  "headers": [
   {
    "source": "/img/(.*)",

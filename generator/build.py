@@ -1,7 +1,12 @@
 # -*- coding: utf-8 -*-
-import json,os,shutil,html,datetime
+import json,os,shutil,html,datetime,re
 from PIL import Image
 from data import CATS,P,FAQ,BLOG
+from xlat import txl_html, xlat, install_faq, LANGS
+import blog_i18n
+install_faq(FAQ)
+OG_LOC={'ka':'ka_GE','en':'en_US','ru':'ru_RU'}
+V=lambda x,L: x(L) if callable(x) else x
 cfg=json.load(open('config.json',encoding='utf-8'))
 BASE=cfg['site_url'].rstrip('/')
 OUT='dist'; TODAY=datetime.date.today().isoformat()
@@ -79,7 +84,7 @@ def crumbs_html(items):
     return '<nav class="crumbs wrap" aria-label="ბილიკი">'+' / '.join(out)+'</nav>'
 PAGES=[]
 
-def page(path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=False):
+def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=False):
     url=BASE+path; og=og or BASE+'/img/og-image.jpg'
     graph=[org(),{"@type":"WebSite","@id":BASE+"/#site","url":BASE+"/","name":NAME,"inLanguage":"ka"}]+(ld or [])
     cats=''.join(f'<li><a href="/products/{c}/" data-i18n="cat.{c}">{E(CAT[c]["title"])}</a></li>' for c in CAT)
@@ -88,14 +93,15 @@ def page(path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=F
     contact=f'<p>{nap}<br>{phones_html()}<br><a href="mailto:{E(cfg["email"])}">{E(cfg["email"])}</a></p>'
     robots='noindex,follow' if noindex else 'index,follow,max-image-preview:large'
     body_cls='is-home' if home else ''
-    lang_switch='''<div class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="ka" aria-pressed="true">KA</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="ru" aria-pressed="false">RU</button></div>'''
-    brand=f'''<a class="brand" href="/" aria-label="{E(NAME)}"><img class="brand-logo brand-logo--color" data-logo="logo-color" src="/img/logo-color.png" width="150" height="58" alt="{E(NAME)}"><img class="brand-logo brand-logo--white" data-logo="logo-white" src="/img/logo-white.png" width="150" height="58" alt="" aria-hidden="true"></a>'''
+    lang_switch='@@LANGSWITCH@@'
+    SFX='' if L=='ka' else '-'+L
+    brand=f'''<a class="brand" href="/" aria-label="{E(NAME)}"><img class="brand-logo brand-logo--color" data-logo="logo-color" src="/img/logo-color{SFX}.png" width="150" height="58" alt="{E(NAME)}"><img class="brand-logo brand-logo--white" data-logo="logo-white" src="/img/logo-white{SFX}.png" width="150" height="58" alt="" aria-hidden="true"></a>'''
     html_=f'''<!DOCTYPE html>
-<html lang="ka"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="{L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}"><meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="shortcut icon" href="/favicon.ico">
-<meta property="og:type" content="{typ}"><meta property="og:site_name" content="{E(NAME)}"><meta property="og:locale" content="ka_GE"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}">
+<meta property="og:type" content="{typ}"><meta property="og:site_name" content="{E(NAME)}"><meta property="og:locale" content="{OG_LOC[L]}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/DachiLynx.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="/fonts/MersadLight.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False)}</script></head><body class="{body_cls}">
@@ -103,10 +109,33 @@ def page(path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=F
 <main class="page-main">{body}</main>
 <footer><div class="wrap fgrid"><div><h2 data-i18n="footer.contact">კონტაქტი</h2>{contact}</div><div><h2 data-i18n="footer.products">პროდუქცია</h2><ul>{cats}</ul></div><div class="site-col"><h2 data-i18n="footer.site">საიტი</h2><ul><li><a href="/" data-i18n="footer.home">მთავარი</a></li><li><a href="/products/" data-i18n="footer.catalog">კატალოგი</a></li><li><a href="/blog/" data-i18n="nav.blog">ბლოგი</a></li><li><a href="/contact/" data-i18n="nav.contact">კონტაქტი</a></li></ul></div></div><div class="wrap copy">© {datetime.date.today().year} <span data-i18n="brand.name">{E(NAME)}</span>. <span data-i18n="footer.copy">EPS დეკორატიული ფასადის ელემენტები, საქართველო.</span></div></footer>
 <script src="/js/i18n.js" defer></script><script src="/js/site.js" defer></script></body></html>'''
-    if path.endswith('.html'): open(OUT+path,'w',encoding='utf-8').write(html_)
-    else:
-        d=OUT+path; os.makedirs(d,exist_ok=True); open(d+'index.html','w',encoding='utf-8').write(html_)
-        if not noindex: PAGES.append(path)
+    return html_
+
+_ASSET=r'(?:img|css|js|fonts|favicon|apple-touch|sitemap|robots|llms|vercel)[/.]'
+def _prefix(h,L):
+    return re.sub(r'(href="|'+re.escape(BASE)+r')/(?!'+_ASSET+')', lambda m: m.group(1)+'/'+L+'/', h)
+def _lp(path,L):
+    return '/'+L+path
+def _switch(path,L):
+    def href(x):
+        return '/'+x+'/' if path.endswith('.html') else _lp(path,x)
+    btns=''.join(f'<button type="button" data-lang="{x}" data-href="{href(x)}" aria-pressed="{"true" if x==L else "false"}">{x.upper()}</button>' for x in LANGS)
+    return f'<div class="lang-switch" role="group" aria-label="Language">{btns}</div>'
+def _hreflang(path):
+    links=''.join(f'<link rel="alternate" hreflang="{x}" href="{BASE}{_lp(path,x)}">' for x in LANGS)
+    return links+f'<link rel="alternate" hreflang="x-default" href="{BASE}{_lp(path,"ka")}">'
+def page(path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=False):
+    if path.endswith('.html'):
+        h=_page_L('ka',path,V(title,'ka'),V(desc,'ka'),V(body,'ka'),V(ld,'ka'),og,noindex,typ,home)
+        h=_prefix(h,'ka').replace('@@LANGSWITCH@@',_switch(path,'ka'))
+        open(OUT+path,'w',encoding='utf-8').write(h)
+        return
+    for L in LANGS:
+        h=_page_L(L,path,V(title,L),V(desc,L),V(body,L),V(ld,L),og,noindex,typ,home)
+        if L!='ka': h=txl_html(h,L)
+        h=_prefix(h,L).replace('@@LANGSWITCH@@',_switch(path,L)).replace('</head>',_hreflang(path)+'</head>')
+        d=OUT+_lp(path,L); os.makedirs(d,exist_ok=True); open(d+'index.html','w',encoding='utf-8').write(h)
+    if not noindex: PAGES.append(path)
 def img(url,wh,alt,lazy=True,cls=''):
     return f'<img src="{url}" width="{wh[0]}" height="{wh[1]}" alt="{E(alt)}"{" loading=\"lazy\"" if lazy else ""}{" decoding=\"async\"" if lazy else ""}{" class=\""+cls+"\"" if cls else ""}>'
 def sizesum(p):
@@ -210,13 +239,26 @@ for p in P:
     page(p['url'],f'{p["name"]} – {cd["title"]} | {NAME}',(f'{p["name"]}: {cd["title"]}. {szs} შეკვეთა და მიწოდება საქართველოში.')[:300],body,[crumbs_ld(cr),prod],og=BASE+p['imgurl'])
 
 # ---------- blog
-bl=''.join(f'<li class="reveal"><a href="/blog/{s}/"><b>{E(t)}</b></a><p>{E(d)}</p></li>' for s,t,d,_ in BLOG)
-body=crumbs_html([('მთავარი','/'),('ბლოგი','/blog/')])+f'<section><div class="wrap"><div class="page-hero reveal"><p class="eyebrow" data-i18n="blog.eyebrow">პუბლიკაციები</p><h1 data-i18n="blog.h1">ბლოგი: EPS ფასადის დეკორი</h1><p class="lead" data-i18n="blog.lead">რჩევები ფასადის დეკორის არჩევის, გამოყენებისა და მონტაჟის შესახებ.</p></div><ul class="plain big">{bl}</ul></div></section>'
-page('/blog/','ბლოგი – EPS ფასადის დეკორის რჩევები | '+NAME,'სტატიები EPS ფასადის დეკორის არჩევის, გამოყენებისა და მონტაჟის შესახებ.',body,[crumbs_ld([('მთავარი','/'),('ბლოგი','/blog/')])])
-for s,t,d,b in BLOG:
-    cr=[('მთავარი','/'),('ბლოგი','/blog/'),(t,f'/blog/{s}/')]
-    body=crumbs_html(cr)+f'<section><div class="wrap narrow"><article class="reveal"><p class="eyebrow">სტატია</p><h1>{E(t)}</h1><p class="meta">გამოქვეყნდა: <time datetime="{TODAY}">{TODAY}</time></p>{b}{CTA()}</article></div></section>'
-    page(f'/blog/{s}/',f'{t} | {NAME}',d,body,[crumbs_ld(cr),{"@type":"Article","headline":t,"description":d,"inLanguage":"ka","datePublished":TODAY,"dateModified":TODAY,"mainEntityOfPage":BASE+f'/blog/{s}/',"image":BASE+"/img/og-image.jpg","author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}}],typ='article')
+BLOG_KA={s_:(t_,d_,b_) for s_,t_,d_,b_ in BLOG}
+def blog_text(s_,L):
+    if s_ in blog_i18n.DATA.get(L,{}): return blog_i18n.DATA[L][s_]
+    if L=='ka': return BLOG_KA[s_]
+    t_,d_,b_=BLOG_KA[s_]; return (xlat(t_,L), xlat(d_,L), b_)
+def blog_list(L):
+    bl=''.join(f'<li class="reveal"><a href="/blog/{s_}/"><b>{E(blog_text(s_,L)[0])}</b></a><p>{E(blog_text(s_,L)[1])}</p></li>' for s_,_,_,_ in BLOG)
+    return crumbs_html([('მთავარი','/'),('ბლოგი','/blog/')])+f'<section><div class="wrap"><div class="page-hero reveal"><p class="eyebrow" data-i18n="blog.eyebrow">პუბლიკაციები</p><h1 data-i18n="blog.h1">ბლოგი: EPS ფასადის დეკორი</h1><p class="lead" data-i18n="blog.lead">რჩევები ფასადის დეკორის არჩევის, გამოყენებისა და მონტაჟის შესახებ.</p></div><ul class="plain big">{bl}</ul></div></section>'
+page('/blog/','ბლოგი – EPS ფასადის დეკორის რჩევები | '+NAME,'სტატიები EPS ფასადის დეკორის არჩევის, გამოყენებისა და მონტაჟის შესახებ.',blog_list,[crumbs_ld([('მთავარი','/'),('ბლოგი','/blog/')])])
+for s_,_t,_d,_b in BLOG:
+    def _cr(L,s_=s_): return [('მთავარი','/'),('ბლოგი','/blog/'),(blog_text(s_,L)[0],f'/blog/{s_}/')]
+    def _body(L,s_=s_):
+        t_,d_,b_=blog_text(s_,L)
+        return crumbs_html(_cr(L))+f'<section><div class="wrap narrow"><article class="reveal"><p class="eyebrow" data-i18n="blog.post">სტატია</p><h1>{E(t_)}</h1><p class="meta"><span data-i18n="blog.published">გამოქვეყნდა:</span> <time datetime="{TODAY}">{TODAY}</time></p>{b_}{CTA()}</article></div></section>'
+    def _ld(L,s_=s_):
+        t_,d_,_=blog_text(s_,L)
+        return [crumbs_ld(_cr(L)),{"@type":"Article","headline":t_,"description":d_,"inLanguage":L,"datePublished":TODAY,"dateModified":TODAY,"mainEntityOfPage":BASE+f'/blog/{s_}/',"image":BASE+"/img/og-image.jpg","author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}}]
+    def _title(L,s_=s_): return f'{blog_text(s_,L)[0]} | {NAME}'
+    def _desc(L,s_=s_): return blog_text(s_,L)[1]
+    page(f'/blog/{s_}/',_title,_desc,_body,_ld,typ='article')
 
 # ---------- contact
 rows=[]
@@ -234,14 +276,21 @@ page('/contact/',f'კონტაქტი – {NAME} | EPS ფასადი�
 page('/404.html','გვერდი ვერ მოიძებნა | '+NAME,'მოთხოვნილი გვერდი ვერ მოიძებნა.','<section><div class="wrap"><div class="page-hero reveal"><h1>გვერდი ვერ მოიძებნა</h1><p class="lead">შეიძლება ბმული შეცვლილია. გადადით <a href="/">მთავარ გვერდზე</a> ან <a href="/products/">კატალოგში</a>.</p></div></div></section>',noindex=True)
 
 # ---------- sitemap, robots, llms, vercel
-urls=''.join(f'<url><loc>{BASE}{u}</loc><lastmod>{TODAY}</lastmod></url>' for u in PAGES)
-open(OUT+'/sitemap.xml','w',encoding='utf-8').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
+urls=''.join(f'<url><loc>{BASE}{_lp(u,L)}</loc><lastmod>{TODAY}</lastmod>'+''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}{_lp(u,x)}"/>' for x in LANGS)+'</url>' for u in PAGES for L in LANGS)
+open(OUT+'/sitemap.xml','w',encoding='utf-8').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>')
 open(OUT+'/robots.txt','w',encoding='utf-8').write(f'User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 ll=[f'# {NAME}','',f'> EPS (გაფართოებული პოლისტირონის) დეკორატიული ფასადის ელემენტების მწარმოებელი საქართველოში: კარნიზები, სვეტები, კუთხის ქვები, ფასადის პანელები, კრონშტეინები.','','## კატალოგი']
-ll+=[f'- [{CAT[c]["title"]}]({BASE}/products/{c}/): {CAT[c]["intro"]}' for c in CAT]
-ll+=['','## ბლოგი']+[f'- [{t}]({BASE}/blog/{s}/): {d}' for s,t,d,_ in BLOG]+['','## კონტაქტი',f'- [კონტაქტი]({BASE}/contact/)']
+ll+=[f'- [{CAT[c]["title"]}]({BASE}/ka/products/{c}/): {CAT[c]["intro"]}' for c in CAT]
+ll+=['','## ბლოგი']+[f'- [{t}]({BASE}/ka/blog/{s}/): {d}' for s,t,d,_ in BLOG]+['','## კონტაქტი',f'- [კონტაქტი]({BASE}/ka/contact/)']
 open(OUT+'/llms.txt','w',encoding='utf-8').write('\n'.join(ll)+'\n')
-json.dump({"cleanUrls":True,"trailingSlash":True,"headers":[
+json.dump({"cleanUrls":True,"trailingSlash":True,"redirects":[
+ {"source":"/","destination":"/ka/","permanent":False},
+ {"source":"/products","destination":"/ka/products/","permanent":True},
+ {"source":"/products/:path*","destination":"/ka/products/:path*","permanent":True},
+ {"source":"/blog","destination":"/ka/blog/","permanent":True},
+ {"source":"/blog/:path*","destination":"/ka/blog/:path*","permanent":True},
+ {"source":"/contact","destination":"/ka/contact/","permanent":True},
+ {"source":"/contact/:path*","destination":"/ka/contact/:path*","permanent":True}],"headers":[
  {"source":"/img/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"}]},
  {"source":"/fonts/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"},{"key":"Access-Control-Allow-Origin","value":"*"}]},
  {"source":"/css/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=86400"}]},
@@ -250,6 +299,10 @@ json.dump({"cleanUrls":True,"trailingSlash":True,"headers":[
 
 # sync dist → repo root (parent of generator/)
 ROOT=os.path.abspath('..')
+for _old in ('products','blog','contact','index.html','404.html','sitemap.xml'):
+    _p=os.path.join(ROOT,_old)
+    if os.path.isdir(_p): shutil.rmtree(_p)
+    elif os.path.exists(_p): os.remove(_p)
 SKIP={'generator','.git','.cursor'}
 for item in os.listdir(OUT):
     src=os.path.join(OUT,item)
