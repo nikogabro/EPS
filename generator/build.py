@@ -292,6 +292,15 @@ page('/contact/',f'კონტაქტი – {NAME} | EPS ფასადი�
 # ---------- 404
 page('/404.html','გვერდი ვერ მოიძებნა | '+NAME,'მოთხოვნილი გვერდი ვერ მოიძებნა.','<section><div class="wrap"><div class="page-hero reveal"><h1>გვერდი ვერ მოიძებნა</h1><p class="lead">შეიძლება ბმული შეცვლილია. გადადით <a href="/">მთავარ გვერდზე</a> ან <a href="/products/">კატალოგში</a>.</p></div></div></section>',noindex=True)
 
+# ---------- root landing page (works on any host; no server redirect needed)
+_alts=''.join(f'<link rel="alternate" hreflang="{x}" href="{BASE}/{x}/">' for x in LANGS)+f'<link rel="alternate" hreflang="x-default" href="{BASE}/ka/">'
+open(OUT+'/index.html','w',encoding='utf-8').write(f'''<!DOCTYPE html>
+<html lang="ka"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(NAME)} | EPS ფასადის დეკორი</title><meta name="description" content="EPS ფასადის დეკორატიული ელემენტები: კარნიზები, სვეტები, პანელები. წარმოება საქართველოში.">
+<link rel="canonical" href="{BASE}/ka/"><meta name="robots" content="index,follow"><meta http-equiv="refresh" content="0;url=/ka/">{_alts}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>(function(){{var l=(navigator.language||'ka').slice(0,2).toLowerCase();var t={{ru:'/ru/',en:'/en/'}}[l]||'/ka/';location.replace(t)}})()</script></head>
+<body style="font-family:sans-serif;text-align:center;padding:48px"><h1>{E(NAME)}</h1><p><a href="/ka/">ქართული</a> · <a href="/en/">English</a> · <a href="/ru/">Русский</a></p></body></html>''')
 # ---------- sitemap, robots, llms, vercel
 urls=''.join(f'<url><loc>{BASE}{_lp(u,L)}</loc><lastmod>{TODAY}</lastmod>'+''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}{_lp(u,x)}"/>' for x in LANGS)+'</url>' for u in PAGES for L in LANGS)
 open(OUT+'/sitemap.xml','w',encoding='utf-8').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>')
@@ -301,8 +310,7 @@ ll+=[f'- [{CAT[c]["title"]}]({BASE}/ka/products/{c}/): {CAT[c]["intro"]}' for c 
 ll+=['','## ბლოგი']+[f'- [{t}]({BASE}/ka/blog/{s}/): {d}' for s,t,d,_ in BLOG]+['','## კონტაქტი',f'- [კონტაქტი]({BASE}/ka/contact/)']
 open(OUT+'/llms.txt','w',encoding='utf-8').write('\n'.join(ll)+'\n')
 json.dump({"cleanUrls":True,"trailingSlash":True,"redirects":[
- {"source":"/","destination":"/ka/","permanent":True},
- {"source":"/products","destination":"/ka/products/","permanent":True},
+  {"source":"/products","destination":"/ka/products/","permanent":True},
  {"source":"/products/:path*","destination":"/ka/products/:path*","permanent":True},
  {"source":"/blog","destination":"/ka/blog/","permanent":True},
  {"source":"/blog/:path*","destination":"/ka/blog/:path*","permanent":True},
