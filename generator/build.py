@@ -29,6 +29,16 @@ def put_img(key,outname,folder='src_img'):
 for p in P:
     p['imgurl']=put_img(p['img'],f"products/eps-{p['cat']}-{p['slug']}.webp"); p['wh']=IMG[f"products/eps-{p['cat']}-{p['slug']}.webp"]
     p['url']=f"/products/{p['cat']}/{p['slug']}/"
+HERO_W=(640,960,1280)
+def hero_variants(name):
+    base=name[:-5]; src=f'src_img/arch/{base}.webp'
+    if not os.path.exists(src): return []
+    im=Image.open(src); out=[]
+    for w in HERO_W:
+        if w>=im.size[0]: continue
+        h=round(im.size[1]*w/im.size[0]); fn=f'{base}-{w}.webp'
+        im.resize((w,h),Image.LANCZOS).save(f'{OUT}/img/{fn}','WEBP',quality=72,method=6); out.append((fn,w))
+    return out
 for k in ['G-1','G-2','G-3','G-4','G-5']: put_img(k,f'eps-fasadi-{k.lower()}.webp')
 # premium architectural photos (Unsplash license) — atmospheric, not claimed as company projects
 ARCH=['arch-01','arch-02','arch-03','arch-04','arch-05','arch-07','arch-08','arch-09','arch-10','arch-12','arch-13','arch-14','arch-15','arch-16','arch-17','arch-18']
@@ -88,24 +98,25 @@ SOCIAL=''.join(f'<a class="social-link" href="{E(cfg[k])}" rel="noopener" aria-l
 SOCIAL=f'<p class="social">{SOCIAL}</p>' if SOCIAL else ''
 def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=False):
     url=BASE+path; og=og or BASE+'/img/og-image.jpg'
-    graph=[org(),{"@type":"WebSite","@id":BASE+"/#site","url":BASE+"/","name":NAME,"inLanguage":"ka"}]+(ld or [])
+    graph=[org(),{"@type":"WebSite","@id":BASE+"/#site","url":BASE+"/","name":NAME,"inLanguage":L}]+(ld or [])
     cats=''.join(f'<li><a href="/products/{c}/" data-i18n="cat.{c}">{E(CAT[c]["title"])}</a></li>' for c in CAT)
     addr_ka=E(', '.join(v for v in (cfg['street'],cfg['city']) if v))
     nap=f'<strong data-i18n="brand.name">{E(NAME)}</strong><br><span data-i18n-street data-ka="{addr_ka}">{addr_ka}</span>'
     contact=f'<p>{nap}<br>{phones_html()}<br><a href="mailto:{E(cfg["email"])}">{E(cfg["email"])}</a></p>'
     robots='noindex,follow' if noindex else 'index,follow,max-image-preview:large'
     body_cls='is-home' if home else ''
+    hero_pre=HERO_PRELOAD if home else ''
     lang_switch='@@LANGSWITCH@@'
     SFX='' if L=='ka' else '-'+L
     brand=f'''<a class="brand" href="/" aria-label="{E(NAME)}"><img class="brand-logo brand-logo--color" data-logo="logo-color" src="/img/logo-color{SFX}.png" width="150" height="58" alt="{E(NAME)}"><img class="brand-logo brand-logo--white" data-logo="logo-white" src="/img/logo-white{SFX}.png" width="150" height="58" alt="" aria-hidden="true"></a>'''
     html_=f'''<!DOCTYPE html>
 <html lang="{L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}">
-<link rel="canonical" href="{url}"><meta name="theme-color" content="#0B1F3A">
+{"" if noindex else f'<link rel="canonical" href="{url}">'}<meta name="theme-color" content="#0B1F3A">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="shortcut icon" href="/favicon.ico">
 <meta property="og:type" content="{typ}"><meta property="og:site_name" content="{E(NAME)}"><meta property="og:locale" content="{OG_LOC[L]}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{og}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/fonts/DachiLynx.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="/fonts/MersadLight.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="/css/style.css">
+<link rel="preload" href="/fonts/DachiLynx.otf" as="font" type="font/otf" crossorigin><link rel="preload" href="/fonts/MersadLight.otf" as="font" type="font/otf" crossorigin><link rel="stylesheet" href="/css/style.css">{hero_pre}<noscript><style>.reveal{{opacity:1;transform:none}}</style></noscript>
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False)}</script></head><body class="{body_cls}">
 <header class="site-header"><div class="wrap bar">{brand}<button class="nav-toggle" type="button" aria-label="მენიუ" data-i18n="nav.menu" data-i18n-attr="aria-label" aria-expanded="false" aria-controls="site-nav"><span></span></button><nav id="site-nav" class="site-nav" aria-label="მთავარი მენიუ" data-i18n="nav.main" data-i18n-attr="aria-label"><a href="/products/" data-i18n="nav.products">პროდუქცია</a><a href="/blog/" data-i18n="nav.blog">ბლოგი</a><a class="nav-cta" href="/contact/" data-i18n="nav.contact">კონტაქტი</a>{lang_switch}</nav></div></header>
 <main class="page-main">{body}</main>
@@ -113,7 +124,7 @@ def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',h
 <script src="/js/i18n.js" defer></script><script src="/js/site.js" defer></script></body></html>'''
     return html_
 
-_ASSET=r'(?:img|css|js|fonts|favicon|apple-touch|sitemap|robots|llms|vercel)[/.]'
+_ASSET=r'(?:img|css|js|fonts|favicon|apple-touch|icon-512|sitemap|robots|llms|vercel)[-/.]'
 def _prefix(h,L):
     return re.sub(r'(href="|'+re.escape(BASE)+r')/(?!'+_ASSET+')', lambda m: m.group(1)+'/'+L+'/', h)
 def _lp(path,L):
@@ -176,9 +187,13 @@ for i,(s,t,d,_) in enumerate(BLOG):
 fq=''.join(f'<details class="reveal"><summary>{E(q)}</summary><p>{E(a_)}</p></details>' for q,a_ in FAQ)
 
 hero_img='arch-15.webp' if 'arch-15.webp' in IMG else ('arch-04.webp' if 'arch-04.webp' in IMG else ('arch-01.webp' if 'arch-01.webp' in IMG else 'eps-fasadi-g-1.webp'))
+_hv=hero_variants(hero_img)
+_srcset=', '.join(f'/img/{f} {w}w' for f,w in _hv)+f', /img/{hero_img} {IMG[hero_img][0]}w' if _hv else ''
+HERO_PRELOAD=f'<link rel="preload" as="image" href="/img/{hero_img}" imagesrcset="{_srcset}" imagesizes="100vw" fetchpriority="high">' if _srcset else ''
 hero_alt='თანამედროვე საცხოვრებელი ფასადის არქიტექტურა' if hero_img.startswith('arch') else 'EPS დეკორით მორთული საცხოვრებელი შენობის ფასადი'
+hero_tag=f'<img src="/img/{hero_img}" srcset="{_srcset}" sizes="100vw" width="{IMG[hero_img][0]}" height="{IMG[hero_img][1]}" alt="{E(hero_alt)}" class="heroimg" fetchpriority="high" decoding="async">'
 body=f'''<section class="hero" aria-label="მთავარი">
-<div class="hero-media" aria-hidden="false">{img(f"/img/{hero_img}",IMG[hero_img],hero_alt,False,"heroimg")}</div>
+<div class="hero-media" aria-hidden="false">{hero_tag}</div>
 <div class="hero-shade" aria-hidden="true"></div>
 <div class="hero-frame">
   <div class="hero-copy">
@@ -231,7 +246,7 @@ for p in P:
     i=P.index(p); rel=(rel[rel.index(next((x for x in rel if P.index(x)>i),rel[0] if rel else None)):]+rel)[:4] if rel else []
     cr=[('მთავარი','/'),('პროდუქცია','/products/'),(cd['title'],f'/products/{p["cat"]}/'),(p['name'],p['url'])]
     meta=(f'მოდელი: {E(p["code"])} · ' if p['code'] else '')+f'კატეგორია: <a href="/products/{p["cat"]}/">{E(cd["title"])}</a> · მასალა: EPS'
-    body=crumbs_html(cr)+f'''<section><div class="wrap"><article class="prod reveal"><div class="pimg">{img(p["imgurl"],p["wh"],p["name"]+" – "+cd["title"],False)}</div><div><p class="eyebrow" data-i18n="prod.eyebrow">პროდუქტი</p><h1>{E(p["name"])}</h1><p class="meta">{meta}</p><p>{E(d1)}</p><h2 data-i18n="prod.sizes">ზომები</h2><div class="tw"><table><thead><tr><th data-i18n="prod.model">მოდელი</th><th data-i18n="prod.size">ზომა</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">{E(szs)} სხვა ზომის საჭიროების შემთხვევაში დაგვიკავშირდით.</p>{CTA()}</div></article>
+    body=crumbs_html(cr)+f'''<section><div class="wrap"><article class="prod reveal"><div class="pimg">{img(p["imgurl"],p["wh"],p["name"]+" – "+cd["title"],False).replace('<img ','<img fetchpriority="high" decoding="async" ',1)}</div><div><p class="eyebrow" data-i18n="prod.eyebrow">პროდუქტი</p><h1>{E(p["name"])}</h1><p class="meta">{meta}</p><p>{E(d1)}</p><h2 data-i18n="prod.sizes">ზომები</h2><div class="tw"><table><thead><tr><th data-i18n="prod.model">მოდელი</th><th data-i18n="prod.size">ზომა</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">{E(szs)} სხვა ზომის საჭიროების შემთხვევაში დაგვიკავშირდით.</p>{CTA()}</div></article>
 <h2 class="reveal" data-i18n="prod.desc">აღწერა და გამოყენება</h2><p class="lead reveal">{E(d2)}</p>
 <h2 class="sub reveal" data-i18n="prod.related">მსგავსი პროდუქტები</h2><div class="grid">{"".join(card(x) for x in rel)}</div></div></section>'''
     props=[{"@type":"PropertyValue","name":"ზომა ("+m+")","value":s} for m,s in sz]
@@ -286,7 +301,7 @@ ll+=[f'- [{CAT[c]["title"]}]({BASE}/ka/products/{c}/): {CAT[c]["intro"]}' for c 
 ll+=['','## ბლოგი']+[f'- [{t}]({BASE}/ka/blog/{s}/): {d}' for s,t,d,_ in BLOG]+['','## კონტაქტი',f'- [კონტაქტი]({BASE}/ka/contact/)']
 open(OUT+'/llms.txt','w',encoding='utf-8').write('\n'.join(ll)+'\n')
 json.dump({"cleanUrls":True,"trailingSlash":True,"redirects":[
- {"source":"/","destination":"/ka/","permanent":False},
+ {"source":"/","destination":"/ka/","permanent":True},
  {"source":"/products","destination":"/ka/products/","permanent":True},
  {"source":"/products/:path*","destination":"/ka/products/:path*","permanent":True},
  {"source":"/blog","destination":"/ka/blog/","permanent":True},

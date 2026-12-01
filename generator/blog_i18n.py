@@ -138,7 +138,7 @@ DATA = {
 <p><a href="/contact/">Contact us</a> to confirm sizes and price. If you have a photo or drawing of the facade, send it and we will suggest suitable models.</p>
 '''),
 'rogor-avirchiot-karnizi-da-saporee': (
-'How to choose a cornice and window surround for your facade',
+'Choosing a cornice and window surround for a facade',
 'Choosing a cornice and window surround: proportion, style, sizes and common mistakes. Practical tips for finishing your facade.',
 '''<p>The cornice and window surround are the most visible elements of a facade. A well-chosen size and style make the whole building look balanced, while the wrong choice can make it appear out of place. Here is what to focus on when choosing.</p>
 <h2>1. Consider the scale of the building</h2>

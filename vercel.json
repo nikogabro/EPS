@@ -5,7 +5,7 @@
   {
    "source": "/",
    "destination": "/ka/",
-   "permanent": false
+   "permanent": true
   },
   {
    "source": "/products",
