@@ -84,6 +84,8 @@ def crumbs_html(items):
     return '<nav class="crumbs wrap" aria-label="ბილიკი">'+' / '.join(out)+'</nav>'
 PAGES=[]
 
+SOCIAL=''.join(f'<a class="social-link" href="{E(cfg[k])}" rel="noopener" aria-label="{l}">{l}</a>' for k,l in (('facebook','Facebook'),('instagram','Instagram')) if cfg[k])
+SOCIAL=f'<p class="social">{SOCIAL}</p>' if SOCIAL else ''
 def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=False):
     url=BASE+path; og=og or BASE+'/img/og-image.jpg'
     graph=[org(),{"@type":"WebSite","@id":BASE+"/#site","url":BASE+"/","name":NAME,"inLanguage":"ka"}]+(ld or [])
@@ -107,7 +109,7 @@ def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',h
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False)}</script></head><body class="{body_cls}">
 <header class="site-header"><div class="wrap bar">{brand}<button class="nav-toggle" type="button" aria-label="მენიუ" data-i18n="nav.menu" data-i18n-attr="aria-label" aria-expanded="false" aria-controls="site-nav"><span></span></button><nav id="site-nav" class="site-nav" aria-label="მთავარი მენიუ" data-i18n="nav.main" data-i18n-attr="aria-label"><a href="/products/" data-i18n="nav.products">პროდუქცია</a><a href="/blog/" data-i18n="nav.blog">ბლოგი</a><a class="nav-cta" href="/contact/" data-i18n="nav.contact">კონტაქტი</a>{lang_switch}</nav></div></header>
 <main class="page-main">{body}</main>
-<footer><div class="wrap fgrid"><div><h2 data-i18n="footer.contact">კონტაქტი</h2>{contact}</div><div><h2 data-i18n="footer.products">პროდუქცია</h2><ul>{cats}</ul></div><div class="site-col"><h2 data-i18n="footer.site">საიტი</h2><ul><li><a href="/" data-i18n="footer.home">მთავარი</a></li><li><a href="/products/" data-i18n="footer.catalog">კატალოგი</a></li><li><a href="/blog/" data-i18n="nav.blog">ბლოგი</a></li><li><a href="/contact/" data-i18n="nav.contact">კონტაქტი</a></li></ul></div></div><div class="wrap copy">© {datetime.date.today().year} <span data-i18n="brand.name">{E(NAME)}</span>. <span data-i18n="footer.copy">EPS დეკორატიული ფასადის ელემენტები, საქართველო.</span></div></footer>
+<footer><div class="wrap fgrid"><div><h2 data-i18n="footer.contact">კონტაქტი</h2>{contact}{SOCIAL}</div><div><h2 data-i18n="footer.products">პროდუქცია</h2><ul>{cats}</ul></div><div class="site-col"><h2 data-i18n="footer.site">საიტი</h2><ul><li><a href="/" data-i18n="footer.home">მთავარი</a></li><li><a href="/products/" data-i18n="footer.catalog">კატალოგი</a></li><li><a href="/blog/" data-i18n="nav.blog">ბლოგი</a></li><li><a href="/contact/" data-i18n="nav.contact">კონტაქტი</a></li></ul></div></div><div class="wrap copy">© {datetime.date.today().year} <span data-i18n="brand.name">{E(NAME)}</span>. <span data-i18n="footer.copy">EPS დეკორატიული ფასადის ელემენტები, საქართველო.</span></div></footer>
 <script src="/js/i18n.js" defer></script><script src="/js/site.js" defer></script></body></html>'''
     return html_
 
