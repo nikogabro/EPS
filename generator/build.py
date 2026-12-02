@@ -46,19 +46,13 @@ for a in ARCH:
     src=f'src_img/arch/{a}.webp'
     if os.path.exists(src):
         dst=f'{OUT}/img/{a}.webp'; shutil.copy(src,dst); IMG[f'{a}.webp']=Image.open(src).size
-# brand logos + favicon
-for logo in ('logo-color.png','logo-white.png','logo-square.jpg','logo-color-en.png','logo-color-ru.png','logo-white-en.png','logo-white-ru.png'):
+# brand logos + favicon (two-tone wordmarks; see brand/build_lockups.py)
+for logo in ('logo-color.svg','logo-white.svg','logo-color-en.svg','logo-color-ru.svg','logo-white-en.svg','logo-white-ru.svg','logo-square.png','logo-square.jpg','og-image.jpg','og-image-en.jpg','og-image-ru.jpg'):
     src=f'src_img/brand/{logo}'
     if os.path.exists(src): shutil.copy(src,f'{OUT}/img/{logo}')
-for root_asset in ('favicon.ico','favicon-32.png','apple-touch-icon.png','icon-512.png'):
+for root_asset in ('favicon.ico','favicon-32.png','favicon.svg','apple-touch-icon.png','icon-512.png'):
     src=f'src_img/brand/{root_asset}'
     if os.path.exists(src): shutil.copy(src,f'{OUT}/{root_asset}')
-# SVG favicon — navy + orange mark matching brand
-open(OUT+'/favicon.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#0B1F3A"/><path d="M14 20h36l-5 10H19z" fill="#1B3A5C"/><path d="M16 32h32l-5 10H21z" fill="#E8912D"/><path d="M18 44h28l-5 10H23z" fill="#1B3A5C"/></svg>')
-# og image from premium hero photo
-hero_src='src_img/arch/arch-15.webp' if os.path.exists('src_img/arch/arch-15.webp') else ('src_img/arch/arch-01.webp' if os.path.exists('src_img/arch/arch-01.webp') else 'src_img/G-1.webp')
-g=Image.open(hero_src).convert('RGB'); w,h=g.size; t=int(w*630/1200)
-g.crop((0,max(0,(h-t)//2),w,max(0,(h-t)//2)+t)).resize((1200,630)).save(OUT+'/img/og-image.jpg',quality=82)
 css=open('style.css',encoding='utf-8').read(); open(OUT+'/css/style.css','w',encoding='utf-8').write(css)
 js=open('js/site.js',encoding='utf-8').read(); open(OUT+'/js/site.js','w',encoding='utf-8').write(js)
 i18n=open('js/i18n.js',encoding='utf-8').read(); open(OUT+'/js/i18n.js','w',encoding='utf-8').write(i18n)
@@ -73,8 +67,16 @@ def phones():
     return out
 def phones_html(sep='<br>'):
     return sep.join(f'<a href="{phone_href(p)}">{E(p)}</a>' for p in phones())
-def org():
-    o={"@type":"LocalBusiness","@id":BASE+"/#org","name":NAME,"url":BASE+"/","image":BASE+"/img/og-image.jpg","areaServed":"GE","description":"EPS (გაფართოებული პოლისტირონის) დეკორატიული ფასადის ელემენტების მწარმოებელი საქართველოში."}
+def og_url(L):
+    return BASE+('/img/og-image.jpg' if L=='ka' else f'/img/og-image-{L}.jpg')
+def svg_size(path):
+    m=re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', open(path,encoding='utf-8').read())
+    return float(m.group(1)), float(m.group(2))
+def logo_dims(sfx, target_h):
+    w,h=svg_size(f'src_img/brand/logo-color{sfx}.svg')
+    return round(w*target_h/h), target_h
+def org(L='ka'):
+    o={"@type":"LocalBusiness","@id":BASE+"/#org","name":NAME,"url":BASE+"/","image":og_url(L),"areaServed":"GE","description":"EPS (გაფართოებული პოლისტირონის) დეკორატიული ფასადის ელემენტების მწარმოებელი საქართველოში."}
     ps=phones()
     if ps: o['telephone']=ps if len(ps)>1 else ps[0]
     if ok(cfg['email']): o['email']=cfg['email']
@@ -97,8 +99,8 @@ PAGES=[]
 SOCIAL=''.join(f'<a class="social-link" href="{E(cfg[k])}" rel="noopener" aria-label="{l}">{l}</a>' for k,l in (('facebook','Facebook'),('instagram','Instagram')) if cfg[k])
 SOCIAL=f'<p class="social">{SOCIAL}</p>' if SOCIAL else ''
 def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',home=False):
-    url=BASE+path; og=og or BASE+'/img/og-image.jpg'
-    graph=[org(),{"@type":"WebSite","@id":BASE+"/#site","url":BASE+"/","name":NAME,"inLanguage":L}]+(ld or [])
+    url=BASE+path; og=og or og_url(L)
+    graph=[org(L),{"@type":"WebSite","@id":BASE+"/#site","url":BASE+"/","name":NAME,"inLanguage":L}]+(ld or [])
     cats=''.join(f'<li><a href="/products/{c}/" data-i18n="cat.{c}">{E(CAT[c]["title"])}</a></li>' for c in CAT)
     addr_ka=E(', '.join(v for v in (cfg['street'],cfg['city']) if v))
     nap=f'<strong data-i18n="brand.name">{E(NAME)}</strong><br><span data-i18n-street data-ka="{addr_ka}">{addr_ka}</span>'
@@ -108,7 +110,10 @@ def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',h
     hero_pre=HERO_PRELOAD if home else ''
     lang_switch='@@LANGSWITCH@@'
     SFX='' if L=='ka' else '-'+L
-    brand=f'''<a class="brand" href="/" aria-label="{E(NAME)}"><img class="brand-logo brand-logo--color" data-logo="logo-color" src="/img/logo-color{SFX}.png" width="150" height="58" alt="{E(NAME)}"><img class="brand-logo brand-logo--white" data-logo="logo-white" src="/img/logo-white{SFX}.png" width="150" height="58" alt="" aria-hidden="true"></a>'''
+    lw,lh=logo_dims(SFX,48)
+    fw,fh=logo_dims(SFX,44)
+    brand=f'''<a class="brand" href="/" aria-label="{E(NAME)}" data-i18n="brand.name" data-i18n-attr="aria-label"><img class="brand-logo brand-logo--color" data-logo="logo-color" src="/img/logo-color{SFX}.svg" width="{lw}" height="{lh}" alt="{E(NAME)}" data-i18n="brand.name" data-i18n-attr="alt"><img class="brand-logo brand-logo--white" data-logo="logo-white" src="/img/logo-white{SFX}.svg" width="{lw}" height="{lh}" alt="{E(NAME)}" data-i18n="brand.name" data-i18n-attr="alt" aria-hidden="true"></a>'''
+    footer_brand=f'''<a class="footer-brand" href="/" aria-label="{E(NAME)}" data-i18n="brand.name" data-i18n-attr="aria-label"><img class="footer-logo" data-logo="logo-white" src="/img/logo-white{SFX}.svg" width="{fw}" height="{fh}" alt="{E(NAME)}" data-i18n="brand.name" data-i18n-attr="alt"></a>'''
     html_=f'''<!DOCTYPE html>
 <html lang="{L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="{robots}">
@@ -120,7 +125,7 @@ def _page_L(L,path,title,desc,body,ld=None,og=None,noindex=False,typ='website',h
 <script type="application/ld+json">{json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False)}</script></head><body class="{body_cls}">
 <header class="site-header"><div class="wrap bar">{brand}<button class="nav-toggle" type="button" aria-label="მენიუ" data-i18n="nav.menu" data-i18n-attr="aria-label" aria-expanded="false" aria-controls="site-nav"><span></span></button><nav id="site-nav" class="site-nav" aria-label="მთავარი მენიუ" data-i18n="nav.main" data-i18n-attr="aria-label"><a href="/products/" data-i18n="nav.products">პროდუქცია</a><a href="/blog/" data-i18n="nav.blog">ბლოგი</a><a class="nav-cta" href="/contact/" data-i18n="nav.contact">კონტაქტი</a>{lang_switch}</nav></div></header>
 <main class="page-main">{body}</main>
-<footer><div class="wrap fgrid"><div><h2 data-i18n="footer.contact">კონტაქტი</h2>{contact}{SOCIAL}</div><div><h2 data-i18n="footer.products">პროდუქცია</h2><ul>{cats}</ul></div><div class="site-col"><h2 data-i18n="footer.site">საიტი</h2><ul><li><a href="/" data-i18n="footer.home">მთავარი</a></li><li><a href="/products/" data-i18n="footer.catalog">კატალოგი</a></li><li><a href="/blog/" data-i18n="nav.blog">ბლოგი</a></li><li><a href="/contact/" data-i18n="nav.contact">კონტაქტი</a></li></ul></div></div><div class="wrap copy">© {datetime.date.today().year} <span data-i18n="brand.name">{E(NAME)}</span>. <span data-i18n="footer.copy">EPS დეკორატიული ფასადის ელემენტები, საქართველო.</span></div></footer>
+<footer><div class="wrap fgrid"><div>{footer_brand}<h2 data-i18n="footer.contact">კონტაქტი</h2>{contact}{SOCIAL}</div><div><h2 data-i18n="footer.products">პროდუქცია</h2><ul>{cats}</ul></div><div class="site-col"><h2 data-i18n="footer.site">საიტი</h2><ul><li><a href="/" data-i18n="footer.home">მთავარი</a></li><li><a href="/products/" data-i18n="footer.catalog">კატალოგი</a></li><li><a href="/blog/" data-i18n="nav.blog">ბლოგი</a></li><li><a href="/contact/" data-i18n="nav.contact">კონტაქტი</a></li></ul></div></div><div class="wrap copy">© {datetime.date.today().year} <span data-i18n="brand.name">{E(NAME)}</span>. <span data-i18n="footer.copy">EPS დეკორატიული ფასადის ელემენტები, საქართველო.</span></div></footer>
 <script src="/js/i18n.js" defer></script><script src="/js/site.js" defer></script></body></html>'''
     return html_
 
@@ -272,7 +277,7 @@ for s_,_t,_d,_b in BLOG:
         return crumbs_html(_cr(L))+f'<section><div class="wrap narrow"><article class="reveal"><p class="eyebrow" data-i18n="blog.post">სტატია</p><h1>{E(t_)}</h1><p class="meta"><span data-i18n="blog.published">გამოქვეყნდა:</span> <time datetime="{TODAY}">{TODAY}</time></p>{b_}{CTA()}</article></div></section>'
     def _ld(L,s_=s_):
         t_,d_,_=blog_text(s_,L)
-        return [crumbs_ld(_cr(L)),{"@type":"Article","headline":t_,"description":d_,"inLanguage":L,"datePublished":TODAY,"dateModified":TODAY,"mainEntityOfPage":BASE+f'/blog/{s_}/',"image":BASE+"/img/og-image.jpg","author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}}]
+        return [crumbs_ld(_cr(L)),{"@type":"Article","headline":t_,"description":d_,"inLanguage":L,"datePublished":TODAY,"dateModified":TODAY,"mainEntityOfPage":BASE+f'/blog/{s_}/',"image":og_url(L),"author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}}]
     def _title(L,s_=s_): return f'{blog_text(s_,L)[0]} | {NAME}'
     def _desc(L,s_=s_): return blog_text(s_,L)[1]
     page(f'/blog/{s_}/',_title,_desc,_body,_ld,typ='article')

@@ -197,9 +197,12 @@ body.is-home .page-main{padding-top:0}
   line-height:0;
 }
 .brand-logo{
-  height:clamp(36px,4.2vw,48px);
+  height:clamp(36px,7.4vw,50px);
   width:auto;
+  max-width:calc(100vw - 108px);
   display:block;
+  object-fit:contain;
+  object-position:left center;
 }
 .brand-logo--white{display:none}
 .brand span{
@@ -1225,6 +1228,17 @@ footer h2{
 footer a{color:color-mix(in oklab, var(--cream) 62%, #9A958C);text-decoration:none}
 footer a:hover{color:var(--cream)}
 footer strong{color:var(--cream);font-weight:600}
+.footer-brand{
+  display:inline-block;
+  margin:0 0 18px;
+  line-height:0;
+  text-decoration:none;
+}
+.footer-logo{
+  display:block;
+  width:min(100%,280px);
+  height:auto;
+}
 .fgrid{
   display:grid;
   grid-template-columns:1.2fr 1.6fr .8fr;
