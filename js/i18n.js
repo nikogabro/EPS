@@ -385,8 +385,8 @@
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
 
-    document.querySelectorAll(".brand-logo[data-logo]").forEach(function (img) {
-      var src = "/img/" + img.getAttribute("data-logo") + (lang === "ka" ? "" : "-" + lang) + ".png";
+    document.querySelectorAll("[data-logo]").forEach(function (img) {
+      var src = "/img/" + img.getAttribute("data-logo") + (lang === "ka" ? "" : "-" + lang) + ".svg";
       if (img.getAttribute("src") !== src) img.setAttribute("src", src);
     });
 
