@@ -1373,6 +1373,126 @@ th{
 .contact dd a{text-decoration:none;color:var(--ink)}
 .contact dd a:hover{color:var(--accent-deep)}
 
+/* Phone contact sheet: stacked, full-width actions. Desktop grid above stays. */
+@media (max-width:760px){
+  .page-main:has(.contact){
+    padding-top:var(--header-h);
+  }
+  .page-main:has(.contact) > .crumbs{
+    padding-top:12px;
+  }
+  .page-main:has(.contact) > .contact{
+    padding-top:4px;
+    padding-bottom:36px;
+  }
+  .contact .page-hero{
+    padding:6px 0 0;
+  }
+  .contact .page-hero h1{
+    margin-bottom:12px;
+    overflow-wrap:anywhere;
+  }
+  .contact .eyebrow,
+  .contact .lead,
+  .contact dt,
+  .contact dd{
+    overflow-wrap:anywhere;
+    max-width:100%;
+  }
+  .contact .lead{
+    margin-bottom:4px;
+    line-height:1.6;
+  }
+  .contact dl{
+    display:flex;
+    flex-direction:column;
+    gap:0;
+    max-width:none;
+    margin:8px 0 0;
+    min-width:0;
+  }
+  .contact dt{
+    padding:18px 2px 8px;
+    letter-spacing:.12em;
+  }
+  .contact dt:first-of-type{padding-top:8px}
+  .contact dd{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:8px;
+    min-width:0;
+    max-width:100%;
+    font-size:1.0625rem;
+    line-height:1.35;
+  }
+  .contact dd br{display:none}
+  .contact dd a{
+    display:flex;
+    align-items:center;
+    width:100%;
+    min-width:0;
+    min-height:48px;
+    margin:0;
+    padding:12px 16px;
+    box-sizing:border-box;
+    background:var(--surface);
+    border:1px solid var(--line-strong);
+    border-radius:var(--radius);
+    color:var(--ink);
+    line-height:1.35;
+    overflow-wrap:anywhere;
+    word-break:break-word;
+    touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .contact dd a:hover,
+  .contact dd a:active{
+    color:var(--ink);
+    background:var(--bg-2);
+  }
+  .contact dd a[href^="tel:"]{
+    background:var(--charcoal);
+    border-color:var(--charcoal);
+    color:var(--cream);
+  }
+  .contact dd a[href^="tel:"]:hover,
+  .contact dd a[href^="tel:"]:active{
+    background:var(--charcoal-2);
+    color:var(--cream);
+  }
+  .contact dd a[href*="wa.me"]{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:var(--charcoal);
+  }
+  .contact dd a[href*="wa.me"]:hover,
+  .contact dd a[href*="wa.me"]:active{
+    background:var(--accent-deep);
+    border-color:var(--accent-deep);
+    color:var(--charcoal);
+  }
+  .contact dd[data-i18n-hours]{
+    min-height:48px;
+    justify-content:center;
+    padding:4px 16px 2px;
+    color:var(--ink);
+  }
+  .map{
+    max-width:100%;
+    min-width:0;
+    margin-top:20px;
+    border:1px solid var(--line);
+  }
+  .map iframe{
+    display:block;
+    width:100%;
+    max-width:100%;
+    height:min(68vw, 280px);
+    margin-top:0;
+  }
+}
+
 @media (max-width:760px){
   .prod{grid-template-columns:1fr}
   .pimg{position:static;min-height:240px}
