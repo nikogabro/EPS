@@ -67,6 +67,13 @@ def phones():
     return out
 def phones_html(sep='<br>'):
     return sep.join(f'<a href="{phone_href(p)}">{E(p)}</a>' for p in phones())
+def maps_directions():
+    src=cfg.get('map_embed_src') or ''
+    m=re.search(r'[?&]q=([^&]+)', src)
+    if m: return 'https://www.google.com/maps/dir/?api=1&destination='+m.group(1)
+    if ok(cfg.get('lat','')) and ok(cfg.get('lng','')):
+        return 'https://www.google.com/maps/dir/?api=1&destination='+str(cfg['lat'])+','+str(cfg['lng'])
+    return ''
 def og_url(L):
     return BASE+('/img/og-image.jpg' if L=='ka' else f'/img/og-image-{L}.jpg')
 def svg_size(path):
@@ -287,7 +294,9 @@ rows=[]
 if phones(): rows.append(f'<dt data-i18n="contact.phone">ტელეფონი</dt><dd>{phones_html("<br>")}</dd>')
 if cfg['whatsapp']: rows.append(f'<dt data-i18n="contact.whatsapp">WhatsApp</dt><dd><a href="{E(cfg["whatsapp"])}" rel="noopener" data-i18n="contact.write">მოგვწერეთ</a></dd>')
 addr=f'{E(cfg["street"])}, {E(cfg["city"])}'
-rows.append(f'<dt data-i18n="contact.email">ელფოსტა</dt><dd><a href="mailto:{E(cfg["email"])}">{E(cfg["email"])}</a></dd><dt data-i18n="contact.address">მისამართი</dt><dd data-i18n-street data-ka="{addr}">{addr}</dd><dt data-i18n="contact.hours">სამუშაო საათები</dt><dd data-i18n-hours data-ka="{E(cfg["hours"])}">{E(cfg["hours"])}</dd>')
+maps=maps_directions()
+addr_dd=(f'<dd><a href="{E(maps)}" rel="noopener" data-i18n-street data-ka="{addr}">{addr}</a></dd>' if maps else f'<dd data-i18n-street data-ka="{addr}">{addr}</dd>')
+rows.append(f'<dt data-i18n="contact.email">ელფოსტა</dt><dd><a href="mailto:{E(cfg["email"])}">{E(cfg["email"])}</a></dd><dt data-i18n="contact.address">მისამართი</dt>{addr_dd}<dt data-i18n="contact.hours">სამუშაო საათები</dt><dd data-i18n-hours data-ka="{E(cfg["hours"])}">{E(cfg["hours"])}</dd>')
 for k,l in (('facebook','Facebook'),('instagram','Instagram')):
     if cfg[k]: rows.append(f'<dt>{l}</dt><dd><a href="{E(cfg[k])}" rel="noopener">{l}</a></dd>')
 mp=f'<div class="map"><iframe src="{E(cfg["map_embed_src"])}" title="რუკა: {E(NAME)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>' if cfg['map_embed_src'] else ''
