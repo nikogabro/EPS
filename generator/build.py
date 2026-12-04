@@ -313,7 +313,7 @@ open(OUT+'/index.html','w',encoding='utf-8').write(f'''<!DOCTYPE html>
 <title>{E(NAME)} | EPS ფასადის დეკორი</title><meta name="description" content="EPS ფასადის დეკორატიული ელემენტები: კარნიზები, სვეტები, პანელები. წარმოება საქართველოში.">
 <link rel="canonical" href="{BASE}/ka/"><meta name="robots" content="index,follow"><meta http-equiv="refresh" content="0;url=/ka/">{_alts}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>(function(){{var l=(navigator.language||'ka').slice(0,2).toLowerCase();var t={{ru:'/ru/',en:'/en/'}}[l]||'/ka/';location.replace(t)}})()</script></head>
+</head>
 <body style="font-family:sans-serif;text-align:center;padding:48px"><h1>{E(NAME)}</h1><p><a href="/ka/">ქართული</a> · <a href="/en/">English</a> · <a href="/ru/">Русский</a></p></body></html>''')
 # ---------- sitemap, robots, llms, vercel
 urls=''.join(f'<url><loc>{BASE}{_lp(u,L)}</loc><lastmod>{TODAY}</lastmod>'+''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{BASE}{_lp(u,x)}"/>' for x in LANGS)+'</url>' for u in PAGES for L in LANGS)
