@@ -93,7 +93,8 @@ def org(L='ka'):
         if ok(cfg['city']): ad['addressLocality']=cfg['city']
         o['address']=ad
     if cfg['lat'] and cfg['lng']: o['geo']={"@type":"GeoCoordinates","latitude":cfg['lat'],"longitude":cfg['lng']}
-    sa=[cfg[k] for k in ('facebook','instagram') if cfg[k]]
+    if cfg.get('gbp'): o['hasMap']=cfg['gbp']
+    sa=[cfg[k] for k in ('facebook','instagram','gbp') if cfg.get(k)]
     if sa: o['sameAs']=sa
     return o
 def crumbs_ld(items):
