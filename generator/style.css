@@ -1372,6 +1372,11 @@ th{
 .contact dd{margin:0;font-size:1.05rem}
 .contact dd a{text-decoration:none;color:var(--ink)}
 .contact dd a:hover{color:var(--accent-deep)}
+.partner{margin:36px 0 0;max-width:560px;padding-top:22px;border-top:1px solid var(--line,rgba(0,0,0,.12))}
+.partner h2{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.partner p{margin:0}
+.partner a{color:var(--ink)}
+.partner a:hover{color:var(--accent-deep)}
 
 /* Phone contact sheet: stacked, full-width actions. Desktop grid above stays. */
 @media (max-width:760px){
