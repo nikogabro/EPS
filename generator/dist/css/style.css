@@ -1675,7 +1675,7 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
 }
 .corner-stones-grid .corner-stone-card .ph{
   height:auto;
-  aspect-ratio:16 / 9;
+  aspect-ratio:1 / 1;
   padding:0;
   background:#f0ede7;
 }

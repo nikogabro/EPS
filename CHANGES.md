@@ -18,8 +18,8 @@
 
 ## Corner Stones — 8 models
 - Added an architectural category cover showing corner-stone details installed on a facade.
-- Cleaned and normalized all eight original model photos, preserving both the angled L-profile and segmented-block product silhouettes.
-- Tuned framing for the two different model families and updated category cards and product detail images.
+- Replaced the earlier low-resolution scan-style visuals with a coordinated AI-refined studio image set for all eight models, based on the catalogue’s two shape families (angled L-profiles and segmented corner blocks).
+- Set the category cards and product detail images to a square frame so the models read larger and more consistently. The generated visuals are presentation images, not dimensioned technical drawings; verify measurements and finish against the product specification before ordering.
 
 ## Generator and output
 - Updated generator source images and styles so future builds retain the improvements.
