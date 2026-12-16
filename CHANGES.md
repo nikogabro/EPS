@@ -1,39 +1,26 @@
-# Website update
+# EPS website update
 
-## Language corrections
-
-- Added English and Russian translations for every catalogue product-use description.
-- Localized company and product structured data, including business descriptions, address fields, material names, product descriptions, size labels and page language metadata.
-- Corrected the remaining Georgian text in generated English and Russian page content and accessibility labels.
+## Language and content
+- Fixed Georgian fallback text appearing on English and Russian pages, including catalogue descriptions, metadata, structured data and accessibility labels.
+- Localized product and company structured data, including business descriptions, material names, address fields, product descriptions and size labels.
 - Corrected an English word accidentally left in one Russian blog paragraph.
+- Added the full-length project-planning article in Georgian, English and Russian, linked from the home page, blog archive and sitemap.
 
-## New blog article
+## Wood Panels — 10 models
+- Added a studio-style category cover.
+- Trimmed and normalized the ten original model photos while preserving their silhouettes.
+- Standardized card and detail image framing to prevent margins, distortion and excessive cropping.
 
-Added a full-length article in Georgian, English and Russian:
+## 4 cm Textured Facade Panels — 10 models
+- Added a dedicated category cover.
+- Cleaned the scan backgrounds on all ten original product photos and normalized them to consistent studio canvases.
+- Preserved each original texture and silhouette, with matching card and detail image framing.
 
-- Georgian: `/ka/blog/eps-facade-project-planning/`
-- English: `/en/blog/eps-facade-project-planning/`
-- Russian: `/ru/blog/eps-facade-project-planning/`
+## Corner Stones — 8 models
+- Added an architectural category cover showing corner-stone details installed on a facade.
+- Cleaned and normalized all eight original model photos, preserving both the angled L-profile and segmented-block product silhouettes.
+- Tuned framing for the two different model families and updated category cards and product detail images.
 
-The article covers project briefing, coordinated product selection, measurements and proportions, technical compatibility, budgeting, installation planning, final inspection and a pre-order checklist. It is linked from the home page, blog archive and sitemap.
-
-## Rebuild
-
-From the `generator/` directory, run `python build.py` (Python 3 and Pillow required). See `generator/README.txt` for source-file guidance.
-
-## Wood-panel product imagery
-
-- Added a dedicated studio-style category cover image for the wood-panel range.
-- Trimmed and normalized all 10 existing wood-panel product photos to a consistent 16:9 canvas, preserving the real catalogue silhouettes.
-- Updated only the wood-panel category and product cards to use equal image boxes and `object-fit: contain`, avoiding stretched or aggressively cropped product photos.
-- Applied matching framing to the wood-panel product detail image panel.
-- Updated the generator and its source assets so future builds keep these image changes.
-
-
-## 4 cm textured facade panels
-
-- Added a dedicated studio-style cover image for the textured facade panel category.
-- Removed the flat white scan background from all 10 authentic product photos and normalized them to 16:9 studio canvases.
-- Improved tonal definition and subtle contact shadows while preserving each original texture pattern and silhouette.
-- Updated product cards and detail pages with consistent warm-neutral image framing.
-- Updated the generator and its source assets so future builds retain these improvements.
+## Generator and output
+- Updated generator source images and styles so future builds retain the improvements.
+- Included generated Georgian, English and Russian pages for all updated categories.

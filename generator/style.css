@@ -1656,3 +1656,48 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
   height:auto;
   object-fit:contain;
 }
+
+/* Corner stones: installed-facade category cover and even 16:9 studio product cards. */
+.corner-stone-category-card .ph{
+  height:auto;
+  aspect-ratio:2 / 1;
+  padding:0;
+  background:#eee9e1;
+}
+.corner-stone-category-card .ph img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+}
+.corner-stones-grid .corner-stone-card .ph{
+  height:auto;
+  aspect-ratio:16 / 9;
+  padding:0;
+  background:#f0ede7;
+}
+.corner-stones-grid .corner-stone-card .ph img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+}
+.corner-stone-product{
+  background:#f0ede7;
+  border:1px solid var(--line);
+  padding:12px;
+}
+.corner-stone-product img{
+  display:block;
+  width:100%;
+  max-width:100%;
+  max-height:none;
+  height:auto;
+  object-fit:contain;
+}
