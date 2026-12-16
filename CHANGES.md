@@ -28,3 +28,12 @@ From the `generator/` directory, run `python build.py` (Python 3 and Pillow requ
 - Updated only the wood-panel category and product cards to use equal image boxes and `object-fit: contain`, avoiding stretched or aggressively cropped product photos.
 - Applied matching framing to the wood-panel product detail image panel.
 - Updated the generator and its source assets so future builds keep these image changes.
+
+
+## 4 cm textured facade panels
+
+- Added a dedicated studio-style cover image for the textured facade panel category.
+- Removed the flat white scan background from all 10 authentic product photos and normalized them to 16:9 studio canvases.
+- Improved tonal definition and subtle contact shadows while preserving each original texture pattern and silhouette.
+- Updated product cards and detail pages with consistent warm-neutral image framing.
+- Updated the generator and its source assets so future builds retain these improvements.

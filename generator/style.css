@@ -1612,3 +1612,47 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
   height:auto;
   object-fit:contain;
 }
+
+
+/* 4 cm textured facade panels: consistent product framing on warm studio canvases. */
+.texture-panel-category-card .ph{
+  background:#eee9e1;
+  padding:0;
+}
+.texture-panel-category-card .ph img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+}
+.texture-panel-card .ph{
+  height:auto;
+  aspect-ratio:16 / 9;
+  padding:0;
+  background:#f0ede7;
+}
+.texture-panel-card .ph img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+}
+.texture-panel-product{
+  background:#f0ede7;
+  border:1px solid var(--line);
+  padding:12px;
+}
+.texture-panel-product img{
+  display:block;
+  width:100%;
+  max-width:100%;
+  max-height:none;
+  height:auto;
+  object-fit:contain;
+}
