@@ -29,6 +29,8 @@ def put_img(key,outname,folder='src_img'):
 for p in P:
     p['imgurl']=put_img(p['img'],f"products/eps-{p['cat']}-{p['slug']}.webp"); p['wh']=IMG[f"products/eps-{p['cat']}-{p['slug']}.webp"]
     p['url']=f"/products/{p['cat']}/{p['slug']}/"
+# Dedicated generated hero image for the wood-panel category.
+wood_panel_cover=put_img('khis-panelebi-cover','products/eps-khis-panelebi-cover.webp',folder='src_img/catalog')
 HERO_W=(640,960,1280)
 def hero_variants(name):
     base=name[:-5]; src=f'src_img/arch/{base}.webp'
@@ -181,7 +183,8 @@ def sizesum(p):
 def card(p,i=None):
     c=CAT[p['cat']]
     idx=f'<span class="card-index">{i:02d}</span>' if i is not None else ''
-    return f'<a class="card {c["kind"]} reveal" href="{p["url"]}">{idx}<span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span>{E(sizesum(p))}</span></span></a>'
+    extra=' wood-panel-card' if p['cat']=='khis-panelebi' else ''
+    return f'<a class="card {c["kind"]}{extra} reveal" href="{p["url"]}">{idx}<span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span>{E(sizesum(p))}</span></span></a>'
 CTA=lambda: f'<div class="cta-row"><a class="btn dark" href="/contact/" data-i18n="cta.price">ფასის მოთხოვნა</a>'+(f'<a class="btn line" href="{phone_href()}">{E(cfg["phone"])}</a>' if phones() else '')+'</div>'
 
 # ---------- home
@@ -190,7 +193,10 @@ cats_html=''
 for i,c in enumerate(cat_list,1):
     first=[x for x in P if x['cat']==c][0]
     count=len([x for x in P if x['cat']==c])
-    cats_html+=f'<a class="card {CAT[c]["kind"]} reveal" href="/products/{c}/"><span class="card-index">{i:02d}</span><span class="ph">{img("/img/products/eps-"+c+"-"+first["slug"]+".webp",first["wh"],CAT[c]["title"])}</span><span class="cap"><b data-i18n="cat.{c}">{E(CAT[c]["title"])}</b><span><span class="js-count">{count}</span> <span data-i18n="products.count">პროდუქტი</span></span></span></a>'
+    cover_url=wood_panel_cover if c=='khis-panelebi' else "/img/products/eps-"+c+"-"+first["slug"]+".webp"
+    cover_wh=IMG["products/eps-khis-panelebi-cover.webp"] if c=='khis-panelebi' else first["wh"]
+    extra=' wood-panel-category-card' if c=='khis-panelebi' else ''
+    cats_html+=f'<a class="card {CAT[c]["kind"]}{extra} reveal" href="/products/{c}/"><span class="card-index">{i:02d}</span><span class="ph">{img(cover_url,cover_wh,CAT[c]["title"])}</span><span class="cap"><b data-i18n="cat.{c}">{E(CAT[c]["title"])}</b><span><span class="js-count">{count}</span> <span data-i18n="products.count">პროდუქტი</span></span></span></a>'
 
 # company facade examples + premium architectural atmosphere photos
 gal_items=[]
@@ -251,7 +257,8 @@ for c,cd in CAT.items():
     others=''.join(f'<li><a href="/products/{o}/" data-i18n="cat.{o}">{E(CAT[o]["title"])}</a></li>' for o in CAT if o!=c)
     cr=[('მთავარი','/'),('პროდუქცია','/products/'),(cd['title'],f'/products/{c}/')]
     cards=''.join(card(p,i+1) for i,p in enumerate(ps))
-    body=crumbs_html(cr)+f'<section><div class="wrap"><div class="page-hero reveal"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])} EPS (გაფართოებული პოლისტირონი) მსუბუქია და ფასადზე სწრაფად მაგრდება. აირჩიეთ პროდუქტი ზომების სანახავად.</p></div><div class="grid">{cards}</div><h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
+    grid_class='grid wood-panels-grid' if c=='khis-panelebi' else 'grid'
+    body=crumbs_html(cr)+f'<section><div class="wrap"><div class="page-hero reveal"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])} EPS (გაფართოებული პოლისტირონი) მსუბუქია და ფასადზე სწრაფად მაგრდება. აირჩიეთ პროდუქტი ზომების სანახავად.</p></div><div class="{grid_class}">{cards}</div><h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
     page(f'/products/{c}/',f'{cd["title"]} – EPS ფასადის დეკორი | {NAME}',f'{cd["title"]} პოლისტირონისგან (EPS): {len(ps)} პროდუქტი, ზომები და შეკვეთა საქართველოში. {cd["intro"]}'[:300],body,
      [crumbs_ld(cr),{"@type":"CollectionPage","name":cd['title'],"url":BASE+f'/products/{c}/',"inLanguage":"ka"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+p['url'],"name":p['name']} for i,p in enumerate(ps)]}])
 
@@ -269,7 +276,8 @@ for p in P:
     i=P.index(p); rel=(rel[rel.index(next((x for x in rel if P.index(x)>i),rel[0] if rel else None)):]+rel)[:4] if rel else []
     cr=[('მთავარი','/'),('პროდუქცია','/products/'),(cd['title'],f'/products/{p["cat"]}/'),(p['name'],p['url'])]
     meta=(f'მოდელი: {E(p["code"])} · ' if p['code'] else '')+f'კატეგორია: <a href="/products/{p["cat"]}/">{E(cd["title"])}</a> · მასალა: EPS'
-    body=crumbs_html(cr)+f'''<section><div class="wrap"><article class="prod reveal"><div class="pimg">{img(p["imgurl"],p["wh"],p["name"]+" – "+cd["title"],False).replace('<img ','<img fetchpriority="high" decoding="async" ',1)}</div><div><p class="eyebrow" data-i18n="prod.eyebrow">პროდუქტი</p><h1>{E(p["name"])}</h1><p class="meta">{meta}</p><p>{E(d1)}</p><h2 data-i18n="prod.sizes">ზომები</h2><div class="tw"><table><thead><tr><th data-i18n="prod.model">მოდელი</th><th data-i18n="prod.size">ზომა</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">{E(szs)} სხვა ზომის საჭიროების შემთხვევაში დაგვიკავშირდით.</p>{CTA()}</div></article>
+    pimg_class='pimg wood-panel-product' if p['cat']=='khis-panelebi' else 'pimg'
+    body=crumbs_html(cr)+f'''<section><div class="wrap"><article class="prod reveal"><div class="{pimg_class}">{img(p["imgurl"],p["wh"],p["name"]+" – "+cd["title"],False).replace('<img ','<img fetchpriority="high" decoding="async" ',1)}</div><div><p class="eyebrow" data-i18n="prod.eyebrow">პროდუქტი</p><h1>{E(p["name"])}</h1><p class="meta">{meta}</p><p>{E(d1)}</p><h2 data-i18n="prod.sizes">ზომები</h2><div class="tw"><table><thead><tr><th data-i18n="prod.model">მოდელი</th><th data-i18n="prod.size">ზომა</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">{E(szs)} სხვა ზომის საჭიროების შემთხვევაში დაგვიკავშირდით.</p>{CTA()}</div></article>
 <h2 class="reveal" data-i18n="prod.desc">აღწერა და გამოყენება</h2><p class="lead reveal">{E(d2)}</p>
 <h2 class="sub reveal" data-i18n="prod.related">მსგავსი პროდუქტები</h2><div class="grid">{"".join(card(x) for x in rel)}</div></div></section>'''
     props=[{"@type":"PropertyValue","name":"ზომა ("+m+")","value":s} for m,s in sz]

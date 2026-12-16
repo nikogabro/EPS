@@ -1568,3 +1568,47 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
 
 /* product photos: white background filling the whole image box */
 .card .ph, .pimg { background: #fff; }
+
+
+/* Wood panels: consistent image framing, while preserving each authentic product silhouette. */
+.wood-panel-category-card .ph{
+  background:#eee9e1;
+  padding:0;
+}
+.wood-panel-category-card .ph img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+}
+.wood-panels-grid .wood-panel-card .ph{
+  height:auto;
+  aspect-ratio:16 / 9;
+  padding:0;
+  background:#fff;
+}
+.wood-panels-grid .wood-panel-card .ph img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+}
+.wood-panel-product{
+  background:#fff;
+  border:1px solid var(--line);
+  padding:12px;
+}
+.wood-panel-product img{
+  display:block;
+  width:100%;
+  max-width:100%;
+  max-height:none;
+  height:auto;
+  object-fit:contain;
+}

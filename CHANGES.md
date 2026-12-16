@@ -20,3 +20,11 @@ The article covers project briefing, coordinated product selection, measurements
 ## Rebuild
 
 From the `generator/` directory, run `python build.py` (Python 3 and Pillow required). See `generator/README.txt` for source-file guidance.
+
+## Wood-panel product imagery
+
+- Added a dedicated studio-style category cover image for the wood-panel range.
+- Trimmed and normalized all 10 existing wood-panel product photos to a consistent 16:9 canvas, preserving the real catalogue silhouettes.
+- Updated only the wood-panel category and product cards to use equal image boxes and `object-fit: contain`, avoiding stretched or aggressively cropped product photos.
+- Applied matching framing to the wood-panel product detail image panel.
+- Updated the generator and its source assets so future builds keep these image changes.
