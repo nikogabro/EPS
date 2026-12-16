@@ -95,6 +95,51 @@ DATA = {
 <h2>როცა არ ხართ დარწმუნებული</h2>
 <p>თუ მონტაჟის რომელიმე ეტაპი გაუგებარია, ან თუ ზუსტი მასალებისა და ტექნოლოგიის შესახებ კითხვა გაქვთ, <a href="/contact/">დაგვიკავშირდით</a>. მონტაჟის დაწყებამდე მნიშვნელოვანია პროცესის სრულად გააზრება.</p>
 '''),
+'eps-facade-project-planning': (
+'EPS ფასადის დეკორი: როგორ დავგეგმოთ პროექტი თავიდან ბოლომდე',
+'პრაქტიკული გზამკვლევი ფასადის სტილის, ზომების, პროფილების, ხარჯთაღრიცხვისა და მონტაჟის დაგეგმვისთვის — ნაბიჯ-ნაბიჯ ჩეკლისტით.',
+'''<p>ფასადის დეკორი ყველაზე კარგად მაშინ მუშაობს, როცა ცალკეული პროფილები თავიდანვე ერთიან კომპოზიციად არის დაგეგმილი. თუ კარნიზს, ფანჯრის ჩარჩოსა და კუთხის ელემენტებს ერთმანეთისგან დამოუკიდებლად შეარჩევთ, საბოლოო ფასადი შეიძლება არათანმიმდევრული გამოვიდეს. ეს გზამკვლევი დაგეხმარებათ, გადაწყვეტილებები სწორი თანმიმდევრობით მიიღოთ — პირველი ფოტოდან შეკვეთასა და მონტაჟამდე.</p>
+<h2>1. დაიწყეთ ფასადის მოკლე აღწერით</h2>
+<p>შეკვეთამდე შეაგროვეთ ინფორმაცია, რომელიც მოდელის შერჩევას ამარტივებს: შენობის ფოტოები დღის სინათლეზე, ფასადის ნახაზი ან ესკიზი, ფანჯრების სიგანე-სიმაღლე, კარნიზის ხაზების სავარაუდო სიგრძე და სასურველი სტილი. მიუთითეთ, ახალი მშენებლობაა თუ არსებული ფასადის განახლება. ასევე აღწერეთ ზედაპირის ამჟამინდელი მდგომარეობა და როდის გსურთ სამუშაოების დაწყება.</p>
+<p>ფოტო გადაიღეთ ისე, რომ ჩანდეს მთელი ფასადი და ძირითადი დეტალები. ახლო კადრები სასარგებლოა პროფილისთვის, მაგრამ მთლიან ხედს ვერ ჩაანაცვლებს: პროპორციების შესაფასებლად შენობის მასშტაბიც უნდა ჩანდეს.</p>
+<h2>2. შეადგინეთ ელემენტების ერთიანი სია</h2>
+<p>ჯერ განსაზღვრეთ, რომელი ნაწილები უნდა გამოიკვეთოს. ფასადის კომპოზიციაში შეიძლება შევიდეს:</p>
+<ul>
+<li><a href="/products/sartulis-karnizebi/">სართულის კარნიზები</a> — ჰორიზონტალური ხაზებისა და სართულების ვიზუალური გამიჯვნისთვის;</li>
+<li><a href="/products/fanjris-charchoebi/">ფანჯრის ჩარჩოები</a> და <a href="/products/fanjris-qveda-charchoebi/">ქვედა ჩარჩოები</a> — ღიობების პროპორციის გამოსაკვეთად;</li>
+<li><a href="/products/kutxis-qvebi/">კუთხის ქვები</a> — შენობის კუთხეებზე აქცენტის გასაკეთებლად;</li>
+<li><a href="/products/svetebi/">სვეტები</a> და <a href="/products/kronshteinebi/">კრონშტეინები</a> — შესასვლელის, აივნის ან კარნიზის კომპოზიციისთვის;</li>
+<li><a href="/products/ornamentuli-gvirgvinebi/">ორნამენტული გვირგვინები</a>, პარაპეტები და <a href="/products/inqeqciuri-panelebi/">ფაქტურიანი პანელები</a> — ზედა ხაზისა და დიდი ზედაპირების დასასრულებლად.</li>
+</ul>
+<p>ყველა ელემენტის გამოყენება აუცილებელი არ არის. ხშირად რამდენიმე კარგად შეთანხმებული პროფილი უფრო სუფთა და დამაჯერებელ შედეგს იძლევა, ვიდრე ბევრი ერთმანეთთან კონკურირებადი დეტალი. აირჩიეთ ერთი მთავარი მიმართულება — თანამედროვე, კლასიკური ან ორნამენტული — და შეინარჩუნეთ იგი მთელ ფასადზე.</p>
+<h2>3. შეამოწმეთ ზომები და პროპორციები</h2>
+<p>გაზომეთ თითოეული ფანჯრის სიგანე და სიმაღლე, კედლის მონაკვეთები, კარნიზის გასატარებელი ხაზები და კუთხეების ორივე მხარე. ერთი და იმავე ზომის ყველა ღიობად მიჩნევა სარისკოა: ძველ შენობებში ზომები შეიძლება მცირედ განსხვავდებოდეს. ჩაიწერეთ თითოეული ზომა კონკრეტული მდებარეობის მითითებით, რომ შეკვეთისას არ აგერიოთ.</p>
+<p>პროფილის შერჩევისას გაითვალისწინეთ ფასადის მასშტაბი და ხედვის მანძილი. მაღალი შენობა უფრო ფართო ელემენტებს იტანს, ხოლო პატარა ფასადზე ზედმეტად მასიური დეკორი შეიძლება დამთრგუნველი ჩანდეს. ფანჯრის ჩარჩო, ქვედა პროფილი და კარნიზი ერთმანეთს უნდა ერგებოდეს, როგორც ერთი ნაკრები.</p>
+<h2>4. გადაამოწმეთ ტექნიკური მოთხოვნები</h2>
+<p>EPS-ის დეკორატიული ელემენტი არ უნდა ჩათვალოთ ავტომატურად თბოიზოლაციის ან ჰიდროიზოლაციის შემცვლელად. ეს ფუნქციები დამოკიდებულია მთელ ფასადურ სისტემაზე და არა მხოლოდ დეკორის პროფილზე. შეკვეთამდე დააზუსტეთ ელემენტის ზუსტი შემადგენლობა, გარე დამცავი ფენა, თავსებადობა არსებულ ზედაპირთან და ის მასალები, რომლებიც მონტაჟისთვის არის რეკომენდებული.</p>
+<p>მომწოდებელს ჰკითხეთ, რა წებო, მექანიკური დამაგრება, ნაკერის შემავსებელი, დამცავი საფარი და საღებავია თავსებადი კონკრეტულ პროდუქტთან. თუ პროექტს აქვს ხანძარსაწინააღმდეგო, ენერგოეფექტურობის ან სხვა სპეციალური მოთხოვნები, მოითხოვეთ შესაბამისი ტექნიკური დოკუმენტაცია და შეათანხმეთ გადაწყვეტა პროექტის სპეციალისტთან. ზუსტი წესები ყოველთვის კონკრეტული სისტემის მწარმოებლის ინსტრუქციით უნდა განისაზღვროს.</p>
+<h2>5. მოამზადეთ რაოდენობები და ბიუჯეტი</h2>
+<p>თითოეული პოზიციისთვის ჩამოწერეთ პროდუქტის კოდი ან მოდელი, საჭირო ზომა, რაოდენობა და გამოყენების ადგილი. კარნიზებისა და გრძელი პროფილებისთვის მიუთითეთ მონაკვეთის სიგრძე; ცალკეული დეკორატიული დეტალებისთვის — ცალების რაოდენობა. თუ კედლები ან კუთხეები არათანაბარია, ესეც აღნიშნეთ, რათა ჭრისა და მორგების საკითხი წინასწარ შეფასდეს.</p>
+<p>ფასის შედარებისას მხოლოდ ერთი პროფილის ღირებულებას ნუ დაეყრდნობით. გაითვალისწინეთ დამატებითი მასალები, ზედაპირის მომზადება, მონტაჟი, დამცავი ფენა, შეღებვა, ტრანსპორტირება და შესაძლო დანაკარგი ჭრისას. საბოლოო შეთავაზება სთხოვეთ იმავე ზომებისა და რაოდენობების მიხედვით, რომ ვარიანტები რეალურად შედარებადი იყოს.</p>
+<h2>6. შეათანხმეთ მონტაჟის თანმიმდევრობა</h2>
+<p>სამუშაოების დაწყებამდე განსაზღვრეთ, როდის მზად იქნება ფასადის საფუძველი და როდის დამონტაჟდება ფანჯრები, სახურავის კიდეები და წყლის გადამყვანი ელემენტები. დეკორი არ უნდა ფარავდეს სადრენაჟო გზებს ან ართულებდეს წყლის სწორად მოცილებას. მონტაჟის ზოგადი ეტაპებია ზედაპირის შემოწმება და მომზადება, ელემენტების მშრალი მორგება, მონიშვნა, დამაგრება, ნაკერების დამუშავება და სისტემით გათვალისწინებული დამცავი ფენისა და საღებავის დატანა.</p>
+<p>ეს ჩამონათვალი სამუშაოების დაგეგმვისთვის არის და არა კონკრეტული სამონტაჟო ინსტრუქცია. გამოიყენეთ მხოლოდ იმ მასალებთან თავსებადი სისტემა, რომელიც თქვენი ელემენტისთვის არის განსაზღვრული, და დაიცავით მწარმოებლის მითითებები ტემპერატურაზე, გაშრობის დროზე და დამაგრების მეთოდზე.</p>
+<h2>7. ჩაიბარეთ შედეგი დეტალების შემოწმებით</h2>
+<p>სამუშაოს დასრულებისას დაათვალიერეთ ფასადი როგორც ახლოდან, ისე მოშორებით. შეამოწმეთ, სწორად მიჰყვება თუ არა კარნიზი მონიშნულ ხაზს, თანაბარია თუ არა ფანჯრის ჩარჩოების პროპორციები, კარგად არის თუ არა დამუშავებული შეერთებები და სრულად ფარავს თუ არა დამცავი საფარი იმ ზედაპირებს, რომლებსაც სისტემა ითვალისწინებს. ასევე ჩაინიშნეთ, რომელი საღებავი და მოვლის რეკომენდაცია იქნა გამოყენებული.</p>
+<h2>შეკვეთამდე სწრაფი ჩეკლისტი</h2>
+<ul>
+<li>მთლიანი ფასადის ფოტო და, შესაძლებლობის შემთხვევაში, ნახაზი;</li>
+<li>ფანჯრების, კედლებისა და კარნიზის ხაზების ზომები;</li>
+<li>შერჩეული სტილი და საჭირო ელემენტების სია;</li>
+<li>თითოეული მოდელის კოდი, ზომა და რაოდენობა;</li>
+<li>დამაგრებისა და დამცავი სისტემის თავსებადობა;</li>
+<li>მასალების, სამუშაოებისა და მიწოდების ცალკე ხარჯთაღრიცხვა;</li>
+<li>წარმოების, მიწოდებისა და მონტაჟის სავარაუდო გრაფიკი.</li>
+</ul>
+<h2>როგორ დაგეხმარებით არჩევაში</h2>
+<p>თუ უკვე გაქვთ ფასადის ფოტო, ესკიზი ან მოდელების სია, გამოგვიგზავნეთ და ერთად დავაზუსტოთ შესაფერისი პროფილები, ზომები და რაოდენობები. იხილეთ <a href="/products/">EPS დეკორის კატალოგი</a> ან <a href="/contact/">დაგვიკავშირდით ფასისა და ხელმისაწვდომობის გასარკვევად</a>.</p>'''
+),
+
 },
 'en': {
 'ras-nishnavs-eps-fasadis-dekori': (
@@ -187,6 +232,51 @@ DATA = {
 <h2>When you are not sure</h2>
 <p>If any stage of the installation is unclear, or if you have questions about the exact materials and technology, <a href="/contact/">contact us</a>. Understanding the whole process before you start is the best way to a lasting result.</p>
 '''),
+'eps-facade-project-planning': (
+'EPS facade decoration: how to plan a project from start to finish',
+'A practical guide to facade style, measurements, profiles, budgeting and installation planning, with a step-by-step checklist.',
+'''<p>Facade decoration works best when the individual profiles are planned as one composition. Choosing a cornice, window surround and corner details separately can leave the finished building looking inconsistent. This guide sets out a practical sequence for making those decisions — from the first photo to the order and installation.</p>
+<h2>1. Start with a clear project brief</h2>
+<p>Before choosing a model, collect the information that will help assess the facade: photos taken in daylight, an elevation drawing or sketch, window widths and heights, approximate cornice lengths and the style you want to achieve. State whether this is a new build or a renovation. Describe the current condition of the surface and when you hope to begin the work.</p>
+<p>Take at least one photo showing the entire facade and its main details. Close-ups are useful for reviewing a profile, but they cannot replace an overall view: the scale of the building needs to be visible to judge proportions.</p>
+<h2>2. Make one coordinated list of elements</h2>
+<p>First decide which parts of the building should stand out. A facade scheme may include:</p>
+<ul>
+<li><a href="/products/sartulis-karnizebi/">floor cornices</a> to create horizontal lines and visually separate storeys;</li>
+<li><a href="/products/fanjris-charchoebi/">window frames</a> and <a href="/products/fanjris-qveda-charchoebi/">sill frames</a> to define the proportions of openings;</li>
+<li><a href="/products/kutxis-qvebi/">corner stones</a> to emphasise building corners;</li>
+<li><a href="/products/svetebi/">columns</a> and <a href="/products/kronshteinebi/">brackets</a> for an entrance, balcony or cornice composition;</li>
+<li><a href="/products/ornamentuli-gvirgvinebi/">ornamental crowns</a>, parapets and <a href="/products/inqeqciuri-panelebi/">textured panels</a> to finish the roofline or larger wall areas.</li>
+</ul>
+<p>You do not need every type of element. A small number of well-matched profiles often looks more considered than many details competing for attention. Choose one visual direction — contemporary, classic or ornamental — and keep it consistent across the facade.</p>
+<h2>3. Check dimensions and proportions</h2>
+<p>Measure the width and height of each window, the wall sections, the lines where cornices will run and both sides of each corner. Do not assume every opening is identical: dimensions can vary slightly, particularly on older buildings. Record each measurement with its exact location so that sizes are not mixed up when the order is prepared.</p>
+<p>Choose profile sizes with the scale of the facade and the viewing distance in mind. A tall building can usually carry wider details, while an oversized profile may overwhelm a small facade. Window frames, sill profiles and cornices should look like parts of one coordinated set.</p>
+<h2>4. Confirm the technical requirements</h2>
+<p>A decorative EPS element should not automatically be treated as a replacement for thermal insulation or waterproofing. Those functions depend on the complete facade system, not on the decorative profile alone. Before ordering, confirm the exact product build-up, its external protective finish, compatibility with the existing substrate and the materials recommended for installation.</p>
+<p>Ask the supplier which adhesive, mechanical fixings, joint filler, protective coating and paint are compatible with the specific product. Where a project has fire-safety, energy-performance or other specialist requirements, request the relevant technical documentation and agree the solution with the project professional. The exact method must follow the instructions for the selected system.</p>
+<h2>5. Prepare quantities and a realistic budget</h2>
+<p>For every item, record the product code or model, required size, quantity and location on the building. For cornices and long profiles, provide the length of each run; for individual decorative pieces, provide the number of units. Mention uneven walls or corners so that cutting and fitting can be considered in advance.</p>
+<p>Do not compare quotations by the price of one profile alone. Include ancillary materials, surface preparation, installation, protective coating, painting, delivery and possible cutting waste. Ask each supplier to quote against the same sizes and quantities so that the options can be compared fairly.</p>
+<h2>6. Agree the installation sequence</h2>
+<p>Before work begins, coordinate when the facade substrate will be ready and when windows, roof edges and rainwater components will be installed. Decorative elements must not block drainage paths or make it harder for water to run off correctly. A typical planning sequence is to inspect and prepare the surface, dry-fit the elements, mark their positions, fix them, treat the joints and apply the protective finish and paint specified for the system.</p>
+<p>This is a planning overview, not a product-specific installation specification. Use only materials approved for the selected element and follow the manufacturer's requirements for temperature, curing time and fixing method.</p>
+<h2>7. Inspect the finished work</h2>
+<p>Review the facade both close up and from a distance. Check that cornices follow the intended lines, window surrounds look proportionate, joints are properly finished and the protective coating covers all surfaces required by the chosen system. Keep a note of the paint and maintenance recommendations used for the project.</p>
+<h2>A quick checklist before you order</h2>
+<ul>
+<li>Overall facade photos and, where available, an elevation drawing;</li>
+<li>Measurements for windows, wall sections and cornice runs;</li>
+<li>A chosen style and a coordinated list of elements;</li>
+<li>Product codes, sizes and quantities for each item;</li>
+<li>Confirmation that the fixing and protective systems are compatible;</li>
+<li>A cost breakdown for products, materials, labour and delivery;</li>
+<li>An estimated production, delivery and installation schedule.</li>
+</ul>
+<h2>Need help choosing the profiles?</h2>
+<p>Send us your facade photo, sketch or model list and we can clarify suitable profiles, dimensions and quantities with you. Browse the <a href="/products/">EPS facade decor catalogue</a> or <a href="/contact/">contact us to check price and availability</a>.</p>'''
+),
+
 },
 'ru': {
 'ras-nishnavs-eps-fasadis-dekori': (
@@ -223,7 +313,7 @@ DATA = {
 <p>Сам по себе EPS – хороший материал, но срок службы зависит от правильного монтажа и защиты. Каждый элемент нужно крепить к чистой и прочной поверхности специальным клеевым раствором, при необходимости – дюбелями. После крепления поверхность покрывается защитным слоем и окрашивается краской для фасадов. Этот слой защищает материал от солнца и дождя. Для точной технологии всегда следуйте инструкции производителя.</p>
 <h2>Часто задаваемые вопросы</h2>
 <h3>Декор из EPS долговечен?</h3>
-<p>При правильном монтаже и защитном слое декор из EPS в обычных условиях фасада long сохраняет форму и цвет. Во время монтажа берегите поверхность от повреждений.</p>
+<p>При правильном монтаже и защитном слое декор из EPS в обычных условиях фасада долго сохраняет форму и цвет. Во время монтажа берегите поверхность от повреждений.</p>
 <h3>Его можно красить?</h3>
 <p>Да. После защитного слоя его окрашивают краской для фасадов. При выборе оттенка ориентируйтесь на цвет и стиль всего здания.</p>
 <h3>Как сделать заказ?</h3>
@@ -279,5 +369,50 @@ DATA = {
 <h2>Если вы не уверены</h2>
 <p>Если какой-то этап монтажа непонятен или у вас есть вопросы о точных материалах и технологии, <a href="/contact/">свяжитесь с нами</a>. Понимание всего процесса до начала работ – лучший путь к долгому результату.</p>
 '''),
+'eps-facade-project-planning': (
+'Декор фасада из EPS: как спланировать проект от начала до конца',
+'Практическое руководство по стилю фасада, замерам, профилям, бюджету и планированию монтажа — с пошаговым чек-листом.',
+'''<p>Декор фасада выглядит наиболее цельно, когда отдельные профили заранее подобраны как единая композиция. Если выбирать карниз, оконное обрамление и угловые элементы независимо друг от друга, готовый фасад может выглядеть несогласованно. В этом руководстве описана практичная последовательность решений — от первой фотографии до заказа и монтажа.</p>
+<h2>1. Начните с краткого описания проекта</h2>
+<p>До выбора модели соберите информацию, которая поможет оценить фасад: фотографии при дневном свете, чертёж или эскиз фасада, ширину и высоту окон, примерную длину карнизов и желаемый стиль. Укажите, идёт ли речь о новом строительстве или обновлении существующего здания. Опишите состояние поверхности и желаемые сроки начала работ.</p>
+<p>Сделайте хотя бы один снимок всего фасада с основными деталями. Крупные фотографии полезны для оценки профиля, но не заменяют общий вид: для выбора пропорций должен быть понятен масштаб здания.</p>
+<h2>2. Составьте единый список элементов</h2>
+<p>Сначала определите, какие части здания нужно подчеркнуть. В композицию фасада могут входить:</p>
+<ul>
+<li><a href="/products/sartulis-karnizebi/">межэтажные карнизы</a> — для горизонтальных линий и визуального разделения этажей;</li>
+<li><a href="/products/fanjris-charchoebi/">оконные обрамления</a> и <a href="/products/fanjris-qveda-charchoebi/">нижние оконные рамы</a> — для выделения пропорций проёмов;</li>
+<li><a href="/products/kutxis-qvebi/">угловые камни</a> — для акцента на углах здания;</li>
+<li><a href="/products/svetebi/">колонны</a> и <a href="/products/kronshteinebi/">кронштейны</a> — для оформления входа, балкона или композиции карниза;</li>
+<li><a href="/products/ornamentuli-gvirgvinebi/">орнаментальные венчающие элементы</a>, парапеты и <a href="/products/inqeqciuri-panelebi/">фактурные панели</a> — для завершения верхней линии и оформления крупных поверхностей.</li>
+</ul>
+<p>Использовать все виды элементов необязательно. Несколько хорошо сочетающихся профилей часто создают более продуманный вид, чем множество деталей, конкурирующих за внимание. Выберите одно направление — современное, классическое или орнаментальное — и придерживайтесь его на всём фасаде.</p>
+<h2>3. Проверьте размеры и пропорции</h2>
+<p>Измерьте ширину и высоту каждого окна, участки стен, линии прохождения карнизов и обе стороны каждого угла. Не считайте все проёмы одинаковыми: особенно в старых зданиях размеры могут немного отличаться. Записывайте каждое значение вместе с точным местом замера, чтобы не перепутать размеры при оформлении заказа.</p>
+<p>Подбирайте ширину профиля с учётом масштаба фасада и расстояния обзора. На высоком здании обычно уместны более широкие детали, а слишком массивный профиль может перегрузить небольшой фасад. Оконные обрамления, нижние профили и карнизы должны выглядеть частями одного согласованного набора.</p>
+<h2>4. Уточните технические требования</h2>
+<p>Декоративный элемент из EPS не следует автоматически считать заменой теплоизоляции или гидроизоляции. Эти функции зависят от всей фасадной системы, а не только от декоративного профиля. До заказа уточните конструкцию конкретного изделия, его наружный защитный слой, совместимость с существующим основанием и материалы, рекомендованные для монтажа.</p>
+<p>Спросите поставщика, какие клеевые составы, механические крепления, материалы для швов, защитное покрытие и краска подходят для выбранного изделия. Если у проекта есть специальные требования по пожарной безопасности, энергоэффективности или другим характеристикам, запросите соответствующую техническую документацию и согласуйте решение со специалистом проекта. Точный способ монтажа должен соответствовать инструкциям для выбранной системы.</p>
+<h2>5. Рассчитайте количество и бюджет</h2>
+<p>Для каждой позиции укажите код или модель, нужный размер, количество и место установки. Для карнизов и длинных профилей укажите длину каждого участка; для отдельных декоративных деталей — количество штук. Отметьте неровные стены и углы, чтобы заранее учесть подрезку и подгонку.</p>
+<p>Не сравнивайте предложения только по цене одного профиля. Учитывайте дополнительные материалы, подготовку поверхности, монтаж, защитное покрытие, окраску, доставку и возможные отходы при резке. Просите поставщиков рассчитать стоимость по одинаковым размерам и количествам — так сравнение будет корректным.</p>
+<h2>6. Согласуйте последовательность монтажа</h2>
+<p>До начала работ определите, когда будет готово основание фасада и когда установят окна, элементы кровли и водостоки. Декор не должен перекрывать пути отвода воды или мешать её правильному стоку. В общем плане работ обычно предусматривают проверку и подготовку поверхности, примерку элементов без крепления, разметку, фиксацию, обработку стыков и нанесение защитного покрытия и краски, предусмотренных системой.</p>
+<p>Это обзор для планирования, а не техническая инструкция для конкретного изделия. Используйте только материалы, совместимые с выбранным элементом, и соблюдайте указания производителя по температуре, времени высыхания и способу крепления.</p>
+<h2>7. Проверьте готовый результат</h2>
+<p>Осмотрите фасад вблизи и с расстояния. Проверьте, что карнизы идут по заданным линиям, оконные обрамления выглядят пропорционально, стыки аккуратно обработаны, а защитное покрытие нанесено на все поверхности, предусмотренные выбранной системой. Запишите, какая краска и какие рекомендации по уходу использовались.</p>
+<h2>Краткий чек-лист перед заказом</h2>
+<ul>
+<li>Общие фотографии фасада и, при наличии, чертёж или развёртка;</li>
+<li>Размеры окон, участков стен и линий карнизов;</li>
+<li>Выбранный стиль и согласованный список элементов;</li>
+<li>Коды, размеры и количество каждой позиции;</li>
+<li>Подтверждение совместимости крепёжной и защитной систем;</li>
+<li>Раздельный расчёт стоимости изделий, материалов, работ и доставки;</li>
+<li>Ориентировочный график производства, доставки и монтажа.</li>
+</ul>
+<h2>Поможем подобрать профили</h2>
+<p>Пришлите фотографию фасада, эскиз или список моделей — вместе уточним подходящие профили, размеры и количество. Посмотрите <a href="/products/">каталог фасадного декора из EPS</a> или <a href="/contact/">свяжитесь с нами, чтобы уточнить цену и наличие</a>.</p>'''
+),
+
 },
 }

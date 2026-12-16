@@ -17,6 +17,8 @@ PRE_RE = re.compile('^(' + '|'.join(sorted(PREF['en'].keys(), key=len, reverse=T
 POLY_RE = re.compile('^([\\s\\S]+?) პოლისტირონისგან \\(EPS\\): (\\d+) პროდუქტი, ზომები და შეკვეთა საქართველოში\\. ([\\s\\S]*)$')
 TITLE_RE = re.compile('^([\\s\\S]+?) – EPS ფასადის დეკორი$')
 MODEL_RE = re.compile('^მოდელი: (\\d+) · კატეგორია:$')
+MODEL_LABEL_RE = re.compile('^მოდელი (\\d+)$')
+SIZE_RE = re.compile(r'^ზომა \(([^)]*)\)$')
 
 
 def _faq_pairs(faq_ka, lang):
@@ -67,7 +69,13 @@ def xl(t, lang):
     if m:
         return ('Модель: ' if lang == 'ru' else 'Model: ') + m.group(1) + (' · Категория:' if lang == 'ru' else ' · Category:')
     if '. ' in t:
-        return '. '.join(xl(s, lang) for s in t.split('. '))
+        return ' '.join(xl(s, lang) for s in re.split(r'(?<=\.) ', t))
+    m = MODEL_LABEL_RE.match(t)
+    if m:
+        return ('Model ' if lang == 'en' else 'Модель ') + m.group(1)
+    m = SIZE_RE.match(t)
+    if m:
+        return ('Size (' if lang == 'en' else 'Размер (') + xl(m.group(1), lang) + ')'
     return t
 
 
@@ -95,7 +103,14 @@ def txl_html(doc, lang):
         v = html.unescape(m.group(2))
         if not GE.search(v):
             return m.group(0)
-        return m.group(1) + '="' + html.escape(xlat(v, lang), quote=True) + '"'
+        translated = None
+        for key, ka_value in T.get('ka', {}).items():
+            if ka_value == v and key in T.get(lang, {}):
+                translated = T[lang][key]
+                break
+        if translated is None:
+            translated = xlat(v, lang)
+        return m.group(1) + '="' + html.escape(translated, quote=True) + '"'
 
     def jsonstr(m):
         raw = m.group(1)
@@ -110,14 +125,14 @@ def txl_html(doc, lang):
         if part.startswith('<script'):
             if 'application/ld+json' in part:
                 part = re.sub(r'"((?:[^"\\]|\\.)*)"', jsonstr, part)
-                part = part.replace('"inLanguage":"ka"', '"inLanguage":"%s"' % lang)
+                part = re.sub(r'("inLanguage"\s*:\s*)"ka"', lambda m: m.group(1) + '"' + lang + '"', part)
             out.append(part)
         elif part.startswith('<style'):
             out.append(part)
         else:
             part = re.sub(r'(<[a-zA-Z][^>]*?\sdata-i18n(?:-street|-hours)?="[^"]*"[^>]*>|<[a-zA-Z][^>]*?\sdata-i18n-(?:street|hours)[^>]*>)([^<]*)', lambda m: _tag_fix(m, lang), part)
             part = re.sub(r'>([^<]+)<', text_node, part)
-            part = re.sub(r'\b(alt|title|aria-label|content)="([^"]*)"', attr, part)
+            part = re.sub(r'\b(alt|title|aria-label|content|data-ka)="([^"]*)"', attr, part)
             out.append(part)
     return ''.join(out)
 

@@ -83,14 +83,24 @@ def logo_dims(sfx, target_h):
     w,h=svg_size(f'src_img/brand/logo-color{sfx}.svg')
     return round(w*target_h/h), target_h
 def org(L='ka'):
-    o={"@type":"LocalBusiness","@id":BASE+"/#org","name":NAME,"url":BASE+"/","image":og_url(L),"areaServed":"GE","description":"EPS (გაფართოებული პოლისტირონის) დეკორატიული ფასადის ელემენტების მწარმოებელი საქართველოში."}
+    org_desc="EPS (გაფართოებული პოლისტირონის) დეკორატიული ფასადის ელემენტების მწარმოებელი საქართველოში."
+    o={"@type":"LocalBusiness","@id":BASE+"/#org","name":NAME,"url":BASE+"/","image":og_url(L),"areaServed":"GE","description":xlat(org_desc,L) if L!='ka' else org_desc}
     ps=phones()
     if ps: o['telephone']=ps if len(ps)>1 else ps[0]
     if ok(cfg['email']): o['email']=cfg['email']
     if ok(cfg['street']) or ok(cfg['city']):
         ad={"@type":"PostalAddress","addressCountry":"GE"}
-        if ok(cfg['street']): ad['streetAddress']=cfg['street']
-        if ok(cfg['city']): ad['addressLocality']=cfg['city']
+        if L=='en':
+            if ok(cfg['street']): ad['streetAddress']='19 Akhalgazrdobis Avenue'
+            if ok(cfg['city']): ad['addressLocality']='Kutaisi'
+            ad['postalCode']='4600'
+        elif L=='ru':
+            if ok(cfg['street']): ad['streetAddress']='проспект Ахалгазрдобы, 19'
+            if ok(cfg['city']): ad['addressLocality']='Кутаиси'
+            ad['postalCode']='4600'
+        else:
+            if ok(cfg['street']): ad['streetAddress']=cfg['street']
+            if ok(cfg['city']): ad['addressLocality']=cfg['city']
         o['address']=ad
     if cfg['lat'] and cfg['lng']: o['geo']={"@type":"GeoCoordinates","latitude":cfg['lat'],"longitude":cfg['lng']}
     if cfg.get('gbp'): o['hasMap']=cfg['gbp']
