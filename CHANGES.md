@@ -24,3 +24,11 @@
 ## Generator and output
 - Updated generator source images and styles so future builds retain the improvements.
 - Included generated Georgian, English and Russian pages for all updated categories.
+
+
+## Window Frames — 34 profiles
+- Cleaned the original catalogue scans for models 31–64, removing the white scan-card edges and excess margins.
+- Preserved each original moulding silhouette and placed it on a warm beige studio background matching the refined corner-stone presentation.
+- Added consistent soft contact shadows and standardized the product photos to 16:9 landscape canvases, better suited to long horizontal moulding profiles.
+- Updated category cards, related-product cards, product detail imagery and generator styles in Georgian, English and Russian.
+- The images retain the original catalogue profile; use the supplied technical product specifications for exact dimensions and finishes.
