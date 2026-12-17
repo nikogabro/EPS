@@ -1731,7 +1731,7 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
   height:100%;
   max-width:none;
   max-height:none;
-  object-fit:cover;
+  object-fit:contain;
   object-position:center;
 }
 .pimg:has(> img[src*="eps-fanjris-charchoebi-kod-"]){
@@ -1747,6 +1747,6 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
   height:100%;
   max-width:100%;
   max-height:none;
-  object-fit:cover;
+  object-fit:contain;
   object-position:center;
 }

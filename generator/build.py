@@ -33,6 +33,7 @@ for p in P:
 wood_panel_cover=put_img('khis-panelebi-cover','products/eps-khis-panelebi-cover.webp',folder='src_img/catalog')
 texture_panel_cover=put_img('fakturiani-panelebi-cover','products/eps-inqeqciuri-panelebi-cover.webp',folder='src_img/catalog')
 corner_stone_cover=put_img('kutxis-qvebi-cover','products/eps-kutxis-qvebi-cover.webp',folder='src_img/catalog')
+window_frame_cover=put_img('fanjris-charchoebi-cover','products/eps-fanjris-charchoebi-cover.webp',folder='src_img/catalog')
 HERO_W=(640,960,1280)
 def hero_variants(name):
     base=name[:-5]; src=f'src_img/arch/{base}.webp'
@@ -185,7 +186,7 @@ def sizesum(p):
 def card(p,i=None):
     c=CAT[p['cat']]
     idx=f'<span class="card-index">{i:02d}</span>' if i is not None else ''
-    extra=' wood-panel-card' if p['cat']=='khis-panelebi' else (' texture-panel-card' if p['cat']=='inqeqciuri-panelebi' else (' corner-stone-card' if p['cat']=='kutxis-qvebi' else ''))
+    extra=' wood-panel-card' if p['cat']=='khis-panelebi' else (' texture-panel-card' if p['cat']=='inqeqciuri-panelebi' else (' corner-stone-card' if p['cat']=='kutxis-qvebi' else (' window-frame-card' if p['cat']=='fanjris-charchoebi' else '')))
     return f'<a class="card {c["kind"]}{extra} reveal" href="{p["url"]}">{idx}<span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span>{E(sizesum(p))}</span></span></a>'
 CTA=lambda: f'<div class="cta-row"><a class="btn dark" href="/contact/" data-i18n="cta.price">ფასის მოთხოვნა</a>'+(f'<a class="btn line" href="{phone_href()}">{E(cfg["phone"])}</a>' if phones() else '')+'</div>'
 
@@ -195,9 +196,9 @@ cats_html=''
 for i,c in enumerate(cat_list,1):
     first=[x for x in P if x['cat']==c][0]
     count=len([x for x in P if x['cat']==c])
-    cover_url=wood_panel_cover if c=='khis-panelebi' else (texture_panel_cover if c=='inqeqciuri-panelebi' else (corner_stone_cover if c=='kutxis-qvebi' else "/img/products/eps-"+c+"-"+first["slug"]+".webp"))
-    cover_wh=IMG["products/eps-khis-panelebi-cover.webp"] if c=='khis-panelebi' else (IMG["products/eps-inqeqciuri-panelebi-cover.webp"] if c=='inqeqciuri-panelebi' else (IMG["products/eps-kutxis-qvebi-cover.webp"] if c=='kutxis-qvebi' else first["wh"]))
-    extra=' wood-panel-category-card' if c=='khis-panelebi' else (' texture-panel-category-card' if c=='inqeqciuri-panelebi' else (' corner-stone-category-card' if c=='kutxis-qvebi' else ''))
+    cover_url=wood_panel_cover if c=='khis-panelebi' else (texture_panel_cover if c=='inqeqciuri-panelebi' else (corner_stone_cover if c=='kutxis-qvebi' else (window_frame_cover if c=='fanjris-charchoebi' else "/img/products/eps-"+c+"-"+first["slug"]+".webp")))
+    cover_wh=IMG["products/eps-khis-panelebi-cover.webp"] if c=='khis-panelebi' else (IMG["products/eps-inqeqciuri-panelebi-cover.webp"] if c=='inqeqciuri-panelebi' else (IMG["products/eps-kutxis-qvebi-cover.webp"] if c=='kutxis-qvebi' else (IMG["products/eps-fanjris-charchoebi-cover.webp"] if c=='fanjris-charchoebi' else first["wh"])))
+    extra=' wood-panel-category-card' if c=='khis-panelebi' else (' texture-panel-category-card' if c=='inqeqciuri-panelebi' else (' corner-stone-category-card' if c=='kutxis-qvebi' else (' window-frame-category-card' if c=='fanjris-charchoebi' else '')))
     cats_html+=f'<a class="card {CAT[c]["kind"]}{extra} reveal" href="/products/{c}/"><span class="card-index">{i:02d}</span><span class="ph">{img(cover_url,cover_wh,CAT[c]["title"])}</span><span class="cap"><b data-i18n="cat.{c}">{E(CAT[c]["title"])}</b><span><span class="js-count">{count}</span> <span data-i18n="products.count">პროდუქტი</span></span></span></a>'
 
 # company facade examples + premium architectural atmosphere photos
