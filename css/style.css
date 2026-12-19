@@ -1750,3 +1750,105 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
   object-fit:contain;
   object-position:center;
 }
+
+/* Window frame collection — a consistent editorial studio presentation. */
+.window-collection-hero {
+  display:grid;
+  grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr);
+  overflow:hidden;
+  background:#ede4d6;
+  border-radius:12px;
+  margin:0 0 20px;
+  min-height:270px;
+}
+.window-collection-copy {
+  display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
+  padding:clamp(24px,4.5vw,64px);
+  color:var(--ink);
+}
+.window-collection-copy .eyebrow {margin-bottom:12px}
+.window-collection-copy h1 {font-size:clamp(2rem,4vw,3.8rem); line-height:1.04; margin:0 0 16px; overflow-wrap:anywhere}
+.window-collection-copy .lead {font-size:clamp(.95rem,1.3vw,1.12rem); max-width:34ch; margin:0}
+.window-count {display:inline-block; margin-top:22px; font-size:.85rem; border-top:1px solid #c4b7a5; padding-top:12px; color:var(--ink)}
+.window-collection-photo {position:relative; min-height:220px}
+.window-collection-photo img {display:block; width:100%; height:100%; position:absolute; inset:0; object-fit:cover; object-position:center}
+.window-catalog-note {font-size:.87rem; color:var(--muted); margin:0 0 22px; max-width:80ch}
+.grid .window-frame-card {
+  border-radius:10px;
+  border:1px solid #e6ded2;
+  background:var(--surface);
+}
+.grid .window-frame-card .ph,
+.grid:has(> a.card[href*="/fanjris-charchoebi/kod-"]) .window-frame-card .ph {
+  aspect-ratio:8 / 5;
+  height:auto;
+  padding:0;
+  background:#e8ddcc;
+}
+.grid .window-frame-card .ph img,
+.grid:has(> a.card[href*="/fanjris-charchoebi/kod-"]) .window-frame-card .ph img {
+  width:100%; height:100%; max-width:none; max-height:none;
+  object-fit:cover; object-position:center;
+}
+.grid .window-frame-card .cap {gap:7px; padding:15px 16px; border-top:0}
+.grid .window-frame-card .cap b {font-size:clamp(.9rem,1.25vw,1.04rem); font-weight:600}
+.grid .window-frame-card .window-card-action {display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:.78rem; text-transform:none; letter-spacing:0}
+.grid .window-frame-card .window-card-action > span {font-size:1rem; line-height:1; color:var(--ink)}
+.window-product-media {min-width:0}
+.window-product .window-frame-product {
+  display:block; position:static; padding:0; aspect-ratio:8 / 5; min-height:0;
+  overflow:hidden; border-radius:12px; background:#e8ddcc;
+}
+.window-product .window-frame-product img {display:block; width:100%; height:100%; object-fit:cover; max-width:none; max-height:none}
+.window-visual-note {font-size:.83rem; color:var(--muted); margin:10px 0 16px}
+.window-reference {
+  display:flex; align-items:center; gap:16px; background:var(--surface);
+  border:1px solid var(--line); border-radius:10px; padding:12px; margin-top:12px;
+}
+.window-reference > a {display:block; flex:0 0 clamp(84px,22%,130px); background:white; border-radius:6px; overflow:hidden}
+.window-reference > a img {display:block; width:100%; height:auto; max-height:100px; object-fit:contain}
+.window-reference strong {display:block; font-size:.88rem; color:var(--ink)}
+.window-reference div > a {font-size:.83rem; color:var(--muted); text-decoration:underline; text-underline-offset:3px}
+@media (max-width:760px) {
+  .window-collection-hero {grid-template-columns:1fr; min-height:0}
+  .window-collection-photo {min-height:0; aspect-ratio:16/9}
+  .window-collection-copy {padding:24px 20px}
+  .window-count {margin-top:15px}
+  .window-product .window-frame-product {aspect-ratio:8/5}
+}
+@media (min-width:420px) and (max-width:560px) {
+  .grid.window-frames-grid .window-frame-card {grid-column:span 6}
+  .grid.window-frames-grid .window-frame-card .cap {padding:11px 10px}
+}
+
+/* Authentic catalogue-only models: keep accessible without misleading imagery. */
+.window-original-list {
+  margin:clamp(30px,4vw,50px) 0 0;
+  padding:22px 0 0;
+  border-top:1px solid var(--line);
+}
+.window-catalog .window-original-list h2 {
+  font-size:clamp(1.1rem,2vw,1.4rem);
+  margin:0 0 14px;
+}
+.window-product .window-original-product {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:clamp(16px,3vw,32px);
+  background:#f6f4f1;
+}
+.window-product .window-original-product img {
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  border-radius:4px;
+}
+.window-product .window-product-media .window-original-product img {
+  width:min(100%, 360px);
+  height:auto;
+  max-height:100%;
+  object-fit:contain;
+}

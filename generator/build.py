@@ -2,9 +2,30 @@
 import json,os,shutil,html,datetime,re
 from PIL import Image
 from data import CATS,P,FAQ,BLOG
-from xlat import txl_html, xlat, install_faq, LANGS
+from xlat import txl_html, xlat, install_faq, LANGS, DICT
 import blog_i18n
 install_faq(FAQ)
+# Studio assets that did not pass visual comparison against the source catalogue.
+# These models stay available via their original catalogue photographs.
+WINDOW_STUDIO_EXCLUDED = {'32','55','56','57','58','63','64'}
+# Localized, window-specific catalogue labels.
+for ka,en,ru in [
+    ('პროფილის ნახვა','View profile','Смотреть профиль'),
+    ('34 მოდელი','34 models','34 модели'),
+    ('27 ვიზუალიზაცია · 7 კატალოგის პროფილი','27 studio profiles · 7 catalogue references','27 визуализаций · 7 профилей из каталога'),
+    ('კატალოგის ორიგინალი კოდი:','Original catalogue code:','Исходный код каталога:'),
+    ('კატალოგის კოდი','Catalogue code','Код каталога'),
+    ('ვიტრინის ნომრები თანმიმდევრულია. შეკვეთისას გამოიყენეთ პროდუქტის გვერდზე მითითებული კატალოგის კოდი.','Gallery numbers are sequential. For ordering, use the catalogue code on the product page.','Номера в галерее идут по порядку. При заказе используйте код каталога на странице товара.'),
+    ('სხვა პროფილები კატალოგიდან','Other catalogue profiles','Другие профили из каталога'),
+    ('კატალოგის ფოტო','Catalogue photograph','Фото из каталога'),
+    ('ვიზუალიზაცია ხელოვნური ინტელექტითაა შექმნილი. შეკვეთამდე შეადარეთ კატალოგის ორიგინალს.','AI-generated product visualization. Check against the original catalogue before ordering.','Визуализация создана с помощью ИИ. Перед заказом сверяйте с оригинальным каталогом.'),
+    ('კატალოგის ორიგინალი','Original catalogue reference','Оригинал из каталога'),
+    ('ორიგინალი ფოტოს ნახვა','View original image','Открыть оригинал'),
+    ('პროფილების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფორმისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.','Studio visualizations are illustrative. Open a product to check the reference profile and confirm dimensions.','Студийные визуализации приведены для иллюстрации. Откройте товар, чтобы сверить профиль с оригиналом и уточнить размеры.'),
+]:
+    DICT['en'][ka]=en
+    DICT['ru'][ka]=ru
+
 OG_LOC={'ka':'ka_GE','en':'en_US','ru':'ru_RU'}
 V=lambda x,L: x(L) if callable(x) else x
 cfg=json.load(open('config.json',encoding='utf-8'))
@@ -27,8 +48,42 @@ def put_img(key,outname,folder='src_img'):
     dst=f'{OUT}/img/{outname}'
     shutil.copy(src,dst); w,h=Image.open(src).size; IMG[outname]=(w,h); return '/img/'+outname
 for p in P:
-    p['imgurl']=put_img(p['img'],f"products/eps-{p['cat']}-{p['slug']}.webp"); p['wh']=IMG[f"products/eps-{p['cat']}-{p['slug']}.webp"]
+    name=f"products/eps-{p['cat']}-{p['slug']}.webp"
+    p['studio']=False
+    if p['cat']=='fanjris-charchoebi':
+        key=f"fanjris-charchoebi-{p['slug']}"
+        studio=f"src_img/catalog/studio/{key}.webp"
+        reference=f"src_img/catalog/reference/{key}.webp"
+        if p["code"] not in WINDOW_STUDIO_EXCLUDED and os.path.exists(studio) and os.path.exists(reference):
+            p['imgurl']=put_img(key,name,folder='src_img/catalog/studio')
+            refname=f"products/eps-{p['cat']}-{p['slug']}-reference.webp"
+            p['reference']=put_img(key,refname,folder='src_img/catalog/reference')
+            p['refwh']=IMG[refname]
+            p['studio']=True
+        elif os.path.exists(reference):
+            p['imgurl']=put_img(key,name,folder='src_img/catalog/reference')
+            # Keep the original-reference URL valid for previous versions of the site.
+            refname=f"products/eps-{p['cat']}-{p['slug']}-reference.webp"
+            p['reference']=put_img(key,refname,folder='src_img/catalog/reference')
+            p['refwh']=IMG[refname]
+        else:
+            p['imgurl']=put_img(p['img'],name)
+    else:
+        p['imgurl']=put_img(p['img'],name)
+    p['wh']=IMG[name]
     p['url']=f"/products/{p['cat']}/{p['slug']}/"
+# Renumber only the public gallery labels. The source SKU, URL, image mapping and
+# ordering code are deliberately unchanged. Catalogue-only entries have a
+# distinct name so their original numbers cannot be mistaken for gallery labels.
+window_display_n=31
+for p in P:
+    if p['cat']=='fanjris-charchoebi':
+        if p['studio']:
+            p['display_number']=window_display_n
+            p['name']=f'ფანჯრის ჩარჩო {window_display_n}'
+            window_display_n+=1
+        else:
+            p['name']=f'ფანჯრის ჩარჩო – კატალოგის კოდი {p["code"]}'
 # Dedicated generated hero image for the wood-panel category.
 wood_panel_cover=put_img('khis-panelebi-cover','products/eps-khis-panelebi-cover.webp',folder='src_img/catalog')
 texture_panel_cover=put_img('fakturiani-panelebi-cover','products/eps-inqeqciuri-panelebi-cover.webp',folder='src_img/catalog')
@@ -185,6 +240,8 @@ def sizesum(p):
     return f'{len(s)} ზომა'
 def card(p,i=None):
     c=CAT[p['cat']]
+    if p['cat']=='fanjris-charchoebi':
+        return f'<a class="card {c["kind"]} window-frame-card reveal" href="{p["url"]}"><span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span class="window-card-action">პროფილის ნახვა <span aria-hidden="true">↗</span></span></span></a>'
     idx=f'<span class="card-index">{i:02d}</span>' if i is not None else ''
     extra=' wood-panel-card' if p['cat']=='khis-panelebi' else (' texture-panel-card' if p['cat']=='inqeqciuri-panelebi' else (' corner-stone-card' if p['cat']=='kutxis-qvebi' else (' window-frame-card' if p['cat']=='fanjris-charchoebi' else '')))
     return f'<a class="card {c["kind"]}{extra} reveal" href="{p["url"]}">{idx}<span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span>{E(sizesum(p))}</span></span></a>'
@@ -262,6 +319,13 @@ for c,cd in CAT.items():
     cards=''.join(card(p,i+1) for i,p in enumerate(ps))
     grid_class='grid wood-panels-grid' if c=='khis-panelebi' else ('grid texture-panels-grid' if c=='inqeqciuri-panelebi' else ('grid corner-stones-grid' if c=='kutxis-qvebi' else 'grid'))
     body=crumbs_html(cr)+f'<section><div class="wrap"><div class="page-hero reveal"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])} EPS (გაფართოებული პოლისტირონი) მსუბუქია და ფასადზე სწრაფად მაგრდება. აირჩიეთ პროდუქტი ზომების სანახავად.</p></div><div class="{grid_class}">{cards}</div><h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
+    if c=='fanjris-charchoebi':
+        gallery=[p for p in ps if p['studio']]
+        original_only=[p for p in ps if not p['studio']]
+        cards=''.join(card(p) for p in gallery)
+        original_links=''.join(f'<li><a href="{p["url"]}">{E(p["name"])}</a></li>' for p in original_only)
+        original_section=f'<section class="window-original-list"><h2>სხვა პროფილები კატალოგიდან</h2><ul class="chiplist">{original_links}</ul></section>' if original_links else ''
+        body=crumbs_html(cr)+f'<section class="window-catalog"><div class="wrap"><div class="window-collection-hero reveal"><div class="window-collection-copy"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])}</p><span class="window-count">27 ვიზუალიზაცია · 7 კატალოგის პროფილი</span></div><div class="window-collection-photo">{img(window_frame_cover,IMG["products/eps-fanjris-charchoebi-cover.webp"],cd["title"],False)}</div></div><p class="window-catalog-note">პროფილების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფორმისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.</p><p class="window-catalog-note">ვიტრინის ნომრები თანმიმდევრულია. შეკვეთისას გამოიყენეთ პროდუქტის გვერდზე მითითებული კატალოგის კოდი.</p><div class="grid window-frames-grid">{cards}</div>{original_section}<h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
     page(f'/products/{c}/',f'{cd["title"]} – EPS ფასადის დეკორი | {NAME}',f'{cd["title"]} პოლისტირონისგან (EPS): {len(ps)} პროდუქტი, ზომები და შეკვეთა საქართველოში. {cd["intro"]}'[:300],body,
      [crumbs_ld(cr),{"@type":"CollectionPage","name":cd['title'],"url":BASE+f'/products/{c}/',"inLanguage":"ka"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+p['url'],"name":p['name']} for i,p in enumerate(ps)]}])
 
@@ -276,11 +340,30 @@ for p in P:
     if p['note']: d1+=' '+p['note']
     d2='ფასისა და ხელმისაწვდომობის დასაზუსტებლად დაგვიკავშირდით.'
     rel=[x for x in P if x['cat']==p['cat'] and x is not p]
+    if p['cat']=='fanjris-charchoebi':
+        rel=[x for x in rel if x['studio']]
     i=P.index(p); rel=(rel[rel.index(next((x for x in rel if P.index(x)>i),rel[0] if rel else None)):]+rel)[:4] if rel else []
     cr=[('მთავარი','/'),('პროდუქცია','/products/'),(cd['title'],f'/products/{p["cat"]}/'),(p['name'],p['url'])]
     meta=(f'მოდელი: {E(p["code"])} · ' if p['code'] else '')+f'კატეგორია: <a href="/products/{p["cat"]}/">{E(cd["title"])}</a> · მასალა: EPS'
+    model_header='<th data-i18n="prod.model">მოდელი</th>'
+    if p['cat']=='fanjris-charchoebi':
+        meta=f'<span>კატალოგის ორიგინალი კოდი:</span> <strong>{E(p["code"])}</strong> · <span>კატეგორია:</span> <a href="/products/{p["cat"]}/">{E(cd["title"])}</a> · მასალა: EPS'
+        model_header='<th>კატალოგის კოდი</th>'
     pimg_class='pimg wood-panel-product' if p['cat']=='khis-panelebi' else ('pimg texture-panel-product' if p['cat']=='inqeqciuri-panelebi' else ('pimg corner-stone-product' if p['cat']=='kutxis-qvebi' else 'pimg'))
-    body=crumbs_html(cr)+f'''<section><div class="wrap"><article class="prod reveal"><div class="{pimg_class}">{img(p["imgurl"],p["wh"],p["name"]+" – "+cd["title"],False).replace('<img ','<img fetchpriority="high" decoding="async" ',1)}</div><div><p class="eyebrow" data-i18n="prod.eyebrow">პროდუქტი</p><h1>{E(p["name"])}</h1><p class="meta">{meta}</p><p>{E(d1)}</p><h2 data-i18n="prod.sizes">ზომები</h2><div class="tw"><table><thead><tr><th data-i18n="prod.model">მოდელი</th><th data-i18n="prod.size">ზომა</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">{E(szs)} სხვა ზომის საჭიროების შემთხვევაში დაგვიკავშირდით.</p>{CTA()}</div></article>
+    photo=img(p["imgurl"],p["wh"],p["name"]+" – "+cd["title"],False).replace('<img ','<img fetchpriority="high" decoding="async" ',1)
+    photo_html=f'<div class="{pimg_class}">{photo}</div>'
+    article_class='prod reveal'
+    if p['cat']=='fanjris-charchoebi':
+        article_class+=' window-product'
+        media_class='pimg window-frame-product' if p['studio'] else 'pimg window-frame-product window-original-product'
+        photo_html=f'<div class="window-product-media"><div class="{media_class}">{photo}</div>'
+        if p['studio']:
+            refimg=img(p['reference'],p['refwh'],p["name"],lazy=True)
+            photo_html+=f'<p class="window-visual-note">ვიზუალიზაცია ხელოვნური ინტელექტითაა შექმნილი. შეკვეთამდე შეადარეთ კატალოგის ორიგინალს.</p><div class="window-reference"><a href="{p["reference"]}">{refimg}</a><div><strong>კატალოგის ორიგინალი</strong><a href="{p["reference"]}">ორიგინალი ფოტოს ნახვა <span aria-hidden="true">↗</span></a></div></div>'
+        else:
+            photo_html+=f'<p class="window-visual-note"><span>კატალოგის ფოტო</span> · <a href="{p["imgurl"]}">ორიგინალი ფოტოს ნახვა <span aria-hidden="true">↗</span></a></p>'
+        photo_html+='</div>'
+    body=crumbs_html(cr)+f'''<section><div class="wrap"><article class="{article_class}">{photo_html}<div><p class="eyebrow" data-i18n="prod.eyebrow">პროდუქტი</p><h1>{E(p["name"])}</h1><p class="meta">{meta}</p><p>{E(d1)}</p><h2 data-i18n="prod.sizes">ზომები</h2><div class="tw"><table><thead><tr>{model_header}<th data-i18n="prod.size">ზომა</th></tr></thead><tbody>{rows}</tbody></table></div><p class="note">{E(szs)} სხვა ზომის საჭიროების შემთხვევაში დაგვიკავშირდით.</p>{CTA()}</div></article>
 <h2 class="reveal" data-i18n="prod.desc">აღწერა და გამოყენება</h2><p class="lead reveal">{E(d2)}</p>
 <h2 class="sub reveal" data-i18n="prod.related">მსგავსი პროდუქტები</h2><div class="grid">{"".join(card(x) for x in rel)}</div></div></section>'''
     props=[{"@type":"PropertyValue","name":"ზომა ("+m+")","value":s} for m,s in sz]
