@@ -11,11 +11,13 @@ WINDOW_STUDIO_EXCLUDED = {'32','55','56','57','58','63','64'}
 FLOOR_STUDIO_EXCLUDED = {'98','104','105'} # Visual comparison or incomplete original reference.
 ORNAMENT_STUDIO_EXCLUDED = set() # Updated after visual review.
 SILL_STUDIO_EXCLUDED = {'129','143'} # Rejected during profile visual comparison.
+CROWN_STUDIO_EXCLUDED = set() # All 27 visualizations passed the catalogue comparison.
 STUDIO_COLLECTIONS = {
     'fanjris-charchoebi': {'start':31, 'excluded':WINDOW_STUDIO_EXCLUDED},
     'sartulis-karnizebi': {'start':65, 'excluded':FLOOR_STUDIO_EXCLUDED},
     'ornamentuli-sartulis-karnizebi': {'start':147, 'excluded':ORNAMENT_STUDIO_EXCLUDED},
     'fanjris-qveda-charchoebi': {'start':106, 'excluded':SILL_STUDIO_EXCLUDED},
+    'ornamentuli-gvirgvinebi': {'start':187, 'excluded':CROWN_STUDIO_EXCLUDED},
 }
 # Localized, window-specific catalogue labels.
 for ka,en,ru in [
@@ -104,7 +106,8 @@ window_frame_cover=put_img('fanjris-charchoebi-cover','products/eps-fanjris-char
 floor_cornice_cover=put_img('sartulis-karnizebi-cover','products/eps-sartulis-karnizebi-cover.webp',folder='src_img/catalog')
 ornamental_cornice_cover=put_img('ornamentuli-sartulis-karnizebi-cover','products/eps-ornamentuli-sartulis-karnizebi-cover.webp',folder='src_img/catalog')
 sill_frame_cover=put_img('fanjris-qveda-charchoebi-cover','products/eps-fanjris-qveda-charchoebi-cover.webp',folder='src_img/catalog')
-studio_covers={'fanjris-charchoebi':window_frame_cover,'sartulis-karnizebi':floor_cornice_cover,'ornamentuli-sartulis-karnizebi':ornamental_cornice_cover,'fanjris-qveda-charchoebi':sill_frame_cover}
+crown_cover=put_img('ornamentuli-gvirgvinebi-cover','products/eps-ornamentuli-gvirgvinebi-cover.webp',folder='src_img/catalog')
+studio_covers={'fanjris-charchoebi':window_frame_cover,'sartulis-karnizebi':floor_cornice_cover,'ornamentuli-sartulis-karnizebi':ornamental_cornice_cover,'fanjris-qveda-charchoebi':sill_frame_cover,'ornamentuli-gvirgvinebi':crown_cover}
 HERO_W=(640,960,1280)
 def hero_variants(name):
     base=name[:-5]; src=f'src_img/arch/{base}.webp'
@@ -272,7 +275,7 @@ for i,c in enumerate(cat_list,1):
     cover_url=wood_panel_cover if c=='khis-panelebi' else (texture_panel_cover if c=='inqeqciuri-panelebi' else (corner_stone_cover if c=='kutxis-qvebi' else (window_frame_cover if c=='fanjris-charchoebi' else "/img/products/eps-"+c+"-"+first["slug"]+".webp")))
     cover_wh=IMG["products/eps-khis-panelebi-cover.webp"] if c=='khis-panelebi' else (IMG["products/eps-inqeqciuri-panelebi-cover.webp"] if c=='inqeqciuri-panelebi' else (IMG["products/eps-kutxis-qvebi-cover.webp"] if c=='kutxis-qvebi' else (IMG["products/eps-fanjris-charchoebi-cover.webp"] if c=='fanjris-charchoebi' else first["wh"])))
     extra=' wood-panel-category-card' if c=='khis-panelebi' else (' texture-panel-category-card' if c=='inqeqciuri-panelebi' else (' corner-stone-category-card' if c=='kutxis-qvebi' else (' window-frame-category-card' if c=='fanjris-charchoebi' else '')))
-    if c in ('sartulis-karnizebi','ornamentuli-sartulis-karnizebi','fanjris-qveda-charchoebi'):
+    if c in ('sartulis-karnizebi','ornamentuli-sartulis-karnizebi','fanjris-qveda-charchoebi','ornamentuli-gvirgvinebi'):
         cover_url=studio_covers[c]
         cover_wh=IMG[f'products/eps-{c}-cover.webp']
         extra=' floor-cornice-category-card'
