@@ -8,6 +8,11 @@ install_faq(FAQ)
 # Studio assets that did not pass visual comparison against the source catalogue.
 # These models stay available via their original catalogue photographs.
 WINDOW_STUDIO_EXCLUDED = {'32','55','56','57','58','63','64'}
+FLOOR_STUDIO_EXCLUDED = {'98','104','105'} # Visual comparison or incomplete original reference.
+STUDIO_COLLECTIONS = {
+    'fanjris-charchoebi': {'start':31, 'excluded':WINDOW_STUDIO_EXCLUDED},
+    'sartulis-karnizebi': {'start':65, 'excluded':FLOOR_STUDIO_EXCLUDED},
+}
 # Localized, window-specific catalogue labels.
 for ka,en,ru in [
     ('პროფილის ნახვა','View profile','Смотреть профиль'),
@@ -50,11 +55,11 @@ def put_img(key,outname,folder='src_img'):
 for p in P:
     name=f"products/eps-{p['cat']}-{p['slug']}.webp"
     p['studio']=False
-    if p['cat']=='fanjris-charchoebi':
-        key=f"fanjris-charchoebi-{p['slug']}"
+    if p['cat'] in STUDIO_COLLECTIONS:
+        key=f"{p['cat']}-{p['slug']}"
         studio=f"src_img/catalog/studio/{key}.webp"
         reference=f"src_img/catalog/reference/{key}.webp"
-        if p["code"] not in WINDOW_STUDIO_EXCLUDED and os.path.exists(studio) and os.path.exists(reference):
+        if p["code"] not in STUDIO_COLLECTIONS[p["cat"]]["excluded"] and os.path.exists(studio) and os.path.exists(reference):
             p['imgurl']=put_img(key,name,folder='src_img/catalog/studio')
             refname=f"products/eps-{p['cat']}-{p['slug']}-reference.webp"
             p['reference']=put_img(key,refname,folder='src_img/catalog/reference')
@@ -75,20 +80,25 @@ for p in P:
 # Renumber only the public gallery labels. The source SKU, URL, image mapping and
 # ordering code are deliberately unchanged. Catalogue-only entries have a
 # distinct name so their original numbers cannot be mistaken for gallery labels.
-window_display_n=31
+display_numbers={c:cfg['start'] for c,cfg in STUDIO_COLLECTIONS.items()}
 for p in P:
-    if p['cat']=='fanjris-charchoebi':
+    c=p['cat']
+    if c in STUDIO_COLLECTIONS:
+        single=CAT[c]['single']
         if p['studio']:
-            p['display_number']=window_display_n
-            p['name']=f'ფანჯრის ჩარჩო {window_display_n}'
-            window_display_n+=1
+            n=display_numbers[c]
+            p['display_number']=n
+            p['name']=f'{single} {n}'
+            display_numbers[c]+=1
         else:
-            p['name']=f'ფანჯრის ჩარჩო – კატალოგის კოდი {p["code"]}'
+            p['name']=f'{single} – კატალოგის კოდი {p["code"]}'
 # Dedicated generated hero image for the wood-panel category.
 wood_panel_cover=put_img('khis-panelebi-cover','products/eps-khis-panelebi-cover.webp',folder='src_img/catalog')
 texture_panel_cover=put_img('fakturiani-panelebi-cover','products/eps-inqeqciuri-panelebi-cover.webp',folder='src_img/catalog')
 corner_stone_cover=put_img('kutxis-qvebi-cover','products/eps-kutxis-qvebi-cover.webp',folder='src_img/catalog')
 window_frame_cover=put_img('fanjris-charchoebi-cover','products/eps-fanjris-charchoebi-cover.webp',folder='src_img/catalog')
+floor_cornice_cover=put_img('sartulis-karnizebi-cover','products/eps-sartulis-karnizebi-cover.webp',folder='src_img/catalog')
+studio_covers={'fanjris-charchoebi':window_frame_cover,'sartulis-karnizebi':floor_cornice_cover}
 HERO_W=(640,960,1280)
 def hero_variants(name):
     base=name[:-5]; src=f'src_img/arch/{base}.webp'
@@ -240,7 +250,7 @@ def sizesum(p):
     return f'{len(s)} ზომა'
 def card(p,i=None):
     c=CAT[p['cat']]
-    if p['cat']=='fanjris-charchoebi':
+    if p['cat'] in STUDIO_COLLECTIONS:
         return f'<a class="card {c["kind"]} window-frame-card reveal" href="{p["url"]}"><span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span class="window-card-action">პროფილის ნახვა <span aria-hidden="true">↗</span></span></span></a>'
     idx=f'<span class="card-index">{i:02d}</span>' if i is not None else ''
     extra=' wood-panel-card' if p['cat']=='khis-panelebi' else (' texture-panel-card' if p['cat']=='inqeqciuri-panelebi' else (' corner-stone-card' if p['cat']=='kutxis-qvebi' else (' window-frame-card' if p['cat']=='fanjris-charchoebi' else '')))
@@ -256,6 +266,10 @@ for i,c in enumerate(cat_list,1):
     cover_url=wood_panel_cover if c=='khis-panelebi' else (texture_panel_cover if c=='inqeqciuri-panelebi' else (corner_stone_cover if c=='kutxis-qvebi' else (window_frame_cover if c=='fanjris-charchoebi' else "/img/products/eps-"+c+"-"+first["slug"]+".webp")))
     cover_wh=IMG["products/eps-khis-panelebi-cover.webp"] if c=='khis-panelebi' else (IMG["products/eps-inqeqciuri-panelebi-cover.webp"] if c=='inqeqciuri-panelebi' else (IMG["products/eps-kutxis-qvebi-cover.webp"] if c=='kutxis-qvebi' else (IMG["products/eps-fanjris-charchoebi-cover.webp"] if c=='fanjris-charchoebi' else first["wh"])))
     extra=' wood-panel-category-card' if c=='khis-panelebi' else (' texture-panel-category-card' if c=='inqeqciuri-panelebi' else (' corner-stone-category-card' if c=='kutxis-qvebi' else (' window-frame-category-card' if c=='fanjris-charchoebi' else '')))
+    if c=='sartulis-karnizebi':
+        cover_url=floor_cornice_cover
+        cover_wh=IMG['products/eps-sartulis-karnizebi-cover.webp']
+        extra=' floor-cornice-category-card'
     cats_html+=f'<a class="card {CAT[c]["kind"]}{extra} reveal" href="/products/{c}/"><span class="card-index">{i:02d}</span><span class="ph">{img(cover_url,cover_wh,CAT[c]["title"])}</span><span class="cap"><b data-i18n="cat.{c}">{E(CAT[c]["title"])}</b><span><span class="js-count">{count}</span> <span data-i18n="products.count">პროდუქტი</span></span></span></a>'
 
 # company facade examples + premium architectural atmosphere photos
@@ -319,13 +333,17 @@ for c,cd in CAT.items():
     cards=''.join(card(p,i+1) for i,p in enumerate(ps))
     grid_class='grid wood-panels-grid' if c=='khis-panelebi' else ('grid texture-panels-grid' if c=='inqeqciuri-panelebi' else ('grid corner-stones-grid' if c=='kutxis-qvebi' else 'grid'))
     body=crumbs_html(cr)+f'<section><div class="wrap"><div class="page-hero reveal"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])} EPS (გაფართოებული პოლისტირონი) მსუბუქია და ფასადზე სწრაფად მაგრდება. აირჩიეთ პროდუქტი ზომების სანახავად.</p></div><div class="{grid_class}">{cards}</div><h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
-    if c=='fanjris-charchoebi':
+    if c in STUDIO_COLLECTIONS:
         gallery=[p for p in ps if p['studio']]
         original_only=[p for p in ps if not p['studio']]
         cards=''.join(card(p) for p in gallery)
+        g,o=len(gallery),len(original_only)
+        count_label=f'{g} ვიზუალიზაცია · {o} კატალოგის პროფილი'
+        DICT['en'][count_label]=f'{g} studio profiles · {o} catalogue references'
+        DICT['ru'][count_label]=f'{g} визуализаций · {o} профилей из каталога'
         original_links=''.join(f'<li><a href="{p["url"]}">{E(p["name"])}</a></li>' for p in original_only)
         original_section=f'<section class="window-original-list"><h2>სხვა პროფილები კატალოგიდან</h2><ul class="chiplist">{original_links}</ul></section>' if original_links else ''
-        body=crumbs_html(cr)+f'<section class="window-catalog"><div class="wrap"><div class="window-collection-hero reveal"><div class="window-collection-copy"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])}</p><span class="window-count">27 ვიზუალიზაცია · 7 კატალოგის პროფილი</span></div><div class="window-collection-photo">{img(window_frame_cover,IMG["products/eps-fanjris-charchoebi-cover.webp"],cd["title"],False)}</div></div><p class="window-catalog-note">პროფილების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფორმისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.</p><p class="window-catalog-note">ვიტრინის ნომრები თანმიმდევრულია. შეკვეთისას გამოიყენეთ პროდუქტის გვერდზე მითითებული კატალოგის კოდი.</p><div class="grid window-frames-grid">{cards}</div>{original_section}<h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
+        body=crumbs_html(cr)+f'<section class="window-catalog"><div class="wrap"><div class="window-collection-hero reveal"><div class="window-collection-copy"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])}</p><span class="window-count">{count_label}</span></div><div class="window-collection-photo">{img(studio_covers[c],IMG[f"products/eps-{c}-cover.webp"],cd["title"],False)}</div></div><p class="window-catalog-note">პროფილების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფორმისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.</p><p class="window-catalog-note">ვიტრინის ნომრები თანმიმდევრულია. შეკვეთისას გამოიყენეთ პროდუქტის გვერდზე მითითებული კატალოგის კოდი.</p><div class="grid window-frames-grid">{cards}</div>{original_section}<h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
     page(f'/products/{c}/',f'{cd["title"]} – EPS ფასადის დეკორი | {NAME}',f'{cd["title"]} პოლისტირონისგან (EPS): {len(ps)} პროდუქტი, ზომები და შეკვეთა საქართველოში. {cd["intro"]}'[:300],body,
      [crumbs_ld(cr),{"@type":"CollectionPage","name":cd['title'],"url":BASE+f'/products/{c}/',"inLanguage":"ka"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+p['url'],"name":p['name']} for i,p in enumerate(ps)]}])
 
@@ -340,20 +358,20 @@ for p in P:
     if p['note']: d1+=' '+p['note']
     d2='ფასისა და ხელმისაწვდომობის დასაზუსტებლად დაგვიკავშირდით.'
     rel=[x for x in P if x['cat']==p['cat'] and x is not p]
-    if p['cat']=='fanjris-charchoebi':
+    if p['cat'] in STUDIO_COLLECTIONS:
         rel=[x for x in rel if x['studio']]
     i=P.index(p); rel=(rel[rel.index(next((x for x in rel if P.index(x)>i),rel[0] if rel else None)):]+rel)[:4] if rel else []
     cr=[('მთავარი','/'),('პროდუქცია','/products/'),(cd['title'],f'/products/{p["cat"]}/'),(p['name'],p['url'])]
     meta=(f'მოდელი: {E(p["code"])} · ' if p['code'] else '')+f'კატეგორია: <a href="/products/{p["cat"]}/">{E(cd["title"])}</a> · მასალა: EPS'
     model_header='<th data-i18n="prod.model">მოდელი</th>'
-    if p['cat']=='fanjris-charchoebi':
+    if p['cat'] in STUDIO_COLLECTIONS:
         meta=f'<span>კატალოგის ორიგინალი კოდი:</span> <strong>{E(p["code"])}</strong> · <span>კატეგორია:</span> <a href="/products/{p["cat"]}/">{E(cd["title"])}</a> · მასალა: EPS'
         model_header='<th>კატალოგის კოდი</th>'
     pimg_class='pimg wood-panel-product' if p['cat']=='khis-panelebi' else ('pimg texture-panel-product' if p['cat']=='inqeqciuri-panelebi' else ('pimg corner-stone-product' if p['cat']=='kutxis-qvebi' else 'pimg'))
     photo=img(p["imgurl"],p["wh"],p["name"]+" – "+cd["title"],False).replace('<img ','<img fetchpriority="high" decoding="async" ',1)
     photo_html=f'<div class="{pimg_class}">{photo}</div>'
     article_class='prod reveal'
-    if p['cat']=='fanjris-charchoebi':
+    if p['cat'] in STUDIO_COLLECTIONS:
         article_class+=' window-product'
         media_class='pimg window-frame-product' if p['studio'] else 'pimg window-frame-product window-original-product'
         photo_html=f'<div class="window-product-media"><div class="{media_class}">{photo}</div>'

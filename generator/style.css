@@ -1852,3 +1852,21 @@ body:not(.is-home) .site-header .brand{letter-spacing:-.015em}
   max-height:100%;
   object-fit:contain;
 }
+
+
+/* Floor cornices: a full-bleed architectural cover, same framing as the studio collection. */
+.cat-grid .floor-cornice-category-card .ph {
+  height:auto;
+  aspect-ratio:16 / 9;
+  padding:0;
+  background:#e8ddcc;
+}
+.cat-grid .floor-cornice-category-card .ph img {
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+}
