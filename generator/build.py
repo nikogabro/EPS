@@ -16,7 +16,12 @@ PARAPET_STUDIO_EXCLUDED = {'214','215','219'} # Incomplete source cross sections
 COLUMN_STUDIO_EXCLUDED = set() # Updated after visual review.
 BRACKET_STUDIO_EXCLUDED = set() # Updated after visual review.
 TILE_STUDIO_EXCLUDED = set() # Updated after visual review.
+WOOD_PANEL_STUDIO_EXCLUDED = set() # Updated after visual review.
+FACADE_PANEL_STUDIO_EXCLUDED = set() # Updated after visual review.
+PANEL_COLLECTIONS = ('khis-panelebi','inqeqciuri-panelebi')
 STUDIO_COLLECTIONS = {
+    'khis-panelebi': {'start':1, 'excluded':WOOD_PANEL_STUDIO_EXCLUDED},
+    'inqeqciuri-panelebi': {'start':11, 'excluded':FACADE_PANEL_STUDIO_EXCLUDED},
     'fanjris-charchoebi': {'start':31, 'excluded':WINDOW_STUDIO_EXCLUDED},
     'sartulis-karnizebi': {'start':65, 'excluded':FLOOR_STUDIO_EXCLUDED},
     'ornamentuli-sartulis-karnizebi': {'start':147, 'excluded':ORNAMENT_STUDIO_EXCLUDED},
@@ -30,6 +35,9 @@ STUDIO_COLLECTIONS = {
 # Localized, window-specific catalogue labels.
 for ka,en,ru in [
     ('პროფილის ნახვა','View profile','Смотреть профиль'),
+    ('პანელის ნახვა','View panel','Смотреть панель'),
+    ('პანელების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფაქტურისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.','Studio visualizations are illustrative. Open a product to check the original texture and confirm dimensions.','Студийные визуализации приведены для иллюстрации. Откройте товар, чтобы сверить фактуру с оригиналом и уточнить размеры.'),
+    ('სხვა პანელები კატალოგიდან','Other catalogue panels','Другие панели из каталога'),
     ('34 მოდელი','34 models','34 модели'),
     ('27 ვიზუალიზაცია · 7 კატალოგის პროფილი','27 studio profiles · 7 catalogue references','27 визуализаций · 7 профилей из каталога'),
     ('კატალოგის ორიგინალი კოდი:','Original catalogue code:','Исходный код каталога:'),
@@ -97,7 +105,7 @@ for p in P:
 display_numbers={c:cfg['start'] for c,cfg in STUDIO_COLLECTIONS.items()}
 for p in P:
     c=p['cat']
-    if c in STUDIO_COLLECTIONS and c!='chiris-filebi':
+    if c in STUDIO_COLLECTIONS and c not in (*PANEL_COLLECTIONS,'chiris-filebi'):
         single=CAT[c]['single']
         if p['studio']:
             n=display_numbers[c]
@@ -119,7 +127,7 @@ parapet_cover=put_img('parapetebi-cover','products/eps-parapetebi-cover.webp',fo
 column_cover=put_img('svetebi-cover','products/eps-svetebi-cover.webp',folder='src_img/catalog')
 bracket_cover=put_img('kronshteinebi-cover','products/eps-kronshteinebi-cover.webp',folder='src_img/catalog')
 tile_cover=put_img('chiris-filebi-cover','products/eps-chiris-filebi-cover.webp',folder='src_img/catalog')
-studio_covers={'fanjris-charchoebi':window_frame_cover,'sartulis-karnizebi':floor_cornice_cover,'ornamentuli-sartulis-karnizebi':ornamental_cornice_cover,'fanjris-qveda-charchoebi':sill_frame_cover,'ornamentuli-gvirgvinebi':crown_cover,'parapetebi':parapet_cover,'svetebi':column_cover,'kronshteinebi':bracket_cover,'chiris-filebi':tile_cover}
+studio_covers={'khis-panelebi':wood_panel_cover,'inqeqciuri-panelebi':texture_panel_cover,'fanjris-charchoebi':window_frame_cover,'sartulis-karnizebi':floor_cornice_cover,'ornamentuli-sartulis-karnizebi':ornamental_cornice_cover,'fanjris-qveda-charchoebi':sill_frame_cover,'ornamentuli-gvirgvinebi':crown_cover,'parapetebi':parapet_cover,'svetebi':column_cover,'kronshteinebi':bracket_cover,'chiris-filebi':tile_cover}
 HERO_W=(640,960,1280)
 def hero_variants(name):
     base=name[:-5]; src=f'src_img/arch/{base}.webp'
@@ -272,7 +280,8 @@ def sizesum(p):
 def card(p,i=None):
     c=CAT[p['cat']]
     if p['cat'] in STUDIO_COLLECTIONS:
-        return f'<a class="card {c["kind"]} window-frame-card reveal" href="{p["url"]}"><span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span class="window-card-action">პროფილის ნახვა <span aria-hidden="true">↗</span></span></span></a>'
+        action='პანელის ნახვა' if p['cat'] in PANEL_COLLECTIONS else 'პროფილის ნახვა'
+        return f'<a class="card {c["kind"]} window-frame-card reveal" href="{p["url"]}"><span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span class="window-card-action">{action} <span aria-hidden="true">↗</span></span></span></a>'
     idx=f'<span class="card-index">{i:02d}</span>' if i is not None else ''
     extra=' wood-panel-card' if p['cat']=='khis-panelebi' else (' texture-panel-card' if p['cat']=='inqeqciuri-panelebi' else (' corner-stone-card' if p['cat']=='kutxis-qvebi' else (' window-frame-card' if p['cat']=='fanjris-charchoebi' else '')))
     return f'<a class="card {c["kind"]}{extra} reveal" href="{p["url"]}">{idx}<span class="ph">{img(p["imgurl"],p["wh"],p["name"]+" – "+c["title"])}</span><span class="cap"><b>{E(p["name"])}</b><span>{E(sizesum(p))}</span></span></a>'
@@ -364,6 +373,15 @@ for c,cd in CAT.items():
         DICT['ru'][count_label]=f'{g} визуализаций · {o} профилей из каталога' if o else f'{g} визуализаций'
         if c=='parapetebi' and (g,o)==(3,3): DICT['ru'][count_label]='3 визуализации · 3 профиля из каталога'
         number_note='<p class="window-catalog-note">ვიტრინის ნომრები თანმიმდევრულია. შეკვეთისას გამოიყენეთ პროდუქტის გვერდზე მითითებული კატალოგის კოდი.</p>'
+        visual_note='პროფილების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფორმისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.'
+        original_heading='სხვა პროფილები კატალოგიდან'
+        if c in PANEL_COLLECTIONS:
+            count_label=f'{g} პანელის ვიზუალიზაცია · {o} კატალოგის პანელი' if o else f'{g} პანელის ვიზუალიზაცია'
+            DICT['en'][count_label]=f'{g} studio panels · {o} catalogue references' if o else f'{g} studio panels'
+            DICT['ru'][count_label]=f'{g} визуализаций панелей · {o} из каталога' if o else f'{g} визуализаций панелей'
+            number_note=''
+            visual_note='პანელების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფაქტურისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.'
+            original_heading='სხვა პანელები კატალოგიდან'
         if c=='chiris-filebi':
             count_label=f'{g} ფილების ვიზუალიზაცია · {o} კატალოგის მოდელი' if o else f'{g} ფილების ვიზუალიზაცია'
             DICT['en'][count_label]=f'{g} studio tile models · {o} catalogue references' if o else f'{g} studio tile models'
@@ -374,8 +392,8 @@ for c,cd in CAT.items():
                 return forms[2] if 11<=n%100<=14 else forms[0] if n%10==1 else forms[1] if 2<=n%10<=4 else forms[2]
             DICT['ru'][count_label]=f'{g} {ru_plural(g,("визуализация","визуализации","визуализаций"))}'+(f' · {o} {ru_plural(o,("профиль","профиля","профилей"))} из каталога' if o else '')
         original_links=''.join(f'<li><a href="{p["url"]}">{E(p["name"])}</a></li>' for p in original_only)
-        original_section=f'<section class="window-original-list"><h2>სხვა პროფილები კატალოგიდან</h2><ul class="chiplist">{original_links}</ul></section>' if original_links else ''
-        body=crumbs_html(cr)+f'<section class="window-catalog"><div class="wrap"><div class="window-collection-hero reveal"><div class="window-collection-copy"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])}</p><span class="window-count">{count_label}</span></div><div class="window-collection-photo">{img(studio_covers[c],IMG[f"products/eps-{c}-cover.webp"],cd["title"],False)}</div></div><p class="window-catalog-note">პროფილების ვიზუალიზაციები საილუსტრაციოა. ზუსტი ფორმისა და ზომის დასაზუსტებლად იხილეთ პროდუქტის გვერდი.</p>{number_note}<div class="grid window-frames-grid">{cards}</div>{original_section}<h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
+        original_section=f'<section class="window-original-list"><h2>{original_heading}</h2><ul class="chiplist">{original_links}</ul></section>' if original_links else ''
+        body=crumbs_html(cr)+f'<section class="window-catalog"><div class="wrap"><div class="window-collection-hero reveal"><div class="window-collection-copy"><p class="eyebrow" data-i18n="cat.eyebrow">კატეგორია</p><h1 data-i18n="cat.{c}">{E(cd["title"])}</h1><p class="lead">{E(cd["intro"])}</p><span class="window-count">{count_label}</span></div><div class="window-collection-photo">{img(studio_covers[c],IMG[f"products/eps-{c}-cover.webp"],cd["title"],False)}</div></div><p class="window-catalog-note">{visual_note}</p>{number_note}<div class="grid window-frames-grid">{cards}</div>{original_section}<h2 class="sub reveal" data-i18n="cat.others">სხვა კატეგორიები</h2><ul class="chiplist">{others}</ul></div></section>'
     page(f'/products/{c}/',f'{cd["title"]} – EPS ფასადის დეკორი | {NAME}',f'{cd["title"]} პოლისტირონისგან (EPS): {len(ps)} პროდუქტი, ზომები და შეკვეთა საქართველოში. {cd["intro"]}'[:300],body,
      [crumbs_ld(cr),{"@type":"CollectionPage","name":cd['title'],"url":BASE+f'/products/{c}/',"inLanguage":"ka"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+p['url'],"name":p['name']} for i,p in enumerate(ps)]}])
 
