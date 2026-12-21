@@ -1,12 +1,16 @@
-1. Edit config.json (site_url, name, phone, email, street, city, hours, facebook, map_embed_src ...).
-2. Run:  python build.py   (needs Python 3 and Pillow).
-3. The build writes to dist/ and syncs the generated site into the repo root.
+THERMOPLAST  |  Storefront
+The deployable site is at the repository root. No installation or build is needed for the supplied files.
 
-Catalogue and FAQ source: data.py (CATS, P, FAQ).
-Blog listing metadata: data.py (BLOG).
-Full Georgian / English / Russian blog articles: blog_i18n.py (DATA).
-Translations for shared interface, product descriptions and metadata: xl_data.json and xlat.py.
-Design: style.css | Interactions: js/site.js | UI language strings: js/i18n.js (KA / EN / RU).
+To change the site and regenerate it, use Python 3.12 and Pillow. Open the generator directory and run python build.py. The generator writes dist/ and copies generated files to the repository root. Keep a backup before replacing generated files.
 
-Brand logos: src_img/brand/ (logo-color.svg, logo-white.svg, and -en/-ru lockups, favicon and OG assets).
-Regenerate brand lockups with:  python brand/build_lockups.py
+config.json holds the factory contacts, website address, map, Facebook and WhatsApp.
+data.py holds product categories, catalogue records, FAQs and the blog index.
+blog_i18n.py contains the four existing articles. The homepage uses those four posts.
+storefront.py renders static HTML, metadata and catalogue indexes in all three languages.
+store_text.py contains storefront copy. xl_data.json and xlat.py handle catalogue translations and FAQs.
+store_svg.py contains the icons. store.css and js/store.js handle layout and interactions.
+src_img/store/ contains responsive illustration assets and smaller category images. The homepage villa is an illustrative AI image, not an installed project. It is separate from the original catalogue photographs. Fonts and licences are under fonts/store/.
+The original product records and source photos and the generator's excluded visualizations have been retained.
+The search index is generated as js/shop-ka.js, js/shop-en.js and js/shop-ru.js.
+
+Quote requests use the phone number, WhatsApp URL and email in config.json. Website visitors choose which messaging app to use, review a draft and send it themselves. The project list uses localStorage and the optional note uses sessionStorage. There is no backend, registration, purchase or payment. Each selection uses its category and model path because catalogue codes alone are not unique.
