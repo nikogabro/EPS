@@ -1,0 +1,3344 @@
+{
+  "language": "ru",
+  "manufacturer": "Термопласт",
+  "products": [
+    {
+      "name": "Панель под дерево 1",
+      "category": "Панели под дерево",
+      "code": "1",
+      "model": "1",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-1/",
+      "description": "Панель под дерево 1 · EPS · выраженная текстура дерева. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "1",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выраженная текстура дерева",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-1-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 2",
+      "category": "Панели под дерево",
+      "code": "2",
+      "model": "2",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-2/",
+      "description": "Панель под дерево 2 · EPS · мелкая текстура дерева. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "2",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "мелкая текстура дерева",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-2-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 3",
+      "category": "Панели под дерево",
+      "code": "3",
+      "model": "3",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-3/",
+      "description": "Панель под дерево 3 · EPS · параллельные канавки. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "3",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-3-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 4",
+      "category": "Панели под дерево",
+      "code": "4",
+      "model": "4",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-4/",
+      "description": "Панель под дерево 4 · EPS · параллельные канавки. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "4",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-4-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 5",
+      "category": "Панели под дерево",
+      "code": "5",
+      "model": "5",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-5/",
+      "description": "Панель под дерево 5 · EPS · доски внахлёст, плоская поверхность. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "5",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "доски внахлёст, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-5-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 6",
+      "category": "Панели под дерево",
+      "code": "6",
+      "model": "6",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-6/",
+      "description": "Панель под дерево 6 · EPS · доски внахлёст, параллельные канавки. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "6",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "доски внахлёст, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-6-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 7",
+      "category": "Панели под дерево",
+      "code": "7",
+      "model": "7",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-7/",
+      "description": "Панель под дерево 7 · EPS · доски внахлёст, плоская поверхность. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "7",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "доски внахлёст, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-7-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 8",
+      "category": "Панели под дерево",
+      "code": "8",
+      "model": "8",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-8/",
+      "description": "Панель под дерево 8 · EPS · доски внахлёст, параллельные канавки. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "8",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "доски внахлёст, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-8-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 9",
+      "category": "Панели под дерево",
+      "code": "9",
+      "model": "9",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-9/",
+      "description": "Панель под дерево 9 · EPS · доски внахлёст, плоская поверхность. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "9",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "доски внахлёст, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-9-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Панель под дерево 10",
+      "category": "Панели под дерево",
+      "code": "10",
+      "model": "10",
+      "url": "https://thermoplast.ge/ru/products/khis-panelebi/kod-10/",
+      "description": "Панель под дерево 10 · EPS · доски внахлёст, плоская поверхность. Используется для декоративной отделки поверхности фасада.",
+      "details": {
+        "Код каталога": "10",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "доски внахлёст, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-10-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 11",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "11",
+      "model": "11",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-11/",
+      "description": "Фактурная панель 11 · EPS · кирпичная кладка, шероховатая поверхность. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "11",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "кирпичная кладка, шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-11-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 12",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "12",
+      "model": "12",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-12/",
+      "description": "Фактурная панель 12 · EPS · нерегулярная каменная кладка. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "12",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "нерегулярная каменная кладка",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-12-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 13",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "13",
+      "model": "13",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-13/",
+      "description": "Фактурная панель 13 · EPS · кирпичная кладка, плоская поверхность. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "13",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "кирпичная кладка, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-13-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 14",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "14",
+      "model": "14",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-14/",
+      "description": "Фактурная панель 14 · EPS · кирпичная кладка, шероховатая поверхность. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "14",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "кирпичная кладка, шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-14-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 15",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "15",
+      "model": "15",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-15/",
+      "description": "Фактурная панель 15 · EPS · прямоугольная сетка. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "15",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "прямоугольная сетка",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-15-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 16",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "16",
+      "model": "16",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-16/",
+      "description": "Фактурная панель 16 · EPS · слоистая каменная кладка, шероховатая поверхность. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "16",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "слоистая каменная кладка, шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-16-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 17",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "17",
+      "model": "17",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-17/",
+      "description": "Фактурная панель 17 · EPS · слоистая каменная кладка. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "17",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "слоистая каменная кладка",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-17-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 18",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "18",
+      "model": "18",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-18/",
+      "description": "Фактурная панель 18 · EPS · прямоугольная сетка, шероховатая поверхность. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "18",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "прямоугольная сетка, шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-18-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 19",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "19",
+      "model": "19",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-19/",
+      "description": "Фактурная панель 19 · EPS · прямоугольники разного размера. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "19",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "прямоугольники разного размера",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-19-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Фактурная панель 20",
+      "category": "Фактурные фасадные панели (4 см)",
+      "code": "20",
+      "model": "20",
+      "url": "https://thermoplast.ge/ru/products/inqeqciuri-panelebi/kod-20/",
+      "description": "Фактурная панель 20 · EPS · нерегулярная каменная кладка. Применяются для придания поверхности фасада фактуры. Толщина 4 см.",
+      "details": {
+        "Код каталога": "20",
+        "Материал": "Пенополистирол (EPS)",
+        "Толщина": "4 см",
+        "Форма и фактура": "нерегулярная каменная кладка",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-20-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 21",
+      "category": "Угловые камни",
+      "code": "21",
+      "model": "21",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-21/",
+      "description": "Угловой камень 21 · EPS · Г-образное сечение. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "21",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "Г-образное сечение",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-21.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 22",
+      "category": "Угловые камни",
+      "code": "22",
+      "model": "22",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-22/",
+      "description": "Угловой камень 22 · EPS · Г-образное сечение, плоская поверхность. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "22",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "Г-образное сечение, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-22.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 23",
+      "category": "Угловые камни",
+      "code": "23",
+      "model": "23",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-23/",
+      "description": "Угловой камень 23 · EPS · Г-образное сечение, шероховатая поверхность. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "23",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "Г-образное сечение, шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-23.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 24",
+      "category": "Угловые камни",
+      "code": "24",
+      "model": "24",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-24/",
+      "description": "Угловой камень 24 · EPS · блоки по вертикали, шероховатая поверхность. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "24",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "блоки по вертикали, шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-24.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 25",
+      "category": "Угловые камни",
+      "code": "25",
+      "model": "25",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-25/",
+      "description": "Угловой камень 25 · EPS · блоки по вертикали, плоская поверхность. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "25",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "блоки по вертикали, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-25.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 26",
+      "category": "Угловые камни",
+      "code": "26",
+      "model": "26",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-26/",
+      "description": "Угловой камень 26 · EPS · блоки по вертикали, шероховатая поверхность. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "26",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "блоки по вертикали, шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-26.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 27",
+      "category": "Угловые камни",
+      "code": "27",
+      "model": "27",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-27/",
+      "description": "Угловой камень 27 · EPS · блоки по вертикали, плоская поверхность. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "27",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "блоки по вертикали, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-27.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Угловой камень 28",
+      "category": "Угловые камни",
+      "code": "28",
+      "model": "28",
+      "url": "https://thermoplast.ge/ru/products/kutxis-qvebi/kod-28/",
+      "description": "Угловой камень 28 · EPS · блоки по вертикали, горизонтальные пояски. Используется для подчёркивания линий фасада на углах здания.",
+      "details": {
+        "Код каталога": "28",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "блоки по вертикали, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-28.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 31",
+      "category": "Оконные рамы",
+      "code": "31",
+      "model": "31",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-31/",
+      "description": "Оконная рама 31 · EPS · широкая центральная часть, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "31",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "широкая центральная часть, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-31-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 32",
+      "category": "Оконные рамы",
+      "code": "32",
+      "model": "32",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-32/",
+      "description": "Оконная рама 32 · EPS · округлый валик, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "32",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-32.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 33",
+      "category": "Оконные рамы",
+      "code": "33",
+      "model": "33",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-33/",
+      "description": "Оконная рама 33 · EPS · параллельные канавки, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "33",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-33-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 34",
+      "category": "Оконные рамы",
+      "code": "34",
+      "model": "34",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-34/",
+      "description": "Оконная рама 34 · EPS · округлый валик, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "34",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-34-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 35",
+      "category": "Оконные рамы",
+      "code": "35",
+      "model": "35",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-35/",
+      "description": "Оконная рама 35 · EPS · округлый валик, вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "35",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-35-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 36",
+      "category": "Оконные рамы",
+      "code": "36",
+      "model": "36",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-36/",
+      "description": "Оконная рама 36 · EPS · выступающий верхний край, вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "36",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-36-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 37",
+      "category": "Оконные рамы",
+      "code": "37",
+      "model": "37",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-37/",
+      "description": "Оконная рама 37 · EPS · выступающий верхний край, вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "37",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-37-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 38",
+      "category": "Оконные рамы",
+      "code": "38",
+      "model": "38",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-38/",
+      "description": "Оконная рама 38 · EPS · выступающий верхний край, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "38",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-38-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 39",
+      "category": "Оконные рамы",
+      "code": "39",
+      "model": "39",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-39/",
+      "description": "Оконная рама 39 · EPS · округлый валик, горизонтальные пояски. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "39",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-39-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 40",
+      "category": "Оконные рамы",
+      "code": "40",
+      "model": "40",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-40/",
+      "description": "Оконная рама 40 · EPS · округлый валик, параллельные канавки. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "40",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-40-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 41",
+      "category": "Оконные рамы",
+      "code": "41",
+      "model": "41",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-41/",
+      "description": "Оконная рама 41 · EPS · округлый валик, вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "41",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-41-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 42",
+      "category": "Оконные рамы",
+      "code": "42",
+      "model": "42",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-42/",
+      "description": "Оконная рама 42 · EPS · плоская поверхность, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "42",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "плоская поверхность, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-42-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 43",
+      "category": "Оконные рамы",
+      "code": "43",
+      "model": "43",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-43/",
+      "description": "Оконная рама 43 · EPS · параллельные канавки, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "43",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-43-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 44",
+      "category": "Оконные рамы",
+      "code": "44",
+      "model": "44",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-44/",
+      "description": "Оконная рама 44 · EPS · округлый валик, широкая центральная часть. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "44",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, широкая центральная часть",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-44-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 45",
+      "category": "Оконные рамы",
+      "code": "45",
+      "model": "45",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-45/",
+      "description": "Оконная рама 45 · EPS · округлый валик, плоская поверхность. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "45",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-45-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 46",
+      "category": "Оконные рамы",
+      "code": "46",
+      "model": "46",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-46/",
+      "description": "Оконная рама 46 · EPS · параллельные канавки. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "46",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-46-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 47",
+      "category": "Оконные рамы",
+      "code": "47",
+      "model": "47",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-47/",
+      "description": "Оконная рама 47 · EPS · округлый валик, параллельные канавки. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "47",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-47-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 48",
+      "category": "Оконные рамы",
+      "code": "48",
+      "model": "48",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-48/",
+      "description": "Оконная рама 48 · EPS · округлый валик, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "48",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-48-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 49",
+      "category": "Оконные рамы",
+      "code": "49",
+      "model": "49",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-49/",
+      "description": "Оконная рама 49 · EPS · плоская поверхность, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "49",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "плоская поверхность, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-49-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 50",
+      "category": "Оконные рамы",
+      "code": "50",
+      "model": "50",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-50/",
+      "description": "Оконная рама 50 · EPS · выступающий верхний край, вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "50",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-50-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 51",
+      "category": "Оконные рамы",
+      "code": "51",
+      "model": "51",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-51/",
+      "description": "Оконная рама 51 · EPS · округлый валик, широкая центральная часть. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "51",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, широкая центральная часть",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-51-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 52",
+      "category": "Оконные рамы",
+      "code": "52",
+      "model": "52",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-52/",
+      "description": "Оконная рама 52 · EPS · округлый валик, горизонтальные пояски. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "52",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-52-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 53",
+      "category": "Оконные рамы",
+      "code": "53",
+      "model": "53",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-53/",
+      "description": "Оконная рама 53 · EPS · выступающий верхний край, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "53",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-53-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 54",
+      "category": "Оконные рамы",
+      "code": "54",
+      "model": "54",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-54/",
+      "description": "Оконная рама 54 · EPS · округлый валик, плоская поверхность. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "54",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-54-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 55",
+      "category": "Оконные рамы",
+      "code": "55",
+      "model": "55",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-55/",
+      "description": "Оконная рама 55 · EPS · ступенчатый край, выступающий нижний край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "55",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-55.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 56",
+      "category": "Оконные рамы",
+      "code": "56",
+      "model": "56",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-56/",
+      "description": "Оконная рама 56 · EPS · плоская поверхность, ступенчатый край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "56",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "плоская поверхность, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-56.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 57",
+      "category": "Оконные рамы",
+      "code": "57",
+      "model": "57",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-57/",
+      "description": "Оконная рама 57 · EPS · округлый валик, плоская поверхность. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "57",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-57.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 58",
+      "category": "Оконные рамы",
+      "code": "58",
+      "model": "58",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-58/",
+      "description": "Оконная рама 58 · EPS · округлый валик, вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "58",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-58.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 59",
+      "category": "Оконные рамы",
+      "code": "59",
+      "model": "59",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-59/",
+      "description": "Оконная рама 59 · EPS · округлый валик, параллельные канавки. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "59",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-59-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 60",
+      "category": "Оконные рамы",
+      "code": "60",
+      "model": "60",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-60/",
+      "description": "Оконная рама 60 · EPS · параллельные канавки, выступающий нижний край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "60",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-60-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 61",
+      "category": "Оконные рамы",
+      "code": "61",
+      "model": "61",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-61/",
+      "description": "Оконная рама 61 · EPS · параллельные канавки. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "61",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-61-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 62",
+      "category": "Оконные рамы",
+      "code": "62",
+      "model": "62",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-62/",
+      "description": "Оконная рама 62 · EPS · округлый валик, вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "62",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-62-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 63",
+      "category": "Оконные рамы",
+      "code": "63",
+      "model": "63",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-63/",
+      "description": "Оконная рама 63 · EPS · вогнутый изгиб, выступающий нижний край. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "63",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-63.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Оконная рама 64",
+      "category": "Оконные рамы",
+      "code": "64",
+      "model": "64",
+      "url": "https://thermoplast.ge/ru/products/fanjris-charchoebi/kod-64/",
+      "description": "Оконная рама 64 · EPS · вогнутый изгиб. Используется для декоративного оформления оконных проёмов.",
+      "details": {
+        "Код каталога": "64",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-64.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 65",
+      "category": "Карнизы этажей",
+      "code": "65",
+      "model": "65",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-65/",
+      "description": "Карниз этажа 65 · EPS · ступенчатый край, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "65",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-65-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 66",
+      "category": "Карнизы этажей",
+      "code": "66",
+      "model": "66",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-66/",
+      "description": "Карниз этажа 66 · EPS · выступающий верхний край, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "66",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-66-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 67",
+      "category": "Карнизы этажей",
+      "code": "67",
+      "model": "67",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-67/",
+      "description": "Карниз этажа 67 · EPS · параллельные канавки, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "67",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-67-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 68",
+      "category": "Карнизы этажей",
+      "code": "68",
+      "model": "68",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-68/",
+      "description": "Карниз этажа 68 · EPS · округлый валик, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "68",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-68-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 69",
+      "category": "Карнизы этажей",
+      "code": "69",
+      "model": "69",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-69/",
+      "description": "Карниз этажа 69 · EPS · ступенчатый край, горизонтальные пояски. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "69",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-69-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 70",
+      "category": "Карнизы этажей",
+      "code": "70",
+      "model": "70",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-70/",
+      "description": "Карниз этажа 70 · EPS · округлый валик, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "70",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-70-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 71",
+      "category": "Карнизы этажей",
+      "code": "71",
+      "model": "71",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-71/",
+      "description": "Карниз этажа 71 · EPS · ступенчатый край, горизонтальные пояски. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "71",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-71-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 72",
+      "category": "Карнизы этажей",
+      "code": "72",
+      "model": "72",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-72/",
+      "description": "Карниз этажа 72 · EPS · округлый валик, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "72",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-72-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 73",
+      "category": "Карнизы этажей",
+      "code": "73",
+      "model": "73",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-73/",
+      "description": "Карниз этажа 73 · EPS · округлый валик, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "73",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-73-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 74",
+      "category": "Карнизы этажей",
+      "code": "74",
+      "model": "74",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-74/",
+      "description": "Карниз этажа 74 · EPS · вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "74",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-74-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 75",
+      "category": "Карнизы этажей",
+      "code": "75",
+      "model": "75",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-75/",
+      "description": "Карниз этажа 75 · EPS · параллельные канавки. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "75",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-75-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 76",
+      "category": "Карнизы этажей",
+      "code": "76",
+      "model": "76",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-76/",
+      "description": "Карниз этажа 76 · EPS · округлый валик, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "76",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-76-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 77",
+      "category": "Карнизы этажей",
+      "code": "77",
+      "model": "77",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-77/",
+      "description": "Карниз этажа 77 · EPS · вогнутый изгиб, ступенчатый край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "77",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-77-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 78",
+      "category": "Карнизы этажей",
+      "code": "78",
+      "model": "78",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-78/",
+      "description": "Карниз этажа 78 · EPS · плоская поверхность, выступающий верхний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "78",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "плоская поверхность, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-78-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 79",
+      "category": "Карнизы этажей",
+      "code": "79",
+      "model": "79",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-79/",
+      "description": "Карниз этажа 79 · EPS · широкая центральная часть, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "79",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "широкая центральная часть, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-79-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 80",
+      "category": "Карнизы этажей",
+      "code": "80",
+      "model": "80",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-80/",
+      "description": "Карниз этажа 80 · EPS · вогнутый изгиб, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "80",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-80-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 81",
+      "category": "Карнизы этажей",
+      "code": "81",
+      "model": "81",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-81/",
+      "description": "Карниз этажа 81 · EPS · округлый валик, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "81",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-81-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 82",
+      "category": "Карнизы этажей",
+      "code": "82",
+      "model": "82",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-82/",
+      "description": "Карниз этажа 82 · EPS · параллельные канавки. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "82",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-82-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 83",
+      "category": "Карнизы этажей",
+      "code": "83",
+      "model": "83",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-83/",
+      "description": "Карниз этажа 83 · EPS · ступенчатый край, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "83",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-83-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 84",
+      "category": "Карнизы этажей",
+      "code": "84",
+      "model": "84",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-84/",
+      "description": "Карниз этажа 84 · EPS · вогнутый изгиб, ступенчатый край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "84",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-84-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 85",
+      "category": "Карнизы этажей",
+      "code": "85",
+      "model": "85",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-85/",
+      "description": "Карниз этажа 85 · EPS · округлый валик, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "85",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-85-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 86",
+      "category": "Карнизы этажей",
+      "code": "86",
+      "model": "86",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-86/",
+      "description": "Карниз этажа 86 · EPS · округлый валик, широкая центральная часть. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "86",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, широкая центральная часть",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-86-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 87",
+      "category": "Карнизы этажей",
+      "code": "87",
+      "model": "87",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-87/",
+      "description": "Карниз этажа 87 · EPS · параллельные канавки, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "87",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-87-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 88",
+      "category": "Карнизы этажей",
+      "code": "88",
+      "model": "88",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-88/",
+      "description": "Карниз этажа 88 · EPS · округлый валик, вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "88",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-88-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 92",
+      "category": "Карнизы этажей",
+      "code": "92",
+      "model": "92",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-92/",
+      "description": "Карниз этажа 92 · EPS · округлый валик, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "92",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-92-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 93",
+      "category": "Карнизы этажей",
+      "code": "93",
+      "model": "93",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-93/",
+      "description": "Карниз этажа 93 · EPS · округлый валик, плоская поверхность. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "93",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-93-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 94",
+      "category": "Карнизы этажей",
+      "code": "94",
+      "model": "94",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-94/",
+      "description": "Карниз этажа 94 · EPS · вогнутый изгиб, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "94",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-94-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 95",
+      "category": "Карнизы этажей",
+      "code": "95",
+      "model": "95",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-95/",
+      "description": "Карниз этажа 95 · EPS · вогнутый изгиб, выступающий верхний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "95",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-95-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 96",
+      "category": "Карнизы этажей",
+      "code": "96",
+      "model": "96",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-96/",
+      "description": "Карниз этажа 96 · EPS · плоская поверхность, выступающий верхний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "96",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "плоская поверхность, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-96-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 97",
+      "category": "Карнизы этажей",
+      "code": "97",
+      "model": "97",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-97/",
+      "description": "Карниз этажа 97 · EPS · параллельные канавки. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "97",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-97-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 98",
+      "category": "Карнизы этажей",
+      "code": "98",
+      "model": "98",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-98/",
+      "description": "Карниз этажа 98 · EPS · округлый валик, ступенчатый край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "98",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-98.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 99",
+      "category": "Карнизы этажей",
+      "code": "99",
+      "model": "99",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-99/",
+      "description": "Карниз этажа 99 · EPS · вогнутый изгиб, параллельные канавки. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "99",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-99-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 100",
+      "category": "Карнизы этажей",
+      "code": "100",
+      "model": "100",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-100/",
+      "description": "Карниз этажа 100 · EPS · округлый валик, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "100",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-100-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 101",
+      "category": "Карнизы этажей",
+      "code": "101",
+      "model": "101",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-101/",
+      "description": "Карниз этажа 101 · EPS · вогнутый изгиб. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "101",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-101-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 102",
+      "category": "Карнизы этажей",
+      "code": "102",
+      "model": "102",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-102/",
+      "description": "Карниз этажа 102 · EPS · параллельные канавки. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "102",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-102-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 103",
+      "category": "Карнизы этажей",
+      "code": "103",
+      "model": "103",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-103/",
+      "description": "Карниз этажа 103 · EPS · вогнутый изгиб, выступающий нижний край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "103",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-103-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 104",
+      "category": "Карнизы этажей",
+      "code": "104",
+      "model": "104",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-104/",
+      "description": "Карниз этажа 104 · EPS · плоская поверхность. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "104",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-104.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Карниз этажа 105",
+      "category": "Карнизы этажей",
+      "code": "105",
+      "model": "105",
+      "url": "https://thermoplast.ge/ru/products/sartulis-karnizebi/kod-105/",
+      "description": "Карниз этажа 105 · EPS · ступенчатый край. Используется как пояс между этажами или по верхней линии здания.",
+      "details": {
+        "Код каталога": "105",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-105.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 147",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "147",
+      "model": "147",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-147/",
+      "description": "Орнаментальный карниз 147 · EPS · меандр. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "147",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "меандр",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-147-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 148",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "148",
+      "model": "148",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-148/",
+      "description": "Орнаментальный карниз 148 · EPS · круглый орнамент, вертикальный рельеф. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "148",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый орнамент, вертикальный рельеф",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-148-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 149",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "149",
+      "model": "149",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-149/",
+      "description": "Орнаментальный карниз 149 · EPS · ряд зубчиков. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "149",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-149-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 150",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "150",
+      "model": "150",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-150/",
+      "description": "Орнаментальный карниз 150 · EPS · меандр, вогнутый изгиб. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "150",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "меандр, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-150-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 151",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "151",
+      "model": "151",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-151/",
+      "description": "Орнаментальный карниз 151 · EPS · круглый орнамент. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "151",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый орнамент",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-151-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 152",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "152",
+      "model": "152",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-152/",
+      "description": "Орнаментальный карниз 152 · EPS · вертикальный рельеф. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "152",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вертикальный рельеф",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-152-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 153",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "153",
+      "model": "153",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-153/",
+      "description": "Орнаментальный карниз 153 · EPS · ряд зубчиков. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "153",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-153-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 154",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "154",
+      "model": "154",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-154/",
+      "description": "Орнаментальный карниз 154 · EPS · ряд зубчиков, параллельные канавки. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "154",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-154-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 155",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "155",
+      "model": "155",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-155/",
+      "description": "Орнаментальный карниз 155 · EPS · вертикальный рельеф, ступенчатый край. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "155",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вертикальный рельеф, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-155-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 156",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "156",
+      "model": "156",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-156/",
+      "description": "Орнаментальный карниз 156 · EPS · меандр, параллельные канавки. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "156",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "меандр, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-156-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный карниз 157",
+      "category": "Орнаментальные межэтажные карнизы",
+      "code": "157",
+      "model": "157",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/kod-157/",
+      "description": "Орнаментальный карниз 157 · EPS · ряд зубчиков, вогнутый изгиб. Используется между этажами или по верхней линии для орнаментальной отделки.",
+      "details": {
+        "Код каталога": "157",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-157-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 106",
+      "category": "Нижние рамы окон",
+      "code": "106",
+      "model": "106",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-106/",
+      "description": "Нижняя рама окна 106 · EPS · ступенчатый край, вогнутый изгиб. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "106",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-106-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 107",
+      "category": "Нижние рамы окон",
+      "code": "107",
+      "model": "107",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-107/",
+      "description": "Нижняя рама окна 107 · EPS · выступающий верхний край, вогнутый изгиб. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "107",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-107-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 108",
+      "category": "Нижние рамы окон",
+      "code": "108",
+      "model": "108",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-108/",
+      "description": "Нижняя рама окна 108 · EPS · округлый валик, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "108",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-108-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 109",
+      "category": "Нижние рамы окон",
+      "code": "109",
+      "model": "109",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-109/",
+      "description": "Нижняя рама окна 109 · EPS · вогнутый изгиб, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "109",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-109-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 110",
+      "category": "Нижние рамы окон",
+      "code": "110",
+      "model": "110",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-110/",
+      "description": "Нижняя рама окна 110 · EPS · ступенчатый край, вогнутый изгиб. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "110",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-110-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 111",
+      "category": "Нижние рамы окон",
+      "code": "111",
+      "model": "111",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-111/",
+      "description": "Нижняя рама окна 111 · EPS · округлый валик, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "111",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-111-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 112",
+      "category": "Нижние рамы окон",
+      "code": "112",
+      "model": "112",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-112/",
+      "description": "Нижняя рама окна 112 · EPS · ступенчатый край, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "112",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-112-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 113",
+      "category": "Нижние рамы окон",
+      "code": "113",
+      "model": "113",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-113/",
+      "description": "Нижняя рама окна 113 · EPS · вогнутый изгиб, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "113",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-113-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 114",
+      "category": "Нижние рамы окон",
+      "code": "114",
+      "model": "114",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-114/",
+      "description": "Нижняя рама окна 114 · EPS · ступенчатый край, горизонтальные пояски. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "114",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-114-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 115",
+      "category": "Нижние рамы окон",
+      "code": "115",
+      "model": "115",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-115/",
+      "description": "Нижняя рама окна 115 · EPS · вогнутый изгиб, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "115",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-115-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 116",
+      "category": "Нижние рамы окон",
+      "code": "116",
+      "model": "116",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-116/",
+      "description": "Нижняя рама окна 116 · EPS · ступенчатый край, горизонтальные пояски. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "116",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-116-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 117",
+      "category": "Нижние рамы окон",
+      "code": "117",
+      "model": "117",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-117/",
+      "description": "Нижняя рама окна 117 · EPS · выступающий верхний край, ступенчатый край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "117",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-117-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 118",
+      "category": "Нижние рамы окон",
+      "code": "118",
+      "model": "118",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-118/",
+      "description": "Нижняя рама окна 118 · EPS · вогнутый изгиб, параллельные канавки. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "118",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-118-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 119",
+      "category": "Нижние рамы окон",
+      "code": "119",
+      "model": "119",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-119/",
+      "description": "Нижняя рама окна 119 · EPS · ступенчатый край, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "119",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-119-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 120",
+      "category": "Нижние рамы окон",
+      "code": "120",
+      "model": "120",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-120/",
+      "description": "Нижняя рама окна 120 · EPS · ступенчатый край, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "120",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-120-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 121",
+      "category": "Нижние рамы окон",
+      "code": "121",
+      "model": "121",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-121/",
+      "description": "Нижняя рама окна 121 · EPS · вогнутый изгиб, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "121",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-121-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 122",
+      "category": "Нижние рамы окон",
+      "code": "122",
+      "model": "122",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-122/",
+      "description": "Нижняя рама окна 122 · EPS · параллельные канавки, вогнутый изгиб. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "122",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-122-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 123",
+      "category": "Нижние рамы окон",
+      "code": "123",
+      "model": "123",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-123/",
+      "description": "Нижняя рама окна 123 · EPS · вогнутый изгиб, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "123",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-123-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 124",
+      "category": "Нижние рамы окон",
+      "code": "124",
+      "model": "124",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-124/",
+      "description": "Нижняя рама окна 124 · EPS · вогнутый изгиб, ступенчатый край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "124",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-124-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 125",
+      "category": "Нижние рамы окон",
+      "code": "125",
+      "model": "125",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-125/",
+      "description": "Нижняя рама окна 125 · EPS · вогнутый изгиб, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "125",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-125-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 126",
+      "category": "Нижние рамы окон",
+      "code": "126",
+      "model": "126",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-126/",
+      "description": "Нижняя рама окна 126 · EPS · вогнутый изгиб, горизонтальные пояски. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "126",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-126-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 127",
+      "category": "Нижние рамы окон",
+      "code": "127",
+      "model": "127",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-127/",
+      "description": "Нижняя рама окна 127 · EPS · выступающий верхний край, вогнутый изгиб. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "127",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-127-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 128",
+      "category": "Нижние рамы окон",
+      "code": "128",
+      "model": "128",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-128/",
+      "description": "Нижняя рама окна 128 · EPS · параллельные канавки, ступенчатый край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "128",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-128-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 129",
+      "category": "Нижние рамы окон",
+      "code": "129",
+      "model": "129",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-129/",
+      "description": "Нижняя рама окна 129 · EPS · ступенчатый край, горизонтальные пояски. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "129",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-129.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 130",
+      "category": "Нижние рамы окон",
+      "code": "130",
+      "model": "130",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-130/",
+      "description": "Нижняя рама окна 130 · EPS · вогнутый изгиб, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "130",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-130-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 131",
+      "category": "Нижние рамы окон",
+      "code": "131",
+      "model": "131",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-131/",
+      "description": "Нижняя рама окна 131 · EPS · вогнутый изгиб, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "131",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-131-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 132",
+      "category": "Нижние рамы окон",
+      "code": "132",
+      "model": "132",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-132/",
+      "description": "Нижняя рама окна 132 · EPS · вогнутый изгиб, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "132",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-132-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 133",
+      "category": "Нижние рамы окон",
+      "code": "133",
+      "model": "133",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-133/",
+      "description": "Нижняя рама окна 133 · EPS · ступенчатый край, вогнутый изгиб. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "133",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-133-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 134",
+      "category": "Нижние рамы окон",
+      "code": "134",
+      "model": "134",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-134/",
+      "description": "Нижняя рама окна 134 · EPS · ступенчатый край, горизонтальные пояски. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "134",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-134-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 135",
+      "category": "Нижние рамы окон",
+      "code": "135",
+      "model": "135",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-135/",
+      "description": "Нижняя рама окна 135 · EPS · вогнутый изгиб, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "135",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-135-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 136",
+      "category": "Нижние рамы окон",
+      "code": "136",
+      "model": "136",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-136/",
+      "description": "Нижняя рама окна 136 · EPS · округлый валик, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "136",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-136-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 137",
+      "category": "Нижние рамы окон",
+      "code": "137",
+      "model": "137",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-137/",
+      "description": "Нижняя рама окна 137 · EPS · ступенчатый край, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "137",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-137-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 138",
+      "category": "Нижние рамы окон",
+      "code": "138",
+      "model": "138",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-138/",
+      "description": "Нижняя рама окна 138 · EPS · вогнутый изгиб, горизонтальные пояски. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "138",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-138-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 139",
+      "category": "Нижние рамы окон",
+      "code": "139",
+      "model": "139",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-139/",
+      "description": "Нижняя рама окна 139 · EPS · вогнутый изгиб, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "139",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-139-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 140",
+      "category": "Нижние рамы окон",
+      "code": "140",
+      "model": "140",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-140/",
+      "description": "Нижняя рама окна 140 · EPS · параллельные канавки, ступенчатый край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "140",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-140-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 141",
+      "category": "Нижние рамы окон",
+      "code": "141",
+      "model": "141",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-141/",
+      "description": "Нижняя рама окна 141 · EPS · параллельные канавки, ступенчатый край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "141",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-141-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 142",
+      "category": "Нижние рамы окон",
+      "code": "142",
+      "model": "142",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-142/",
+      "description": "Нижняя рама окна 142 · EPS · округлый валик, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "142",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-142-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 143",
+      "category": "Нижние рамы окон",
+      "code": "143",
+      "model": "143",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-143/",
+      "description": "Нижняя рама окна 143 · EPS · округлый валик, ступенчатый край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "143",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-143.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 144",
+      "category": "Нижние рамы окон",
+      "code": "144",
+      "model": "144",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-144/",
+      "description": "Нижняя рама окна 144 · EPS · параллельные канавки. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "144",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-144-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 145",
+      "category": "Нижние рамы окон",
+      "code": "145",
+      "model": "145",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-145/",
+      "description": "Нижняя рама окна 145 · EPS · округлый валик, выступающий нижний край. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "145",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, выступающий нижний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-145-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Нижняя рама окна 146",
+      "category": "Нижние рамы окон",
+      "code": "146",
+      "model": "146",
+      "url": "https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/kod-146/",
+      "description": "Нижняя рама окна 146 · EPS · выступающий верхний край, плоская поверхность. Используется для оформления нижней линии окна и рамы.",
+      "details": {
+        "Код каталога": "146",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "выступающий верхний край, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-146-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 187",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "187",
+      "model": "187",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-187/",
+      "description": "Орнаментальный венчающий карниз 187 · EPS · параллельные канавки, ступенчатый край. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "187",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-187-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 188",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "188",
+      "model": "188",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-188/",
+      "description": "Орнаментальный венчающий карниз 188 · EPS · вогнутый изгиб, горизонтальные пояски. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "188",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-188-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 189",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "189",
+      "model": "189",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-189/",
+      "description": "Орнаментальный венчающий карниз 189 · EPS · вогнутый изгиб. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "189",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-189-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 190",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "190",
+      "model": "190",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-190/",
+      "description": "Орнаментальный венчающий карниз 190 · EPS · округлый валик, горизонтальные пояски. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "190",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-190-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 191",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "191",
+      "model": "191",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-191/",
+      "description": "Орнаментальный венчающий карниз 191 · EPS · вертикальный рельеф. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "191",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вертикальный рельеф",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-191-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 192",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "192",
+      "model": "192",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-192/",
+      "description": "Орнаментальный венчающий карниз 192 · EPS · параллельные канавки, вогнутый изгиб. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "192",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-192-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 193",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "193",
+      "model": "193",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-193/",
+      "description": "Орнаментальный венчающий карниз 193 · EPS · параллельные канавки. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "193",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-193-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 194",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "194",
+      "model": "194",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-194/",
+      "description": "Орнаментальный венчающий карниз 194 · EPS · вертикальный рельеф, вогнутый изгиб. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "194",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вертикальный рельеф, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-194-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 195",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "195",
+      "model": "195",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-195/",
+      "description": "Орнаментальный венчающий карниз 195 · EPS · ряд зубчиков. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "195",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-195-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 196",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "196",
+      "model": "196",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-196/",
+      "description": "Орнаментальный венчающий карниз 196 · EPS · ряд зубчиков. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "196",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-196-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 197",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "197",
+      "model": "197",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-197/",
+      "description": "Орнаментальный венчающий карниз 197 · EPS · круглый орнамент. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "197",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый орнамент",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-197-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 198",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "198",
+      "model": "198",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-198/",
+      "description": "Орнаментальный венчающий карниз 198 · EPS · ряд зубчиков, вогнутый изгиб. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "198",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-198-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 199",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "199",
+      "model": "199",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-199/",
+      "description": "Орнаментальный венчающий карниз 199 · EPS · ступенчатый зигзаг. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "199",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый зигзаг",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-199-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 200",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "200",
+      "model": "200",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-200/",
+      "description": "Орнаментальный венчающий карниз 200 · EPS · вогнутый изгиб, горизонтальные пояски. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "200",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-200-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 201",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "201",
+      "model": "201",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-201/",
+      "description": "Орнаментальный венчающий карниз 201 · EPS · округлый валик, ступенчатый край. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "201",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "округлый валик, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-201-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 202",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "202",
+      "model": "202",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-202/",
+      "description": "Орнаментальный венчающий карниз 202 · EPS · параллельные канавки, ступенчатый край. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "202",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-202-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 203",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "203",
+      "model": "203",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-203/",
+      "description": "Орнаментальный венчающий карниз 203 · EPS · вогнутый изгиб, ступенчатый край. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "203",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-203-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 204",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "204",
+      "model": "204",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-204/",
+      "description": "Орнаментальный венчающий карниз 204 · EPS · ряд зубчиков, параллельные канавки. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "204",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-204-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 205",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "205",
+      "model": "205",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-205/",
+      "description": "Орнаментальный венчающий карниз 205 · EPS · ряд зубчиков, вогнутый изгиб. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "205",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-205-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 206",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "206",
+      "model": "206",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-206/",
+      "description": "Орнаментальный венчающий карниз 206 · EPS · параллельные канавки, ступенчатый край. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "206",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-206-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 207",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "207",
+      "model": "207",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-207/",
+      "description": "Орнаментальный венчающий карниз 207 · EPS · параллельные канавки, плоская поверхность. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "207",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "параллельные канавки, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-207-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 208",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "208",
+      "model": "208",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-208/",
+      "description": "Орнаментальный венчающий карниз 208 · EPS · ряд зубчиков, вогнутый изгиб. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "208",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ряд зубчиков, вогнутый изгиб",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-208-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 209",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "209",
+      "model": "209",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-209/",
+      "description": "Орнаментальный венчающий карниз 209 · EPS · арочный нижний край, центральный замковый камень. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "209",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "арочный нижний край, центральный замковый камень",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-209-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 210",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "210",
+      "model": "210",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-210/",
+      "description": "Орнаментальный венчающий карниз 210 · EPS · арочный нижний край, центральный замковый камень. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "210",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "арочный нижний край, центральный замковый камень",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-210-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 211",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "211",
+      "model": "211",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-211/",
+      "description": "Орнаментальный венчающий карниз 211 · EPS · арочный нижний край, центральный замковый камень. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "211",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "арочный нижний край, центральный замковый камень",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-211-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 212",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "212",
+      "model": "212",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-212/",
+      "description": "Орнаментальный венчающий карниз 212 · EPS · арочный нижний край, горизонтальные пояски. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "212",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "арочный нижний край, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-212-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Орнаментальный венчающий карниз 213",
+      "category": "Орнаментальные венчающие карнизы",
+      "code": "213",
+      "model": "213",
+      "url": "https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/kod-213/",
+      "description": "Орнаментальный венчающий карниз 213 · EPS · арочный нижний край, параллельные канавки. Используется для декоративного завершения верхней линии здания.",
+      "details": {
+        "Код каталога": "213",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "арочный нижний край, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-213-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Парапет 214",
+      "category": "Парапеты и колпаки",
+      "code": "214",
+      "model": "214",
+      "url": "https://thermoplast.ge/ru/products/parapetebi/kod-214/",
+      "description": "Парапет 214 · EPS · вогнутый изгиб, выступающий верхний край. Используется для декоративной отделки верхней части парапета.",
+      "details": {
+        "Код каталога": "214",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-214.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Парапет 215",
+      "category": "Парапеты и колпаки",
+      "code": "215",
+      "model": "215",
+      "url": "https://thermoplast.ge/ru/products/parapetebi/kod-215/",
+      "description": "Парапет 215 · EPS · вогнутый изгиб, выступающий верхний край. Используется для декоративной отделки верхней части парапета.",
+      "details": {
+        "Код каталога": "215",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-215.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Парапет 216",
+      "category": "Парапеты и колпаки",
+      "code": "216",
+      "model": "216",
+      "url": "https://thermoplast.ge/ru/products/parapetebi/kod-216/",
+      "description": "Парапет 216 · EPS · нависающая крышка, ступенчатый край. Используется для декоративной отделки верхней части парапета.",
+      "details": {
+        "Код каталога": "216",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "нависающая крышка, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-216-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Парапет 217",
+      "category": "Парапеты и колпаки",
+      "code": "217",
+      "model": "217",
+      "url": "https://thermoplast.ge/ru/products/parapetebi/kod-217/",
+      "description": "Парапет 217 · EPS · нависающая крышка, округлый валик. Используется для декоративной отделки верхней части парапета.",
+      "details": {
+        "Код каталога": "217",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "нависающая крышка, округлый валик",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-217-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Парапет 218",
+      "category": "Парапеты и колпаки",
+      "code": "218",
+      "model": "218",
+      "url": "https://thermoplast.ge/ru/products/parapetebi/kod-218/",
+      "description": "Парапет 218 · EPS · нависающая крышка, округлый валик. Используется для декоративной отделки верхней части парапета.",
+      "details": {
+        "Код каталога": "218",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "нависающая крышка, округлый валик",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-218-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Парапет 219",
+      "category": "Парапеты и колпаки",
+      "code": "219",
+      "model": "219",
+      "url": "https://thermoplast.ge/ru/products/parapetebi/kod-219/",
+      "description": "Парапет 219 · EPS · ступенчатый край, выступающий верхний край. Используется для декоративной отделки верхней части парапета.",
+      "details": {
+        "Код каталога": "219",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "ступенчатый край, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-219.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 219",
+      "category": "Колонны",
+      "code": "219",
+      "model": "219",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-219/",
+      "description": "Колонна 219 · EPS · круглый ствол. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "219",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый ствол",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-219-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 220",
+      "category": "Колонны",
+      "code": "220",
+      "model": "220",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-220/",
+      "description": "Колонна 220 · EPS · круглый ствол, вертикальные каннелюры. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "220",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый ствол, вертикальные каннелюры",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-220-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 221",
+      "category": "Колонны",
+      "code": "221",
+      "model": "221",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-221/",
+      "description": "Колонна 221 · EPS · круглый ствол, горизонтальные пояски. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "221",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый ствол, горизонтальные пояски",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-221-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 222",
+      "category": "Колонны",
+      "code": "222",
+      "model": "222",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-222/",
+      "description": "Колонна 222 · EPS · круглый ствол, вертикальные каннелюры. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "222",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый ствол, вертикальные каннелюры",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-222-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 223",
+      "category": "Колонны",
+      "code": "223",
+      "model": "223",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-223/",
+      "description": "Колонна 223 · EPS · прямоугольная филёнка. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "223",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "прямоугольная филёнка",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-223-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 224",
+      "category": "Колонны",
+      "code": "224",
+      "model": "224",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-224/",
+      "description": "Колонна 224 · EPS · вертикальные каннелюры, квадратный постамент. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "224",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вертикальные каннелюры, квадратный постамент",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-224-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 225",
+      "category": "Колонны",
+      "code": "225",
+      "model": "225",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-225/",
+      "description": "Колонна 225 · EPS · круглый ствол, ступенчатый край. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "225",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый ствол, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-225-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Колонна 226",
+      "category": "Колонны",
+      "code": "226",
+      "model": "226",
+      "url": "https://thermoplast.ge/ru/products/svetebi/kod-226/",
+      "description": "Колонна 226 · EPS · круглый ствол, квадратный постамент. Используется для классического оформления входов, балконов и фасадов.",
+      "details": {
+        "Код каталога": "226",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "круглый ствол, квадратный постамент",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-226-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 227",
+      "category": "Кронштейны",
+      "code": "227",
+      "model": "227",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-227/",
+      "description": "Кронштейн 227 · EPS · изогнутый контур, ступенчатый край. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "227",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "изогнутый контур, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-227-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 228",
+      "category": "Кронштейны",
+      "code": "228",
+      "model": "228",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-228/",
+      "description": "Кронштейн 228 · EPS · изогнутый контур, выступающий верхний край. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "228",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "изогнутый контур, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-228-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 229",
+      "category": "Кронштейны",
+      "code": "229",
+      "model": "229",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-229/",
+      "description": "Кронштейн 229 · EPS · изогнутый контур. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "229",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "изогнутый контур",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-229-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 230",
+      "category": "Кронштейны",
+      "code": "230",
+      "model": "230",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-230/",
+      "description": "Кронштейн 230 · EPS · вогнутый изгиб, ступенчатый край. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "230",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-230-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 231",
+      "category": "Кронштейны",
+      "code": "231",
+      "model": "231",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-231/",
+      "description": "Кронштейн 231 · EPS · изогнутый контур, плоская поверхность. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "231",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "изогнутый контур, плоская поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-231-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 232",
+      "category": "Кронштейны",
+      "code": "232",
+      "model": "232",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-232/",
+      "description": "Кронштейн 232 · EPS · вогнутый изгиб, выступающий верхний край. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "232",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вогнутый изгиб, выступающий верхний край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-232-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 233",
+      "category": "Кронштейны",
+      "code": "233",
+      "model": "233",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-233/",
+      "description": "Кронштейн 233 · EPS · изогнутый контур. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "233",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "изогнутый контур",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-233-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 234",
+      "category": "Кронштейны",
+      "code": "234",
+      "model": "234",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-234/",
+      "description": "Кронштейн 234 · EPS · вертикальный рельеф, ступенчатый край. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "234",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "вертикальный рельеф, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-234-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Кронштейн 235",
+      "category": "Кронштейны",
+      "code": "235",
+      "model": "235",
+      "url": "https://thermoplast.ge/ru/products/kronshteinebi/kod-235/",
+      "description": "Кронштейн 235 · EPS · изогнутый контур, ступенчатый край. Используется как декоративные опоры для карнизов и фасадных элементов.",
+      "details": {
+        "Код каталога": "235",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "изогнутый контур, ступенчатый край",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-235-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Модель потолочной плиты 1",
+      "category": "Потолочные плиты",
+      "code": null,
+      "model": "1",
+      "url": "https://thermoplast.ge/ru/products/chiris-filebi/model-1/",
+      "description": "Модель потолочной плиты 1 · EPS · узор с завитками. Используется для декоративной отделки потолка.",
+      "details": {
+        "Модель": "1",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "узор с завитками",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-1-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Модель потолочной плиты 2",
+      "category": "Потолочные плиты",
+      "code": null,
+      "model": "2",
+      "url": "https://thermoplast.ge/ru/products/chiris-filebi/model-2/",
+      "description": "Модель потолочной плиты 2 · EPS · узор с завитками. Используется для декоративной отделки потолка.",
+      "details": {
+        "Модель": "2",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "узор с завитками",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-2-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Модель потолочной плиты 3",
+      "category": "Потолочные плиты",
+      "code": null,
+      "model": "3",
+      "url": "https://thermoplast.ge/ru/products/chiris-filebi/model-3/",
+      "description": "Модель потолочной плиты 3 · EPS · шероховатая поверхность. Используется для декоративной отделки потолка.",
+      "details": {
+        "Модель": "3",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-3-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Модель потолочной плиты 4",
+      "category": "Потолочные плиты",
+      "code": null,
+      "model": "4",
+      "url": "https://thermoplast.ge/ru/products/chiris-filebi/model-4/",
+      "description": "Модель потолочной плиты 4 · EPS · плетёный узор. Используется для декоративной отделки потолка.",
+      "details": {
+        "Модель": "4",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "плетёный узор",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-4-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Модель потолочной плиты 5",
+      "category": "Потолочные плиты",
+      "code": null,
+      "model": "5",
+      "url": "https://thermoplast.ge/ru/products/chiris-filebi/model-5/",
+      "description": "Модель потолочной плиты 5 · EPS · прямоугольная сетка, параллельные канавки. Используется для декоративной отделки потолка.",
+      "details": {
+        "Модель": "5",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "прямоугольная сетка, параллельные канавки",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-5-reference.webp",
+      "pricing": "Цена по запросу"
+    },
+    {
+      "name": "Модель потолочной плиты 6",
+      "category": "Потолочные плиты",
+      "code": null,
+      "model": "6",
+      "url": "https://thermoplast.ge/ru/products/chiris-filebi/model-6/",
+      "description": "Модель потолочной плиты 6 · EPS · шероховатая поверхность. Используется для декоративной отделки потолка.",
+      "details": {
+        "Модель": "6",
+        "Материал": "Пенополистирол (EPS)",
+        "Форма и фактура": "шероховатая поверхность",
+        "Размеры": "Уточняются до заказа"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-6-reference.webp",
+      "pricing": "Цена по запросу"
+    }
+  ]
+}

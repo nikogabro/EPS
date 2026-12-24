@@ -508,3 +508,9 @@ dialog::backdrop{background:#07183382}
 
 .drawer-body .quote-tip{background:var(--tint);margin:16px 0 0;border-radius:8px;padding:12px 14px}
 @media(max-width:700px){.head .sales:lang(ka){padding-inline:2px}.mobile-dock button .basket-count{min-width:22px}}
+
+.bottom a.textlink{color:inherit;font:inherit}
+.bottom a.textlink:hover{color:#ffb452}
+.reading .textlink,.buy p .textlink{display:inline;overflow-wrap:anywhere}
+.reading .actions{flex-wrap:wrap}
+.reading .actions .btn{white-space:normal}

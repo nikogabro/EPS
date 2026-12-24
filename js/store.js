@@ -33,7 +33,7 @@
       if((group && p.category!==group)||(exactGroup && p.category!==exactGroup))continue;
       const c=data.categories[p.category];
       const matchName=clean(p.name+" "+c.name);
-      const other=clean(c.tags+" "+id+" eps "+data.words.code+" "+data.words.model+" "+data.words.skulabel+" code код კოდი sku");
+      const other=clean(c.tags+" "+p.design+" "+id+" eps "+data.words.code+" "+data.words.model+" "+data.words.skulabel+" code код კოდი sku");
       let score=0;
       for (const part of parts) {
         if (/^\d+$/.test(part)) {
@@ -41,7 +41,7 @@
           if (p.code===key)score+=80;
           else if (!skuOnly && p.num===key)score+=60;
           else if (!skuOnly && matchName.split(" ").includes(key))score+=15;
-          else if (p.code.startsWith(key))score+=2;
+          else if (!skuOnly && p.code.startsWith(key))score+=2;
           else {score=-1;break;}
         } else if(matchName.includes(part))score+=12;
         else if(other.includes(part))score+=2;
@@ -57,9 +57,9 @@
     const n = new Intl.NumberFormat(data.lang,{maximumFractionDigits:2,useGrouping:false});
     const lines = [...list.values()].map(({id,qty,unit})=>{
       const p = data.items[id];
-      const code=p.code&&!p.ref?' ('+words.code+' '+p.code+')':'';
+      const code=p.code?' ('+words.code+' '+p.code+')':'';
       const unitName=(data.lang==='en' && unit==='pieces' && qty===1)?'pc':words[unit];
-      return p.name+code+' × '+n.format(qty)+' '+unitName;
+      return p.name+code+' × '+n.format(qty)+' '+unitName+(p.shared?'\n'+data.base+'/'+data.lang+'/products/'+id+'/':'');
     });
     return [words.hello,...lines,note.trim()].filter(Boolean).join("\n");
   }
@@ -219,7 +219,7 @@
   $$("[data-direct]").forEach(a=>{
     const id=a.dataset.direct;
     const p=items[id];
-    const product=p.name+(p.code&&!p.ref?" ("+s.code+" "+p.code+")":"");
+    const product=p.name+(p.code?" ("+s.code+" "+p.code+")":"");
     a.href=links(data,[s.hello,product,data.base+"/"+lang+"/products/"+id+"/"].join("\n")).whats;
   });
 
@@ -299,7 +299,7 @@
     if(view){
       event.preventDefault();
       const main=$(".main-photo");
-      main.href=view.href;$("img",main).src=view.href;
+      main.href=view.href;$("img",main).alt=$("img",view).alt;$("img",main).src=view.href;
       $$("[data-photo]").forEach(a=>a.setAttribute("aria-pressed",String(a===view)));
     }
     const zoom=el.closest("[data-zoom]");

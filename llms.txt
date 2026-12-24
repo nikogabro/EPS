@@ -1,26 +1,96 @@
-# თერმოპლასტი
+# Thermoplast · თერმოპლასტი · Термопласт
 
-> EPS (გაფართოებული პოლისტირონის) დეკორატიული ფასადის ელემენტების მწარმოებელი საქართველოში: კარნიზები, სვეტები, კუთხის ქვები, ფასადის პანელები, კრონშტეინები.
+> Thermoplast manufactures decorative expanded polystyrene (EPS) profiles and panels in Kutaisi, Georgia. The range includes window surrounds, cornices, columns, façade panels and ceiling tiles.
 
-## კატალოგი
-- [ხის პანელები](https://thermoplast.ge/ka/products/khis-panelebi/): ხის იმიტაციის დეკორატიული პანელები ფასადისთვის.
-- [ფაქტურიანი ფასადის პანელები (4 სმ)](https://thermoplast.ge/ka/products/inqeqciuri-panelebi/): 4 სმ სისქის ფაქტურიანი ფასადის ინექციური პანელები: აგურის, ქვისა და ფილის იმიტაციით.
-- [კუთხის ქვები](https://thermoplast.ge/ka/products/kutxis-qvebi/): შენობის კუთხეების გასაფორმებელი ფაქტურიანი და ღარებიანი ელემენტები.
-- [ფანჯრის ჩარჩოები](https://thermoplast.ge/ka/products/fanjris-charchoebi/): ფანჯრის გარშემო დასამაგებელი დეკორატიული ჩარჩოს პროფილები.
-- [სართულის კარნიზები](https://thermoplast.ge/ka/products/sartulis-karnizebi/): სართულთაშორისი და შენობის ზედა ხაზის დეკორატიული კარნიზები.
-- [ორნამენტული სართულის კარნიზები](https://thermoplast.ge/ka/products/ornamentuli-sartulis-karnizebi/): ორნამენტიანი სართულთაშორისი კარნიზები მეანდრის, რელიეფური წრეებისა და ღარების დეკორით.
-- [ფანჯრის ქვედა ჩარჩოები](https://thermoplast.ge/ka/products/fanjris-qveda-charchoebi/): ფანჯრის ქვედა ხაზისა და ჩარჩოს გასაფორმებელი პროფილები.
-- [ორნამენტული გვირგვინები](https://thermoplast.ge/ka/products/ornamentuli-gvirgvinebi/): ორნამენტიანი გვირგვინის პროფილები შენობის ზედა ხაზისთვის.
-- [პარაპეტები და ქუდები](https://thermoplast.ge/ka/products/parapetebi/): პარაპეტებისა და ქუდების დეკორატიული ელემენტები.
-- [სვეტები](https://thermoplast.ge/ka/products/svetebi/): გლუვი, ღარებიანი და კვადრატული სვეტები, კაპიტელითა და ბაზით.
-- [კრონშტეინები](https://thermoplast.ge/ka/products/kronshteinebi/): დეკორატიული კრონშტეინები კარნიზისა და ფასადის ელემენტის დასაყრდენად.
-- [ჭერის ფილები](https://thermoplast.ge/ka/products/chiris-filebi/): დეკორატიული ჭერის ფილების მოდელები.
+ახალგაზრდობის გამზირი N19, ქუთაისი, 4600, Georgia
+ორშაბათი – შაბათი, 09:00 – 18:00
++995 599 22 97 33 / +995 595 63 88 28
+thermo.plast.eps@gmail.com
+Delivery throughout Georgia. Custom dimensions on request. Quotes depend on model, size and quantity.
 
-## ბლოგი
-- [რა არის EPS ფასადის დეკორი და სად გამოიყენება](https://thermoplast.ge/ka/blog/ras-nishnavs-eps-fasadis-dekori/): EPS ფასადის დეკორი: რა მასალაა, სად გამოიყენება და რა უპირატესობები აქვს. მოკლე გზამკვლევი მშენებლებისა და სახლის მფლობელებისთვის.
-- [როგორ ავირჩიოთ კარნიზი და ფანჯრის საპირე ფასადისთვის](https://thermoplast.ge/ka/blog/rogor-avirchiot-karnizi-da-saporee/): კარნიზისა და ფანჯრის საპირის არჩევა: პროპორცია, სტილი და ზომები. პრაქტიკული რჩევები ფასადის გაფორმებისთვის.
-- [EPS დეკორის მონტაჟი: ძირითადი ეტაპები](https://thermoplast.ge/ka/blog/eps-dekoris-montaji-dziritadi-etapebi/): როგორ მაგრდება EPS დეკორი ფასადზე: ზედაპირის მომზადება, ზომვა, დამაგრება და დამცავი ფენა. ძირითადი ეტაპები.
-- [EPS ფასადის დეკორი: როგორ დავგეგმოთ პროექტი თავიდან ბოლომდე](https://thermoplast.ge/ka/blog/eps-facade-project-planning/): პრაქტიკული გზამკვლევი ფასადის სტილის, ზომების, პროფილების, ხარჯთაღრიცხვისა და მონტაჟის დაგეგმვისთვის — ნაბიჯ-ნაბიჯ ჩეკლისტით.
+## [ka](https://thermoplast.ge/ka/)
 
-## კონტაქტი
-- [კონტაქტი](https://thermoplast.ge/ka/contact/)
+თერმოპლასტი ქუთაისში აწარმოებს გაფართოებული პოლისტიროლის (EPS) ფასადის დეკორს. კატალოგშია ფანჯრის ჩარჩოები, კარნიზები, სვეტები, პანელები და ჭერის ფილები.
+
+- [Catalogue](https://thermoplast.ge/ka/products/)
+- [JSON](https://thermoplast.ge/ka/catalogue.json)
+- [Contact](https://thermoplast.ge/ka/contact/)
+- [Blog](https://thermoplast.ge/ka/blog/)
+- [თერმოპლასტის წარმოება ქუთაისში](https://thermoplast.ge/ka/about/)
+- [ფასი და ინდივიდუალური შეკვეთა](https://thermoplast.ge/ka/pricing/)
+- [მიწოდება საქართველოში](https://thermoplast.ge/ka/delivery/)
+- [კითხვები EPS დეკორის შესახებ](https://thermoplast.ge/ka/faq/)
+- [ხის პანელები](https://thermoplast.ge/ka/products/khis-panelebi/)
+- [ფაქტურიანი ფასადის პანელები (4 სმ)](https://thermoplast.ge/ka/products/inqeqciuri-panelebi/)
+- [კუთხის ქვები](https://thermoplast.ge/ka/products/kutxis-qvebi/)
+- [ფანჯრის ჩარჩოები](https://thermoplast.ge/ka/products/fanjris-charchoebi/)
+- [სართულის კარნიზები](https://thermoplast.ge/ka/products/sartulis-karnizebi/)
+- [ორნამენტული სართულის კარნიზები](https://thermoplast.ge/ka/products/ornamentuli-sartulis-karnizebi/)
+- [ფანჯრის ქვედა ჩარჩოები](https://thermoplast.ge/ka/products/fanjris-qveda-charchoebi/)
+- [ორნამენტული გვირგვინები](https://thermoplast.ge/ka/products/ornamentuli-gvirgvinebi/)
+- [პარაპეტები და ქუდები](https://thermoplast.ge/ka/products/parapetebi/)
+- [სვეტები](https://thermoplast.ge/ka/products/svetebi/)
+- [კრონშტეინები](https://thermoplast.ge/ka/products/kronshteinebi/)
+- [ჭერის ფილები](https://thermoplast.ge/ka/products/chiris-filebi/)
+- [რა არის EPS ფასადის დეკორი და სად გამოიყენება](https://thermoplast.ge/ka/blog/ras-nishnavs-eps-fasadis-dekori/)
+- [როგორ ავირჩიოთ კარნიზი და ფანჯრის საპირე ფასადისთვის](https://thermoplast.ge/ka/blog/rogor-avirchiot-karnizi-da-saporee/)
+- [EPS დეკორის მონტაჟი: ძირითადი ეტაპები](https://thermoplast.ge/ka/blog/eps-dekoris-montaji-dziritadi-etapebi/)
+- [EPS ფასადის დეკორი: როგორ დავგეგმოთ პროექტი თავიდან ბოლომდე](https://thermoplast.ge/ka/blog/eps-facade-project-planning/)
+
+## [en](https://thermoplast.ge/en/)
+
+Thermoplast manufactures decorative expanded polystyrene (EPS) profiles and panels in Kutaisi, Georgia. The range includes window surrounds, cornices, columns, façade panels and ceiling tiles.
+
+- [Catalogue](https://thermoplast.ge/en/products/)
+- [JSON](https://thermoplast.ge/en/catalogue.json)
+- [Contact](https://thermoplast.ge/en/contact/)
+- [Blog](https://thermoplast.ge/en/blog/)
+- [About the Kutaisi factory](https://thermoplast.ge/en/about/)
+- [Pricing and custom orders](https://thermoplast.ge/en/pricing/)
+- [Delivery across Georgia](https://thermoplast.ge/en/delivery/)
+- [EPS décor questions](https://thermoplast.ge/en/faq/)
+- [Wood panels](https://thermoplast.ge/en/products/khis-panelebi/)
+- [Textured facade panels (4 cm)](https://thermoplast.ge/en/products/inqeqciuri-panelebi/)
+- [Corner stones](https://thermoplast.ge/en/products/kutxis-qvebi/)
+- [Window frames](https://thermoplast.ge/en/products/fanjris-charchoebi/)
+- [Floor cornices](https://thermoplast.ge/en/products/sartulis-karnizebi/)
+- [Ornamental floor cornices](https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/)
+- [Window sill frames](https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/)
+- [Ornamental crowns](https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/)
+- [Parapets and caps](https://thermoplast.ge/en/products/parapetebi/)
+- [Columns](https://thermoplast.ge/en/products/svetebi/)
+- [Brackets](https://thermoplast.ge/en/products/kronshteinebi/)
+- [Ceiling tiles](https://thermoplast.ge/en/products/chiris-filebi/)
+- [What is EPS facade decor and where is it used](https://thermoplast.ge/en/blog/ras-nishnavs-eps-fasadis-dekori/)
+- [Choosing a cornice and window surround for a facade](https://thermoplast.ge/en/blog/rogor-avirchiot-karnizi-da-saporee/)
+- [Installing EPS facade decor: the main stages](https://thermoplast.ge/en/blog/eps-dekoris-montaji-dziritadi-etapebi/)
+- [EPS facade decoration: how to plan a project from start to finish](https://thermoplast.ge/en/blog/eps-facade-project-planning/)
+
+## [ru](https://thermoplast.ge/ru/)
+
+Термопласт производит декоративные профили и панели из пенополистирола (EPS) в Кутаиси, Грузия. В каталоге есть оконные обрамления, карнизы, колонны, фасадные панели и потолочная плитка.
+
+- [Catalogue](https://thermoplast.ge/ru/products/)
+- [JSON](https://thermoplast.ge/ru/catalogue.json)
+- [Contact](https://thermoplast.ge/ru/contact/)
+- [Blog](https://thermoplast.ge/ru/blog/)
+- [О производстве в Кутаиси](https://thermoplast.ge/ru/about/)
+- [Цены и индивидуальный заказ](https://thermoplast.ge/ru/pricing/)
+- [Доставка по Грузии](https://thermoplast.ge/ru/delivery/)
+- [Вопросы о декоре из EPS](https://thermoplast.ge/ru/faq/)
+- [Деревянные панели](https://thermoplast.ge/ru/products/khis-panelebi/)
+- [Фактурные фасадные панели (4 см)](https://thermoplast.ge/ru/products/inqeqciuri-panelebi/)
+- [Угловые камни](https://thermoplast.ge/ru/products/kutxis-qvebi/)
+- [Оконные рамы](https://thermoplast.ge/ru/products/fanjris-charchoebi/)
+- [Карнизы этажей](https://thermoplast.ge/ru/products/sartulis-karnizebi/)
+- [Орнаментальные межэтажные карнизы](https://thermoplast.ge/ru/products/ornamentuli-sartulis-karnizebi/)
+- [Нижние рамы окон](https://thermoplast.ge/ru/products/fanjris-qveda-charchoebi/)
+- [Орнаментальные венчающие карнизы](https://thermoplast.ge/ru/products/ornamentuli-gvirgvinebi/)
+- [Парапеты и колпаки](https://thermoplast.ge/ru/products/parapetebi/)
+- [Колонны](https://thermoplast.ge/ru/products/svetebi/)
+- [Кронштейны](https://thermoplast.ge/ru/products/kronshteinebi/)
+- [Потолочные плиты](https://thermoplast.ge/ru/products/chiris-filebi/)
+- [Что такое декор фасадов из EPS и где он применяется](https://thermoplast.ge/ru/blog/ras-nishnavs-eps-fasadis-dekori/)
+- [Как выбрать карниз и оконное обрамление для фасада](https://thermoplast.ge/ru/blog/rogor-avirchiot-karnizi-da-saporee/)
+- [Монтаж декора фасадов из EPS: основные этапы](https://thermoplast.ge/ru/blog/eps-dekoris-montaji-dziritadi-etapebi/)
+- [Декор фасада из EPS: как спланировать проект от начала до конца](https://thermoplast.ge/ru/blog/eps-facade-project-planning/)

@@ -1,0 +1,3344 @@
+{
+  "language": "en",
+  "manufacturer": "Thermoplast",
+  "products": [
+    {
+      "name": "Wood-effect panel 1",
+      "category": "Wood-effect panels",
+      "code": "1",
+      "model": "1",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-1/",
+      "description": "Wood-effect panel 1 · EPS · pronounced wood grain. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "1",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "pronounced wood grain",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-1-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 2",
+      "category": "Wood-effect panels",
+      "code": "2",
+      "model": "2",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-2/",
+      "description": "Wood-effect panel 2 · EPS · fine wood grain. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "2",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "fine wood grain",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-2-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 3",
+      "category": "Wood-effect panels",
+      "code": "3",
+      "model": "3",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-3/",
+      "description": "Wood-effect panel 3 · EPS · parallel grooves. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "3",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-3-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 4",
+      "category": "Wood-effect panels",
+      "code": "4",
+      "model": "4",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-4/",
+      "description": "Wood-effect panel 4 · EPS · parallel grooves. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "4",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-4-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 5",
+      "category": "Wood-effect panels",
+      "code": "5",
+      "model": "5",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-5/",
+      "description": "Wood-effect panel 5 · EPS · overlapping boards, flat face. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "5",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overlapping boards, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-5-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 6",
+      "category": "Wood-effect panels",
+      "code": "6",
+      "model": "6",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-6/",
+      "description": "Wood-effect panel 6 · EPS · overlapping boards, parallel grooves. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "6",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overlapping boards, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-6-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 7",
+      "category": "Wood-effect panels",
+      "code": "7",
+      "model": "7",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-7/",
+      "description": "Wood-effect panel 7 · EPS · overlapping boards, flat face. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "7",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overlapping boards, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-7-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 8",
+      "category": "Wood-effect panels",
+      "code": "8",
+      "model": "8",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-8/",
+      "description": "Wood-effect panel 8 · EPS · overlapping boards, parallel grooves. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "8",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overlapping boards, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-8-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 9",
+      "category": "Wood-effect panels",
+      "code": "9",
+      "model": "9",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-9/",
+      "description": "Wood-effect panel 9 · EPS · overlapping boards, flat face. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "9",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overlapping boards, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-9-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Wood-effect panel 10",
+      "category": "Wood-effect panels",
+      "code": "10",
+      "model": "10",
+      "url": "https://thermoplast.ge/en/products/khis-panelebi/kod-10/",
+      "description": "Wood-effect panel 10 · EPS · overlapping boards, flat face. Used to add a decorative finish to facade surfaces.",
+      "details": {
+        "Catalogue code": "10",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overlapping boards, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-khis-panelebi-kod-10-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 11",
+      "category": "Textured facade panels (4 cm)",
+      "code": "11",
+      "model": "11",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-11/",
+      "description": "Textured panel 11 · EPS · staggered brick pattern, rough texture. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "11",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "staggered brick pattern, rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-11-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 12",
+      "category": "Textured facade panels (4 cm)",
+      "code": "12",
+      "model": "12",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-12/",
+      "description": "Textured panel 12 · EPS · irregular stone pattern. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "12",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "irregular stone pattern",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-12-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 13",
+      "category": "Textured facade panels (4 cm)",
+      "code": "13",
+      "model": "13",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-13/",
+      "description": "Textured panel 13 · EPS · staggered brick pattern, flat face. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "13",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "staggered brick pattern, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-13-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 14",
+      "category": "Textured facade panels (4 cm)",
+      "code": "14",
+      "model": "14",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-14/",
+      "description": "Textured panel 14 · EPS · staggered brick pattern, rough texture. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "14",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "staggered brick pattern, rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-14-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 15",
+      "category": "Textured facade panels (4 cm)",
+      "code": "15",
+      "model": "15",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-15/",
+      "description": "Textured panel 15 · EPS · rectangular grid. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "15",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "rectangular grid",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-15-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 16",
+      "category": "Textured facade panels (4 cm)",
+      "code": "16",
+      "model": "16",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-16/",
+      "description": "Textured panel 16 · EPS · layered stone pattern, rough texture. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "16",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "layered stone pattern, rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-16-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 17",
+      "category": "Textured facade panels (4 cm)",
+      "code": "17",
+      "model": "17",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-17/",
+      "description": "Textured panel 17 · EPS · layered stone pattern. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "17",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "layered stone pattern",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-17-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 18",
+      "category": "Textured facade panels (4 cm)",
+      "code": "18",
+      "model": "18",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-18/",
+      "description": "Textured panel 18 · EPS · rectangular grid, rough texture. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "18",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "rectangular grid, rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-18-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 19",
+      "category": "Textured facade panels (4 cm)",
+      "code": "19",
+      "model": "19",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-19/",
+      "description": "Textured panel 19 · EPS · mixed rectangular blocks. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "19",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "mixed rectangular blocks",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-19-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Textured panel 20",
+      "category": "Textured facade panels (4 cm)",
+      "code": "20",
+      "model": "20",
+      "url": "https://thermoplast.ge/en/products/inqeqciuri-panelebi/kod-20/",
+      "description": "Textured panel 20 · EPS · irregular stone pattern. Used to give the facade surface a textured finish. Thickness 4 cm.",
+      "details": {
+        "Catalogue code": "20",
+        "Material": "Expanded polystyrene (EPS)",
+        "Thickness": "4 cm",
+        "Design details": "irregular stone pattern",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-inqeqciuri-panelebi-kod-20-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 21",
+      "category": "Corner stones",
+      "code": "21",
+      "model": "21",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-21/",
+      "description": "Corner stone 21 · EPS · L-shaped section. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "21",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "L-shaped section",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-21.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 22",
+      "category": "Corner stones",
+      "code": "22",
+      "model": "22",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-22/",
+      "description": "Corner stone 22 · EPS · L-shaped section, flat face. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "22",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "L-shaped section, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-22.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 23",
+      "category": "Corner stones",
+      "code": "23",
+      "model": "23",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-23/",
+      "description": "Corner stone 23 · EPS · L-shaped section, rough texture. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "23",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "L-shaped section, rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-23.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 24",
+      "category": "Corner stones",
+      "code": "24",
+      "model": "24",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-24/",
+      "description": "Corner stone 24 · EPS · stacked blocks, rough texture. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "24",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stacked blocks, rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-24.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 25",
+      "category": "Corner stones",
+      "code": "25",
+      "model": "25",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-25/",
+      "description": "Corner stone 25 · EPS · stacked blocks, flat face. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "25",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stacked blocks, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-25.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 26",
+      "category": "Corner stones",
+      "code": "26",
+      "model": "26",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-26/",
+      "description": "Corner stone 26 · EPS · stacked blocks, rough texture. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "26",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stacked blocks, rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-26.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 27",
+      "category": "Corner stones",
+      "code": "27",
+      "model": "27",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-27/",
+      "description": "Corner stone 27 · EPS · stacked blocks, flat face. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "27",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stacked blocks, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-27.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Corner stone 28",
+      "category": "Corner stones",
+      "code": "28",
+      "model": "28",
+      "url": "https://thermoplast.ge/en/products/kutxis-qvebi/kod-28/",
+      "description": "Corner stone 28 · EPS · stacked blocks, horizontal bands. Used to accentuate facade lines at building corners.",
+      "details": {
+        "Catalogue code": "28",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stacked blocks, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kutxis-qvebi-kod-28.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 31",
+      "category": "Window frames",
+      "code": "31",
+      "model": "31",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-31/",
+      "description": "Window frame 31 · EPS · broad central face, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "31",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "broad central face, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-31-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 32",
+      "category": "Window frames",
+      "code": "32",
+      "model": "32",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-32/",
+      "description": "Window frame 32 · EPS · rounded ridge, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "32",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-32.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 33",
+      "category": "Window frames",
+      "code": "33",
+      "model": "33",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-33/",
+      "description": "Window frame 33 · EPS · parallel grooves, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "33",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-33-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 34",
+      "category": "Window frames",
+      "code": "34",
+      "model": "34",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-34/",
+      "description": "Window frame 34 · EPS · rounded ridge, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "34",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-34-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 35",
+      "category": "Window frames",
+      "code": "35",
+      "model": "35",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-35/",
+      "description": "Window frame 35 · EPS · rounded ridge, concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "35",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-35-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 36",
+      "category": "Window frames",
+      "code": "36",
+      "model": "36",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-36/",
+      "description": "Window frame 36 · EPS · projecting upper edge, concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "36",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-36-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 37",
+      "category": "Window frames",
+      "code": "37",
+      "model": "37",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-37/",
+      "description": "Window frame 37 · EPS · projecting upper edge, concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "37",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-37-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 38",
+      "category": "Window frames",
+      "code": "38",
+      "model": "38",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-38/",
+      "description": "Window frame 38 · EPS · projecting upper edge, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "38",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-38-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 39",
+      "category": "Window frames",
+      "code": "39",
+      "model": "39",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-39/",
+      "description": "Window frame 39 · EPS · rounded ridge, horizontal bands. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "39",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-39-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 40",
+      "category": "Window frames",
+      "code": "40",
+      "model": "40",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-40/",
+      "description": "Window frame 40 · EPS · rounded ridge, parallel grooves. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "40",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-40-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 41",
+      "category": "Window frames",
+      "code": "41",
+      "model": "41",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-41/",
+      "description": "Window frame 41 · EPS · rounded ridge, concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "41",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-41-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 42",
+      "category": "Window frames",
+      "code": "42",
+      "model": "42",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-42/",
+      "description": "Window frame 42 · EPS · flat face, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "42",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "flat face, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-42-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 43",
+      "category": "Window frames",
+      "code": "43",
+      "model": "43",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-43/",
+      "description": "Window frame 43 · EPS · parallel grooves, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "43",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-43-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 44",
+      "category": "Window frames",
+      "code": "44",
+      "model": "44",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-44/",
+      "description": "Window frame 44 · EPS · rounded ridge, broad central face. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "44",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, broad central face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-44-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 45",
+      "category": "Window frames",
+      "code": "45",
+      "model": "45",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-45/",
+      "description": "Window frame 45 · EPS · rounded ridge, flat face. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "45",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-45-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 46",
+      "category": "Window frames",
+      "code": "46",
+      "model": "46",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-46/",
+      "description": "Window frame 46 · EPS · parallel grooves. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "46",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-46-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 47",
+      "category": "Window frames",
+      "code": "47",
+      "model": "47",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-47/",
+      "description": "Window frame 47 · EPS · rounded ridge, parallel grooves. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "47",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-47-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 48",
+      "category": "Window frames",
+      "code": "48",
+      "model": "48",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-48/",
+      "description": "Window frame 48 · EPS · rounded ridge, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "48",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-48-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 49",
+      "category": "Window frames",
+      "code": "49",
+      "model": "49",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-49/",
+      "description": "Window frame 49 · EPS · flat face, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "49",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "flat face, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-49-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 50",
+      "category": "Window frames",
+      "code": "50",
+      "model": "50",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-50/",
+      "description": "Window frame 50 · EPS · projecting upper edge, concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "50",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-50-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 51",
+      "category": "Window frames",
+      "code": "51",
+      "model": "51",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-51/",
+      "description": "Window frame 51 · EPS · rounded ridge, broad central face. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "51",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, broad central face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-51-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 52",
+      "category": "Window frames",
+      "code": "52",
+      "model": "52",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-52/",
+      "description": "Window frame 52 · EPS · rounded ridge, horizontal bands. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "52",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-52-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 53",
+      "category": "Window frames",
+      "code": "53",
+      "model": "53",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-53/",
+      "description": "Window frame 53 · EPS · projecting upper edge, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "53",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-53-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 54",
+      "category": "Window frames",
+      "code": "54",
+      "model": "54",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-54/",
+      "description": "Window frame 54 · EPS · rounded ridge, flat face. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "54",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-54-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 55",
+      "category": "Window frames",
+      "code": "55",
+      "model": "55",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-55/",
+      "description": "Window frame 55 · EPS · stepped edge, projecting lower edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "55",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-55.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 56",
+      "category": "Window frames",
+      "code": "56",
+      "model": "56",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-56/",
+      "description": "Window frame 56 · EPS · flat face, stepped edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "56",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "flat face, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-56.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 57",
+      "category": "Window frames",
+      "code": "57",
+      "model": "57",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-57/",
+      "description": "Window frame 57 · EPS · rounded ridge, flat face. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "57",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-57.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 58",
+      "category": "Window frames",
+      "code": "58",
+      "model": "58",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-58/",
+      "description": "Window frame 58 · EPS · rounded ridge, concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "58",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-58.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 59",
+      "category": "Window frames",
+      "code": "59",
+      "model": "59",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-59/",
+      "description": "Window frame 59 · EPS · rounded ridge, parallel grooves. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "59",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-59-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 60",
+      "category": "Window frames",
+      "code": "60",
+      "model": "60",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-60/",
+      "description": "Window frame 60 · EPS · parallel grooves, projecting lower edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "60",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-60-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 61",
+      "category": "Window frames",
+      "code": "61",
+      "model": "61",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-61/",
+      "description": "Window frame 61 · EPS · parallel grooves. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "61",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-61-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 62",
+      "category": "Window frames",
+      "code": "62",
+      "model": "62",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-62/",
+      "description": "Window frame 62 · EPS · rounded ridge, concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "62",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-62-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 63",
+      "category": "Window frames",
+      "code": "63",
+      "model": "63",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-63/",
+      "description": "Window frame 63 · EPS · concave curve, projecting lower edge. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "63",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-63.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window frame 64",
+      "category": "Window frames",
+      "code": "64",
+      "model": "64",
+      "url": "https://thermoplast.ge/en/products/fanjris-charchoebi/kod-64/",
+      "description": "Window frame 64 · EPS · concave curve. Used to add a decorative frame around windows.",
+      "details": {
+        "Catalogue code": "64",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-charchoebi-kod-64.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 65",
+      "category": "Floor cornices",
+      "code": "65",
+      "model": "65",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-65/",
+      "description": "Floor cornice 65 · EPS · stepped edge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "65",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-65-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 66",
+      "category": "Floor cornices",
+      "code": "66",
+      "model": "66",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-66/",
+      "description": "Floor cornice 66 · EPS · projecting upper edge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "66",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-66-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 67",
+      "category": "Floor cornices",
+      "code": "67",
+      "model": "67",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-67/",
+      "description": "Floor cornice 67 · EPS · parallel grooves, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "67",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-67-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 68",
+      "category": "Floor cornices",
+      "code": "68",
+      "model": "68",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-68/",
+      "description": "Floor cornice 68 · EPS · rounded ridge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "68",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-68-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 69",
+      "category": "Floor cornices",
+      "code": "69",
+      "model": "69",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-69/",
+      "description": "Floor cornice 69 · EPS · stepped edge, horizontal bands. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "69",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-69-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 70",
+      "category": "Floor cornices",
+      "code": "70",
+      "model": "70",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-70/",
+      "description": "Floor cornice 70 · EPS · rounded ridge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "70",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-70-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 71",
+      "category": "Floor cornices",
+      "code": "71",
+      "model": "71",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-71/",
+      "description": "Floor cornice 71 · EPS · stepped edge, horizontal bands. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "71",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-71-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 72",
+      "category": "Floor cornices",
+      "code": "72",
+      "model": "72",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-72/",
+      "description": "Floor cornice 72 · EPS · rounded ridge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "72",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-72-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 73",
+      "category": "Floor cornices",
+      "code": "73",
+      "model": "73",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-73/",
+      "description": "Floor cornice 73 · EPS · rounded ridge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "73",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-73-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 74",
+      "category": "Floor cornices",
+      "code": "74",
+      "model": "74",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-74/",
+      "description": "Floor cornice 74 · EPS · concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "74",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-74-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 75",
+      "category": "Floor cornices",
+      "code": "75",
+      "model": "75",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-75/",
+      "description": "Floor cornice 75 · EPS · parallel grooves. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "75",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-75-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 76",
+      "category": "Floor cornices",
+      "code": "76",
+      "model": "76",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-76/",
+      "description": "Floor cornice 76 · EPS · rounded ridge, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "76",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-76-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 77",
+      "category": "Floor cornices",
+      "code": "77",
+      "model": "77",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-77/",
+      "description": "Floor cornice 77 · EPS · concave curve, stepped edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "77",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-77-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 78",
+      "category": "Floor cornices",
+      "code": "78",
+      "model": "78",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-78/",
+      "description": "Floor cornice 78 · EPS · flat face, projecting upper edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "78",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "flat face, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-78-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 79",
+      "category": "Floor cornices",
+      "code": "79",
+      "model": "79",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-79/",
+      "description": "Floor cornice 79 · EPS · broad central face, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "79",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "broad central face, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-79-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 80",
+      "category": "Floor cornices",
+      "code": "80",
+      "model": "80",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-80/",
+      "description": "Floor cornice 80 · EPS · concave curve, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "80",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-80-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 81",
+      "category": "Floor cornices",
+      "code": "81",
+      "model": "81",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-81/",
+      "description": "Floor cornice 81 · EPS · rounded ridge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "81",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-81-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 82",
+      "category": "Floor cornices",
+      "code": "82",
+      "model": "82",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-82/",
+      "description": "Floor cornice 82 · EPS · parallel grooves. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "82",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-82-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 83",
+      "category": "Floor cornices",
+      "code": "83",
+      "model": "83",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-83/",
+      "description": "Floor cornice 83 · EPS · stepped edge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "83",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-83-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 84",
+      "category": "Floor cornices",
+      "code": "84",
+      "model": "84",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-84/",
+      "description": "Floor cornice 84 · EPS · concave curve, stepped edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "84",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-84-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 85",
+      "category": "Floor cornices",
+      "code": "85",
+      "model": "85",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-85/",
+      "description": "Floor cornice 85 · EPS · rounded ridge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "85",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-85-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 86",
+      "category": "Floor cornices",
+      "code": "86",
+      "model": "86",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-86/",
+      "description": "Floor cornice 86 · EPS · rounded ridge, broad central face. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "86",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, broad central face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-86-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 87",
+      "category": "Floor cornices",
+      "code": "87",
+      "model": "87",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-87/",
+      "description": "Floor cornice 87 · EPS · parallel grooves, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "87",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-87-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 88",
+      "category": "Floor cornices",
+      "code": "88",
+      "model": "88",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-88/",
+      "description": "Floor cornice 88 · EPS · rounded ridge, concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "88",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-88-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 92",
+      "category": "Floor cornices",
+      "code": "92",
+      "model": "92",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-92/",
+      "description": "Floor cornice 92 · EPS · rounded ridge, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "92",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-92-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 93",
+      "category": "Floor cornices",
+      "code": "93",
+      "model": "93",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-93/",
+      "description": "Floor cornice 93 · EPS · rounded ridge, flat face. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "93",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-93-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 94",
+      "category": "Floor cornices",
+      "code": "94",
+      "model": "94",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-94/",
+      "description": "Floor cornice 94 · EPS · concave curve, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "94",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-94-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 95",
+      "category": "Floor cornices",
+      "code": "95",
+      "model": "95",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-95/",
+      "description": "Floor cornice 95 · EPS · concave curve, projecting upper edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "95",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-95-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 96",
+      "category": "Floor cornices",
+      "code": "96",
+      "model": "96",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-96/",
+      "description": "Floor cornice 96 · EPS · flat face, projecting upper edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "96",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "flat face, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-96-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 97",
+      "category": "Floor cornices",
+      "code": "97",
+      "model": "97",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-97/",
+      "description": "Floor cornice 97 · EPS · parallel grooves. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "97",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-97-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 98",
+      "category": "Floor cornices",
+      "code": "98",
+      "model": "98",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-98/",
+      "description": "Floor cornice 98 · EPS · rounded ridge, stepped edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "98",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-98.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 99",
+      "category": "Floor cornices",
+      "code": "99",
+      "model": "99",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-99/",
+      "description": "Floor cornice 99 · EPS · concave curve, parallel grooves. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "99",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-99-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 100",
+      "category": "Floor cornices",
+      "code": "100",
+      "model": "100",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-100/",
+      "description": "Floor cornice 100 · EPS · rounded ridge, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "100",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-100-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 101",
+      "category": "Floor cornices",
+      "code": "101",
+      "model": "101",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-101/",
+      "description": "Floor cornice 101 · EPS · concave curve. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "101",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-101-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 102",
+      "category": "Floor cornices",
+      "code": "102",
+      "model": "102",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-102/",
+      "description": "Floor cornice 102 · EPS · parallel grooves. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "102",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-102-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 103",
+      "category": "Floor cornices",
+      "code": "103",
+      "model": "103",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-103/",
+      "description": "Floor cornice 103 · EPS · concave curve, projecting lower edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "103",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-103-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 104",
+      "category": "Floor cornices",
+      "code": "104",
+      "model": "104",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-104/",
+      "description": "Floor cornice 104 · EPS · flat face. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "104",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-104.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Floor cornice 105",
+      "category": "Floor cornices",
+      "code": "105",
+      "model": "105",
+      "url": "https://thermoplast.ge/en/products/sartulis-karnizebi/kod-105/",
+      "description": "Floor cornice 105 · EPS · stepped edge. Used as a band between storeys or along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "105",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-sartulis-karnizebi-kod-105.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 147",
+      "category": "Ornamental floor cornices",
+      "code": "147",
+      "model": "147",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-147/",
+      "description": "Ornamental cornice 147 · EPS · Greek key pattern. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "147",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "Greek key pattern",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-147-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 148",
+      "category": "Ornamental floor cornices",
+      "code": "148",
+      "model": "148",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-148/",
+      "description": "Ornamental cornice 148 · EPS · circular motifs, vertical relief. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "148",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "circular motifs, vertical relief",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-148-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 149",
+      "category": "Ornamental floor cornices",
+      "code": "149",
+      "model": "149",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-149/",
+      "description": "Ornamental cornice 149 · EPS · row of dentils. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "149",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-149-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 150",
+      "category": "Ornamental floor cornices",
+      "code": "150",
+      "model": "150",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-150/",
+      "description": "Ornamental cornice 150 · EPS · Greek key pattern, concave curve. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "150",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "Greek key pattern, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-150-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 151",
+      "category": "Ornamental floor cornices",
+      "code": "151",
+      "model": "151",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-151/",
+      "description": "Ornamental cornice 151 · EPS · circular motifs. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "151",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "circular motifs",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-151-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 152",
+      "category": "Ornamental floor cornices",
+      "code": "152",
+      "model": "152",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-152/",
+      "description": "Ornamental cornice 152 · EPS · vertical relief. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "152",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "vertical relief",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-152-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 153",
+      "category": "Ornamental floor cornices",
+      "code": "153",
+      "model": "153",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-153/",
+      "description": "Ornamental cornice 153 · EPS · row of dentils. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "153",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-153-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 154",
+      "category": "Ornamental floor cornices",
+      "code": "154",
+      "model": "154",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-154/",
+      "description": "Ornamental cornice 154 · EPS · row of dentils, parallel grooves. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "154",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-154-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 155",
+      "category": "Ornamental floor cornices",
+      "code": "155",
+      "model": "155",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-155/",
+      "description": "Ornamental cornice 155 · EPS · vertical relief, stepped edge. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "155",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "vertical relief, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-155-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 156",
+      "category": "Ornamental floor cornices",
+      "code": "156",
+      "model": "156",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-156/",
+      "description": "Ornamental cornice 156 · EPS · Greek key pattern, parallel grooves. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "156",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "Greek key pattern, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-156-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental cornice 157",
+      "category": "Ornamental floor cornices",
+      "code": "157",
+      "model": "157",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-sartulis-karnizebi/kod-157/",
+      "description": "Ornamental cornice 157 · EPS · row of dentils, concave curve. Used between storeys or along the upper edge to add an ornamental finish.",
+      "details": {
+        "Catalogue code": "157",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-sartulis-karnizebi-kod-157-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 106",
+      "category": "Window sill frames",
+      "code": "106",
+      "model": "106",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-106/",
+      "description": "Window sill frame 106 · EPS · stepped edge, concave curve. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "106",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-106-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 107",
+      "category": "Window sill frames",
+      "code": "107",
+      "model": "107",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-107/",
+      "description": "Window sill frame 107 · EPS · projecting upper edge, concave curve. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "107",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-107-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 108",
+      "category": "Window sill frames",
+      "code": "108",
+      "model": "108",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-108/",
+      "description": "Window sill frame 108 · EPS · rounded ridge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "108",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-108-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 109",
+      "category": "Window sill frames",
+      "code": "109",
+      "model": "109",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-109/",
+      "description": "Window sill frame 109 · EPS · concave curve, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "109",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-109-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 110",
+      "category": "Window sill frames",
+      "code": "110",
+      "model": "110",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-110/",
+      "description": "Window sill frame 110 · EPS · stepped edge, concave curve. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "110",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-110-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 111",
+      "category": "Window sill frames",
+      "code": "111",
+      "model": "111",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-111/",
+      "description": "Window sill frame 111 · EPS · rounded ridge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "111",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-111-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 112",
+      "category": "Window sill frames",
+      "code": "112",
+      "model": "112",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-112/",
+      "description": "Window sill frame 112 · EPS · stepped edge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "112",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-112-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 113",
+      "category": "Window sill frames",
+      "code": "113",
+      "model": "113",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-113/",
+      "description": "Window sill frame 113 · EPS · concave curve, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "113",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-113-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 114",
+      "category": "Window sill frames",
+      "code": "114",
+      "model": "114",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-114/",
+      "description": "Window sill frame 114 · EPS · stepped edge, horizontal bands. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "114",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-114-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 115",
+      "category": "Window sill frames",
+      "code": "115",
+      "model": "115",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-115/",
+      "description": "Window sill frame 115 · EPS · concave curve, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "115",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-115-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 116",
+      "category": "Window sill frames",
+      "code": "116",
+      "model": "116",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-116/",
+      "description": "Window sill frame 116 · EPS · stepped edge, horizontal bands. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "116",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-116-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 117",
+      "category": "Window sill frames",
+      "code": "117",
+      "model": "117",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-117/",
+      "description": "Window sill frame 117 · EPS · projecting upper edge, stepped edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "117",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-117-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 118",
+      "category": "Window sill frames",
+      "code": "118",
+      "model": "118",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-118/",
+      "description": "Window sill frame 118 · EPS · concave curve, parallel grooves. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "118",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-118-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 119",
+      "category": "Window sill frames",
+      "code": "119",
+      "model": "119",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-119/",
+      "description": "Window sill frame 119 · EPS · stepped edge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "119",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-119-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 120",
+      "category": "Window sill frames",
+      "code": "120",
+      "model": "120",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-120/",
+      "description": "Window sill frame 120 · EPS · stepped edge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "120",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-120-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 121",
+      "category": "Window sill frames",
+      "code": "121",
+      "model": "121",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-121/",
+      "description": "Window sill frame 121 · EPS · concave curve, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "121",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-121-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 122",
+      "category": "Window sill frames",
+      "code": "122",
+      "model": "122",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-122/",
+      "description": "Window sill frame 122 · EPS · parallel grooves, concave curve. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "122",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-122-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 123",
+      "category": "Window sill frames",
+      "code": "123",
+      "model": "123",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-123/",
+      "description": "Window sill frame 123 · EPS · concave curve, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "123",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-123-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 124",
+      "category": "Window sill frames",
+      "code": "124",
+      "model": "124",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-124/",
+      "description": "Window sill frame 124 · EPS · concave curve, stepped edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "124",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-124-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 125",
+      "category": "Window sill frames",
+      "code": "125",
+      "model": "125",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-125/",
+      "description": "Window sill frame 125 · EPS · concave curve, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "125",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-125-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 126",
+      "category": "Window sill frames",
+      "code": "126",
+      "model": "126",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-126/",
+      "description": "Window sill frame 126 · EPS · concave curve, horizontal bands. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "126",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-126-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 127",
+      "category": "Window sill frames",
+      "code": "127",
+      "model": "127",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-127/",
+      "description": "Window sill frame 127 · EPS · projecting upper edge, concave curve. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "127",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-127-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 128",
+      "category": "Window sill frames",
+      "code": "128",
+      "model": "128",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-128/",
+      "description": "Window sill frame 128 · EPS · parallel grooves, stepped edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "128",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-128-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 129",
+      "category": "Window sill frames",
+      "code": "129",
+      "model": "129",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-129/",
+      "description": "Window sill frame 129 · EPS · stepped edge, horizontal bands. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "129",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-129.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 130",
+      "category": "Window sill frames",
+      "code": "130",
+      "model": "130",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-130/",
+      "description": "Window sill frame 130 · EPS · concave curve, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "130",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-130-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 131",
+      "category": "Window sill frames",
+      "code": "131",
+      "model": "131",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-131/",
+      "description": "Window sill frame 131 · EPS · concave curve, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "131",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-131-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 132",
+      "category": "Window sill frames",
+      "code": "132",
+      "model": "132",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-132/",
+      "description": "Window sill frame 132 · EPS · concave curve, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "132",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-132-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 133",
+      "category": "Window sill frames",
+      "code": "133",
+      "model": "133",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-133/",
+      "description": "Window sill frame 133 · EPS · stepped edge, concave curve. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "133",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-133-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 134",
+      "category": "Window sill frames",
+      "code": "134",
+      "model": "134",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-134/",
+      "description": "Window sill frame 134 · EPS · stepped edge, horizontal bands. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "134",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-134-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 135",
+      "category": "Window sill frames",
+      "code": "135",
+      "model": "135",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-135/",
+      "description": "Window sill frame 135 · EPS · concave curve, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "135",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-135-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 136",
+      "category": "Window sill frames",
+      "code": "136",
+      "model": "136",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-136/",
+      "description": "Window sill frame 136 · EPS · rounded ridge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "136",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-136-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 137",
+      "category": "Window sill frames",
+      "code": "137",
+      "model": "137",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-137/",
+      "description": "Window sill frame 137 · EPS · stepped edge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "137",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-137-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 138",
+      "category": "Window sill frames",
+      "code": "138",
+      "model": "138",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-138/",
+      "description": "Window sill frame 138 · EPS · concave curve, horizontal bands. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "138",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-138-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 139",
+      "category": "Window sill frames",
+      "code": "139",
+      "model": "139",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-139/",
+      "description": "Window sill frame 139 · EPS · concave curve, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "139",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-139-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 140",
+      "category": "Window sill frames",
+      "code": "140",
+      "model": "140",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-140/",
+      "description": "Window sill frame 140 · EPS · parallel grooves, stepped edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "140",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-140-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 141",
+      "category": "Window sill frames",
+      "code": "141",
+      "model": "141",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-141/",
+      "description": "Window sill frame 141 · EPS · parallel grooves, stepped edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "141",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-141-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 142",
+      "category": "Window sill frames",
+      "code": "142",
+      "model": "142",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-142/",
+      "description": "Window sill frame 142 · EPS · rounded ridge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "142",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-142-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 143",
+      "category": "Window sill frames",
+      "code": "143",
+      "model": "143",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-143/",
+      "description": "Window sill frame 143 · EPS · rounded ridge, stepped edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "143",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-143.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 144",
+      "category": "Window sill frames",
+      "code": "144",
+      "model": "144",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-144/",
+      "description": "Window sill frame 144 · EPS · parallel grooves. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "144",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-144-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 145",
+      "category": "Window sill frames",
+      "code": "145",
+      "model": "145",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-145/",
+      "description": "Window sill frame 145 · EPS · rounded ridge, projecting lower edge. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "145",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, projecting lower edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-145-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Window sill frame 146",
+      "category": "Window sill frames",
+      "code": "146",
+      "model": "146",
+      "url": "https://thermoplast.ge/en/products/fanjris-qveda-charchoebi/kod-146/",
+      "description": "Window sill frame 146 · EPS · projecting upper edge, flat face. Used to finish the lower edge of a window and its frame.",
+      "details": {
+        "Catalogue code": "146",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "projecting upper edge, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-fanjris-qveda-charchoebi-kod-146-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 187",
+      "category": "Ornamental crowns",
+      "code": "187",
+      "model": "187",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-187/",
+      "description": "Ornamental crown 187 · EPS · parallel grooves, stepped edge. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "187",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-187-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 188",
+      "category": "Ornamental crowns",
+      "code": "188",
+      "model": "188",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-188/",
+      "description": "Ornamental crown 188 · EPS · concave curve, horizontal bands. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "188",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-188-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 189",
+      "category": "Ornamental crowns",
+      "code": "189",
+      "model": "189",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-189/",
+      "description": "Ornamental crown 189 · EPS · concave curve. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "189",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-189-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 190",
+      "category": "Ornamental crowns",
+      "code": "190",
+      "model": "190",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-190/",
+      "description": "Ornamental crown 190 · EPS · rounded ridge, horizontal bands. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "190",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-190-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 191",
+      "category": "Ornamental crowns",
+      "code": "191",
+      "model": "191",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-191/",
+      "description": "Ornamental crown 191 · EPS · vertical relief. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "191",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "vertical relief",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-191-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 192",
+      "category": "Ornamental crowns",
+      "code": "192",
+      "model": "192",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-192/",
+      "description": "Ornamental crown 192 · EPS · parallel grooves, concave curve. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "192",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-192-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 193",
+      "category": "Ornamental crowns",
+      "code": "193",
+      "model": "193",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-193/",
+      "description": "Ornamental crown 193 · EPS · parallel grooves. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "193",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-193-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 194",
+      "category": "Ornamental crowns",
+      "code": "194",
+      "model": "194",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-194/",
+      "description": "Ornamental crown 194 · EPS · vertical relief, concave curve. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "194",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "vertical relief, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-194-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 195",
+      "category": "Ornamental crowns",
+      "code": "195",
+      "model": "195",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-195/",
+      "description": "Ornamental crown 195 · EPS · row of dentils. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "195",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-195-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 196",
+      "category": "Ornamental crowns",
+      "code": "196",
+      "model": "196",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-196/",
+      "description": "Ornamental crown 196 · EPS · row of dentils. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "196",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-196-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 197",
+      "category": "Ornamental crowns",
+      "code": "197",
+      "model": "197",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-197/",
+      "description": "Ornamental crown 197 · EPS · circular motifs. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "197",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "circular motifs",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-197-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 198",
+      "category": "Ornamental crowns",
+      "code": "198",
+      "model": "198",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-198/",
+      "description": "Ornamental crown 198 · EPS · row of dentils, concave curve. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "198",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-198-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 199",
+      "category": "Ornamental crowns",
+      "code": "199",
+      "model": "199",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-199/",
+      "description": "Ornamental crown 199 · EPS · stepped zigzag. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "199",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped zigzag",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-199-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 200",
+      "category": "Ornamental crowns",
+      "code": "200",
+      "model": "200",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-200/",
+      "description": "Ornamental crown 200 · EPS · concave curve, horizontal bands. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "200",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-200-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 201",
+      "category": "Ornamental crowns",
+      "code": "201",
+      "model": "201",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-201/",
+      "description": "Ornamental crown 201 · EPS · rounded ridge, stepped edge. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "201",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rounded ridge, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-201-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 202",
+      "category": "Ornamental crowns",
+      "code": "202",
+      "model": "202",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-202/",
+      "description": "Ornamental crown 202 · EPS · parallel grooves, stepped edge. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "202",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-202-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 203",
+      "category": "Ornamental crowns",
+      "code": "203",
+      "model": "203",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-203/",
+      "description": "Ornamental crown 203 · EPS · concave curve, stepped edge. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "203",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-203-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 204",
+      "category": "Ornamental crowns",
+      "code": "204",
+      "model": "204",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-204/",
+      "description": "Ornamental crown 204 · EPS · row of dentils, parallel grooves. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "204",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-204-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 205",
+      "category": "Ornamental crowns",
+      "code": "205",
+      "model": "205",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-205/",
+      "description": "Ornamental crown 205 · EPS · row of dentils, concave curve. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "205",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-205-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 206",
+      "category": "Ornamental crowns",
+      "code": "206",
+      "model": "206",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-206/",
+      "description": "Ornamental crown 206 · EPS · parallel grooves, stepped edge. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "206",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-206-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 207",
+      "category": "Ornamental crowns",
+      "code": "207",
+      "model": "207",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-207/",
+      "description": "Ornamental crown 207 · EPS · parallel grooves, flat face. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "207",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "parallel grooves, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-207-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 208",
+      "category": "Ornamental crowns",
+      "code": "208",
+      "model": "208",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-208/",
+      "description": "Ornamental crown 208 · EPS · row of dentils, concave curve. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "208",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "row of dentils, concave curve",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-208-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 209",
+      "category": "Ornamental crowns",
+      "code": "209",
+      "model": "209",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-209/",
+      "description": "Ornamental crown 209 · EPS · arched lower edge, central keystone motif. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "209",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "arched lower edge, central keystone motif",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-209-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 210",
+      "category": "Ornamental crowns",
+      "code": "210",
+      "model": "210",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-210/",
+      "description": "Ornamental crown 210 · EPS · arched lower edge, central keystone motif. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "210",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "arched lower edge, central keystone motif",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-210-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 211",
+      "category": "Ornamental crowns",
+      "code": "211",
+      "model": "211",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-211/",
+      "description": "Ornamental crown 211 · EPS · arched lower edge, central keystone motif. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "211",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "arched lower edge, central keystone motif",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-211-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 212",
+      "category": "Ornamental crowns",
+      "code": "212",
+      "model": "212",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-212/",
+      "description": "Ornamental crown 212 · EPS · arched lower edge, horizontal bands. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "212",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "arched lower edge, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-212-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ornamental crown 213",
+      "category": "Ornamental crowns",
+      "code": "213",
+      "model": "213",
+      "url": "https://thermoplast.ge/en/products/ornamentuli-gvirgvinebi/kod-213/",
+      "description": "Ornamental crown 213 · EPS · arched lower edge, parallel grooves. Used to create a decorative finish along the upper edge of a building.",
+      "details": {
+        "Catalogue code": "213",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "arched lower edge, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-ornamentuli-gvirgvinebi-kod-213-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Parapet 214",
+      "category": "Parapets and caps",
+      "code": "214",
+      "model": "214",
+      "url": "https://thermoplast.ge/en/products/parapetebi/kod-214/",
+      "description": "Parapet 214 · EPS · concave curve, projecting upper edge. Used to give the top of a parapet a decorative finish.",
+      "details": {
+        "Catalogue code": "214",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-214.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Parapet 215",
+      "category": "Parapets and caps",
+      "code": "215",
+      "model": "215",
+      "url": "https://thermoplast.ge/en/products/parapetebi/kod-215/",
+      "description": "Parapet 215 · EPS · concave curve, projecting upper edge. Used to give the top of a parapet a decorative finish.",
+      "details": {
+        "Catalogue code": "215",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-215.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Parapet 216",
+      "category": "Parapets and caps",
+      "code": "216",
+      "model": "216",
+      "url": "https://thermoplast.ge/en/products/parapetebi/kod-216/",
+      "description": "Parapet 216 · EPS · overhanging cap, stepped edge. Used to give the top of a parapet a decorative finish.",
+      "details": {
+        "Catalogue code": "216",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overhanging cap, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-216-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Parapet 217",
+      "category": "Parapets and caps",
+      "code": "217",
+      "model": "217",
+      "url": "https://thermoplast.ge/en/products/parapetebi/kod-217/",
+      "description": "Parapet 217 · EPS · overhanging cap, rounded ridge. Used to give the top of a parapet a decorative finish.",
+      "details": {
+        "Catalogue code": "217",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overhanging cap, rounded ridge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-217-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Parapet 218",
+      "category": "Parapets and caps",
+      "code": "218",
+      "model": "218",
+      "url": "https://thermoplast.ge/en/products/parapetebi/kod-218/",
+      "description": "Parapet 218 · EPS · overhanging cap, rounded ridge. Used to give the top of a parapet a decorative finish.",
+      "details": {
+        "Catalogue code": "218",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "overhanging cap, rounded ridge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-218-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Parapet 219",
+      "category": "Parapets and caps",
+      "code": "219",
+      "model": "219",
+      "url": "https://thermoplast.ge/en/products/parapetebi/kod-219/",
+      "description": "Parapet 219 · EPS · stepped edge, projecting upper edge. Used to give the top of a parapet a decorative finish.",
+      "details": {
+        "Catalogue code": "219",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "stepped edge, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-parapetebi-kod-219.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 219",
+      "category": "Columns",
+      "code": "219",
+      "model": "219",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-219/",
+      "description": "Column 219 · EPS · round shaft. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "219",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "round shaft",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-219-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 220",
+      "category": "Columns",
+      "code": "220",
+      "model": "220",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-220/",
+      "description": "Column 220 · EPS · round shaft, vertical fluting. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "220",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "round shaft, vertical fluting",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-220-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 221",
+      "category": "Columns",
+      "code": "221",
+      "model": "221",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-221/",
+      "description": "Column 221 · EPS · round shaft, horizontal bands. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "221",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "round shaft, horizontal bands",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-221-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 222",
+      "category": "Columns",
+      "code": "222",
+      "model": "222",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-222/",
+      "description": "Column 222 · EPS · round shaft, vertical fluting. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "222",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "round shaft, vertical fluting",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-222-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 223",
+      "category": "Columns",
+      "code": "223",
+      "model": "223",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-223/",
+      "description": "Column 223 · EPS · recessed rectangular panel. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "223",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "recessed rectangular panel",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-223-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 224",
+      "category": "Columns",
+      "code": "224",
+      "model": "224",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-224/",
+      "description": "Column 224 · EPS · vertical fluting, square pedestal. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "224",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "vertical fluting, square pedestal",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-224-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 225",
+      "category": "Columns",
+      "code": "225",
+      "model": "225",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-225/",
+      "description": "Column 225 · EPS · round shaft, stepped edge. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "225",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "round shaft, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-225-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Column 226",
+      "category": "Columns",
+      "code": "226",
+      "model": "226",
+      "url": "https://thermoplast.ge/en/products/svetebi/kod-226/",
+      "description": "Column 226 · EPS · round shaft, square pedestal. Used for classic decoration of entrances, balconies and facades.",
+      "details": {
+        "Catalogue code": "226",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "round shaft, square pedestal",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-svetebi-kod-226-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 227",
+      "category": "Brackets",
+      "code": "227",
+      "model": "227",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-227/",
+      "description": "Bracket 227 · EPS · curved outline, stepped edge. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "227",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "curved outline, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-227-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 228",
+      "category": "Brackets",
+      "code": "228",
+      "model": "228",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-228/",
+      "description": "Bracket 228 · EPS · curved outline, projecting upper edge. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "228",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "curved outline, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-228-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 229",
+      "category": "Brackets",
+      "code": "229",
+      "model": "229",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-229/",
+      "description": "Bracket 229 · EPS · curved outline. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "229",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "curved outline",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-229-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 230",
+      "category": "Brackets",
+      "code": "230",
+      "model": "230",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-230/",
+      "description": "Bracket 230 · EPS · concave curve, stepped edge. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "230",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-230-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 231",
+      "category": "Brackets",
+      "code": "231",
+      "model": "231",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-231/",
+      "description": "Bracket 231 · EPS · curved outline, flat face. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "231",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "curved outline, flat face",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-231-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 232",
+      "category": "Brackets",
+      "code": "232",
+      "model": "232",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-232/",
+      "description": "Bracket 232 · EPS · concave curve, projecting upper edge. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "232",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "concave curve, projecting upper edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-232-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 233",
+      "category": "Brackets",
+      "code": "233",
+      "model": "233",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-233/",
+      "description": "Bracket 233 · EPS · curved outline. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "233",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "curved outline",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-233-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 234",
+      "category": "Brackets",
+      "code": "234",
+      "model": "234",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-234/",
+      "description": "Bracket 234 · EPS · vertical relief, stepped edge. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "234",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "vertical relief, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-234-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Bracket 235",
+      "category": "Brackets",
+      "code": "235",
+      "model": "235",
+      "url": "https://thermoplast.ge/en/products/kronshteinebi/kod-235/",
+      "description": "Bracket 235 · EPS · curved outline, stepped edge. Used as decorative supports for cornices or facade elements.",
+      "details": {
+        "Catalogue code": "235",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "curved outline, stepped edge",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-kronshteinebi-kod-235-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ceiling tile model 1",
+      "category": "Ceiling tiles",
+      "code": null,
+      "model": "1",
+      "url": "https://thermoplast.ge/en/products/chiris-filebi/model-1/",
+      "description": "Ceiling tile model 1 · EPS · scroll pattern. Used for decorative ceiling finishes.",
+      "details": {
+        "Model": "1",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "scroll pattern",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-1-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ceiling tile model 2",
+      "category": "Ceiling tiles",
+      "code": null,
+      "model": "2",
+      "url": "https://thermoplast.ge/en/products/chiris-filebi/model-2/",
+      "description": "Ceiling tile model 2 · EPS · scroll pattern. Used for decorative ceiling finishes.",
+      "details": {
+        "Model": "2",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "scroll pattern",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-2-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ceiling tile model 3",
+      "category": "Ceiling tiles",
+      "code": null,
+      "model": "3",
+      "url": "https://thermoplast.ge/en/products/chiris-filebi/model-3/",
+      "description": "Ceiling tile model 3 · EPS · rough texture. Used for decorative ceiling finishes.",
+      "details": {
+        "Model": "3",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-3-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ceiling tile model 4",
+      "category": "Ceiling tiles",
+      "code": null,
+      "model": "4",
+      "url": "https://thermoplast.ge/en/products/chiris-filebi/model-4/",
+      "description": "Ceiling tile model 4 · EPS · woven pattern. Used for decorative ceiling finishes.",
+      "details": {
+        "Model": "4",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "woven pattern",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-4-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ceiling tile model 5",
+      "category": "Ceiling tiles",
+      "code": null,
+      "model": "5",
+      "url": "https://thermoplast.ge/en/products/chiris-filebi/model-5/",
+      "description": "Ceiling tile model 5 · EPS · rectangular grid, parallel grooves. Used for decorative ceiling finishes.",
+      "details": {
+        "Model": "5",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rectangular grid, parallel grooves",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-5-reference.webp",
+      "pricing": "Price on request"
+    },
+    {
+      "name": "Ceiling tile model 6",
+      "category": "Ceiling tiles",
+      "code": null,
+      "model": "6",
+      "url": "https://thermoplast.ge/en/products/chiris-filebi/model-6/",
+      "description": "Ceiling tile model 6 · EPS · rough texture. Used for decorative ceiling finishes.",
+      "details": {
+        "Model": "6",
+        "Material": "Expanded polystyrene (EPS)",
+        "Design details": "rough texture",
+        "Dimensions": "Confirmed before ordering"
+      },
+      "image": "https://thermoplast.ge/img/products/eps-chiris-filebi-model-6-reference.webp",
+      "pricing": "Price on request"
+    }
+  ]
+}
